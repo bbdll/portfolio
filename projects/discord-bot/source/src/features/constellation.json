@@ -1,0 +1,104 @@
+[
+  {
+    "name": "star ring",
+    "price": 3000,
+    "color": "#b6acff",
+    "line": "Uzun bir yoldan geldi. Bileğinde hâlâ Satürn’ün izi var.",
+    "legacyName": "✦ Yörünge"
+  },
+  {
+    "name": "angel tears",
+    "price": 3000,
+    "color": "#96d8ff",
+    "line": "Kirpiğinde bir damla asılı kaldı. Gün doğarken buza dönüştü.",
+    "legacyName": "✦ Kırağı"
+  },
+  {
+    "name": "kissing a shooting star",
+    "price": 6000,
+    "color": "#ffd479",
+    "line": "Bir yıldız kaydı. Gözlerini kapatmayı unuttun.",
+    "legacyName": "✦ Kayan Yıldız"
+  },
+  {
+    "name": "sleepy star",
+    "price": 3000,
+    "color": "#ff99b5",
+    "line": "Sen uyuyana kadar yastığının ucunda bekliyor.",
+    "legacyName": "✦ Uykucu"
+  },
+  {
+    "name": "aurora",
+    "price": 10000,
+    "color": "#d77aff",
+    "line": "Saçını çözünce bütün oda mora döndü.",
+    "legacyName": "✦ Kutup Işığı"
+  },
+  {
+    "name": "starry beach",
+    "price": 3000,
+    "color": "#78e2d8",
+    "line": "Deniz çekilince kumda minicik bir ay kaldı.",
+    "legacyName": "✦ Gelgit"
+  },
+  {
+    "name": "pink glaxy",
+    "price": 6000,
+    "color": "#ff66ac",
+    "line": "Cebinden çıkan son yıldızı sana ayırmış.",
+    "legacyName": "✦ Pembe Galaksi"
+  },
+  {
+    "name": "ice blue galaxy",
+    "price": 6000,
+    "color": "#889cff",
+    "line": "Bir daha ne zaman geleceğini o da bilmiyor.",
+    "legacyName": "✦ Mavi Ay"
+  },
+  {
+    "name": "star florist",
+    "price": 3000,
+    "color": "#ffa480",
+    "line": "Dün ektiğin dilek bu sabah çiçek açtı.",
+    "legacyName": "✦ Gök Çiçeği"
+  },
+  {
+    "name": "catching a cloud",
+    "price": 3000,
+    "color": "#ddc0ff",
+    "line": "Ağına bir bulut takılmış. Yağmur kokuyor.",
+    "legacyName": "✦ Bulut Avcısı"
+  },
+  {
+    "name": "shh..",
+    "price": 6000,
+    "color": "#56bfca",
+    "line": "Dileğini duymuş. Söz verdi, kimseye söylemeyecek.",
+    "legacyName": "✦ Sırdaş"
+  },
+  {
+    "name": "silent wish",
+    "price": 10000,
+    "color": "#ff86db",
+    "line": "Dileğini bir kâğıda yazıp katladı. Ayın altında kimse açıp okumadı.",
+    "legacyName": "✦ Kucak Dolusu"
+  },
+  {
+    "name": "void tears",
+    "price": 6000,
+    "color": "#ba80cf",
+    "line": "Mürekkep şişesine bir damla düştü. O gece yazdığın her harf mor kaldı."
+  },
+  {
+    "name": "dreamless",
+    "price": 3000,
+    "color": "#e2b6cf",
+    "line": "Güneş doğana kadar yastığındaki gülleri saydı."
+  },
+  {
+    "name": "halley voids",
+    "price": 10000,
+    "color": "#ef639a",
+    "line": "Pencereye bir tarih kazıdı. Bir sonraki geçişinde yine burada olacaktı."
+  }
+]

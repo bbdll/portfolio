@@ -1,0 +1,2111 @@
+{
+  "version": 4,
+  "bounds": {
+    "x": [
+      -240,
+      240
+    ],
+    "z": [
+      -240,
+      840
+    ]
+  },
+  "groundY": 0,
+  "textureRepeat": 8,
+  "budgets": {
+    "hub": 1100,
+    "wholeExclusive": 15000
+  },
+  "bases": {
+    "count": 4,
+    "pitch": 64,
+    "centerX": 0,
+    "footprint": {
+      "width": 26,
+      "z": [
+        -64,
+        -20
+      ]
+    },
+    "wallHeight": 7.5,
+    "wallThickness": 1,
+    "trim": 0.55,
+    "postWidth": 1.6,
+    "entranceWidth": 8,
+    "border": 0.55,
+    "colours": {
+      "floor": "#F3CB88",
+      "wall": "#F1E3C4",
+      "trim": "#8A5A32",
+      "accent": "#D8654A",
+      "lettering": "#FFF6D9",
+      "badge": "#F7C34F"
+    },
+    "dock": {
+      "width": 16,
+      "z": [
+        -20,
+        0
+      ],
+      "spawn": [
+        0,
+        1.1,
+        -6
+      ],
+      "railHeight": 0.75
+    },
+    "tank": {
+      "origin": [
+        0,
+        0.5,
+        -38
+      ],
+      "footprint": [
+        16,
+        16
+      ],
+      "wallHeight": 14,
+      "peak": 20,
+      "visit": [
+        0,
+        1.1,
+        -26
+      ],
+      "visitLimit": 30
+    },
+    "decorSpots": [
+      [
+        -9,
+        0,
+        -56
+      ],
+      [
+        9,
+        0,
+        -56
+      ],
+      [
+        -9,
+        0,
+        -50
+      ],
+      [
+        9,
+        0,
+        -50
+      ],
+      [
+        -9,
+        0,
+        -24
+      ],
+      [
+        9,
+        0,
+        -24
+      ]
+    ],
+    "signs": {
+      "plot": [
+        -8.4,
+        4.7,
+        -63.875
+      ],
+      "upgrade": [
+        -5.4,
+        3.1,
+        -46.25
+      ],
+      "income": [
+        5.4,
+        3.1,
+        -46.25
+      ]
+    },
+    "postHeight": 8
+  },
+  "walkway": {
+    "x": [
+      -150,
+      150
+    ],
+    "z": [
+      -88,
+      -64
+    ],
+    "colour": "#C9A06A",
+    "texture": "walkway",
+    "edgeColour": "#F9D895",
+    "edgeWidth": 1
+  },
+  "plaza": {
+    "x": [
+      -160,
+      160
+    ],
+    "z": [
+      -160,
+      -88
+    ],
+    "colour": "#7FD657",
+    "texture": "grass",
+    "court": {
+      "x": [
+        -120,
+        120
+      ],
+      "z": [
+        -150,
+        -88
+      ],
+      "colour": "#D9B47D",
+      "texture": "walkway",
+      "edgeColour": "#FFE0A3",
+      "edgeWidth": 1
+    },
+    "kiosks": [
+      {
+        "name": "Shop",
+        "x": -78,
+        "z": -131,
+        "width": 26,
+        "depth": 14,
+        "awning": "#D8654A",
+        "top": 1.2
+      },
+      {
+        "name": "Stall1",
+        "x": -48,
+        "z": -131,
+        "width": 16,
+        "depth": 14,
+        "awning": "#36AC99",
+        "top": 1.2
+      },
+      {
+        "name": "Stall2",
+        "x": -26,
+        "z": -131,
+        "width": 16,
+        "depth": 14,
+        "awning": "#F1B639",
+        "top": 1.2
+      }
+    ],
+    "eventBoard": {
+      "x": 0,
+      "y": 1.2,
+      "z": -133,
+      "width": 17,
+      "height": 9,
+      "colour": "#236572"
+    }
+  },
+  "pond": {
+    "x": [
+      -160,
+      160
+    ],
+    "z": [
+      0,
+      700
+    ],
+    "waterY": -0.65,
+    "bedY": -5,
+    "colour": "#3FB6D9",
+    "throwLengths": [
+      150,
+      350,
+      650
+    ],
+    "clearX": [
+      -110,
+      110
+    ],
+    "boundaryHeight": 0.15
+  },
+  "regions": [
+    {
+      "id": "shallows",
+      "name": "Pebble Shallows",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        0,
+        140
+      ],
+      "waterColour": "#53DCD5",
+      "transparency": 0.32,
+      "bedColour": "#95DAC6",
+      "texture": "bed_shallows",
+      "boundaryStyle": "pebble line",
+      "props": [
+        "rock_pebble_s",
+        "rock_pebble_m",
+        "rock_pebble_l"
+      ]
+    },
+    {
+      "id": "reeds",
+      "name": "Lily Reeds",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        140,
+        280
+      ],
+      "waterColour": "#24B89D",
+      "transparency": 0.23,
+      "bedColour": "#469D77",
+      "texture": "bed_shallows",
+      "boundaryStyle": "lily line",
+      "props": [
+        "lily_pad",
+        "lily_pad_cluster",
+        "reed_cluster"
+      ]
+    },
+    {
+      "id": "rapids",
+      "name": "Rocky Rapids",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        280,
+        420
+      ],
+      "waterColour": "#309FE6",
+      "transparency": 0.2,
+      "bedColour": "#548FC4",
+      "texture": "bed_shallows",
+      "boundaryStyle": "rock line",
+      "props": [
+        "rock_pebble_l",
+        "rock_pebble_m"
+      ]
+    },
+    {
+      "id": "trench",
+      "name": "Deep Trench",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        420,
+        560
+      ],
+      "waterColour": "#205384",
+      "transparency": 0.16,
+      "bedColour": "#16355E",
+      "texture": "bed_deep",
+      "boundaryStyle": "bubble line",
+      "props": [
+        "rock_pebble_l"
+      ]
+    },
+    {
+      "id": "mist",
+      "name": "Fryshade",
+      "x": [
+        -160,
+        0
+      ],
+      "z": [
+        560,
+        700
+      ],
+      "waterColour": "#4A5C8A",
+      "transparency": 0.25,
+      "bedColour": "#343A68",
+      "texture": "bed_deep",
+      "boundaryStyle": "reed line",
+      "props": [
+        "reed_cluster",
+        "lily_pad_cluster",
+        "rock_moss"
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "Wickgulp",
+      "x": [
+        0,
+        160
+      ],
+      "z": [
+        560,
+        700
+      ],
+      "waterColour": "#604E96",
+      "transparency": 0.25,
+      "bedColour": "#3E3070",
+      "texture": "bed_deep",
+      "boundaryStyle": "bubble line",
+      "props": [
+        "rock_pebble_l",
+        "rock_pebble_m"
+      ]
+    }
+  ],
+  "ground": [
+    {
+      "name": "SouthLawn",
+      "x": [
+        -200,
+        200
+      ],
+      "z": [
+        -200,
+        0
+      ],
+      "texture": "grass",
+      "colour": "#6CCB4A"
+    },
+    {
+      "name": "NorthLawn",
+      "x": [
+        -200,
+        200
+      ],
+      "z": [
+        700,
+        800
+      ],
+      "texture": "grass",
+      "colour": "#7FD657"
+    },
+    {
+      "name": "PebbleShore",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        -20,
+        0
+      ],
+      "texture": "pebble_shore",
+      "colour": "#E5C78D"
+    },
+    {
+      "name": "FarBeach",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        700,
+        716
+      ],
+      "texture": "pebble_shore",
+      "colour": "#E5C78D"
+    },
+    {
+      "name": "WestVerge",
+      "x": [
+        -200,
+        -160
+      ],
+      "z": [
+        0,
+        700
+      ],
+      "texture": "grass",
+      "colour": "#6CCB4A"
+    },
+    {
+      "name": "EastVerge",
+      "x": [
+        160,
+        200
+      ],
+      "z": [
+        0,
+        700
+      ],
+      "texture": "grass",
+      "colour": "#6CCB4A"
+    }
+  ],
+  "paths": [],
+  "edgeStrips": [
+    {
+      "name": "BeachEdge",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        -20,
+        -19
+      ],
+      "colour": "#FFE6A8"
+    },
+    {
+      "name": "BeachEdge",
+      "x": [
+        -160,
+        160
+      ],
+      "z": [
+        715,
+        716
+      ],
+      "colour": "#FFE6A8"
+    }
+  ],
+  "relief": {
+    "bank": {
+      "width": 10,
+      "drop": 0.65,
+      "colour": "#E5C78D",
+      "texture": "pebble_shore"
+    },
+    "hills": [
+      {
+        "x": -140,
+        "z": -134,
+        "diameter": 40,
+        "height": 3,
+        "colour": "#6CCB4A",
+        "texture": "grass"
+      },
+      {
+        "x": 140,
+        "z": -134,
+        "diameter": 40,
+        "height": 3,
+        "colour": "#6CCB4A",
+        "texture": "grass"
+      }
+    ],
+    "platforms": [
+      {
+        "name": "Market",
+        "x": -57,
+        "z": -131,
+        "width": 82,
+        "depth": 24,
+        "height": 1.2,
+        "steps": 2,
+        "colour": "#F2D091",
+        "edgeColour": "#B07A45"
+      },
+      {
+        "name": "Events",
+        "x": 0,
+        "z": -132,
+        "width": 22,
+        "depth": 22,
+        "height": 1.2,
+        "steps": 2,
+        "colour": "#F2D091",
+        "edgeColour": "#B07A45"
+      },
+      {
+        "name": "Ranks",
+        "x": 56,
+        "z": -132,
+        "width": 76,
+        "depth": 20,
+        "height": 1.2,
+        "steps": 2,
+        "colour": "#F2D091",
+        "edgeColour": "#B07A45"
+      },
+      {
+        "name": "Beacon",
+        "x": 0,
+        "z": 740,
+        "width": 32,
+        "depth": 32,
+        "height": 2,
+        "steps": 4,
+        "colour": "#F2D091",
+        "edgeColour": "#B07A45"
+      }
+    ],
+    "inset": 0.09
+  },
+  "landmark": {
+    "name": "HubLandmark",
+    "origin": [
+      0,
+      0,
+      740
+    ],
+    "height": 32,
+    "colour": "#FFCA54",
+    "trim": "#D8654A"
+  },
+  "propCatalog": {
+    "tank_glass_large": {
+      "size": [
+        16,
+        20,
+        16
+      ],
+      "colour": "#56D4DC"
+    },
+    "dock_large": {
+      "size": [
+        16,
+        1,
+        20
+      ],
+      "colour": "#B07A45"
+    },
+    "gate_travel": {
+      "size": [
+        14,
+        13,
+        4
+      ],
+      "colour": "#36AC99"
+    },
+    "leaderboard": {
+      "size": [
+        14,
+        10,
+        2
+      ],
+      "colour": "#27616C"
+    },
+    "bench": {
+      "size": [
+        7,
+        3,
+        3
+      ],
+      "colour": "#AB7042"
+    },
+    "lantern_post_hub": {
+      "size": [
+        1.3,
+        7,
+        1.3
+      ],
+      "colour": "#F4AF44"
+    },
+    "flower_bed": {
+      "size": [
+        8,
+        1.5,
+        3
+      ],
+      "colour": "#F8795B"
+    },
+    "buoy_ring": {
+      "size": [
+        5,
+        0.45,
+        5
+      ],
+      "colour": "#FF774F"
+    },
+    "rock_pebble_s": {
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "colour": "#DAC6A2"
+    },
+    "rock_pebble_m": {
+      "size": [
+        4,
+        2,
+        4
+      ],
+      "colour": "#B2987E"
+    },
+    "rock_pebble_l": {
+      "size": [
+        7,
+        3,
+        7
+      ],
+      "colour": "#867D78"
+    },
+    "lily_pad": {
+      "size": [
+        3,
+        0.15,
+        3
+      ],
+      "colour": "#A7DA55"
+    },
+    "lily_pad_cluster": {
+      "size": [
+        7,
+        0.22,
+        7
+      ],
+      "colour": "#75C852"
+    },
+    "reed_cluster": {
+      "size": [
+        4,
+        3,
+        4
+      ],
+      "colour": "#669D43"
+    },
+    "rock_moss": {
+      "size": [
+        8,
+        4,
+        8
+      ],
+      "colour": "#688451"
+    },
+    "tree_round_m": {
+      "size": [
+        12,
+        14,
+        12
+      ],
+      "colour": "#389747"
+    },
+    "tree_round_l": {
+      "size": [
+        17,
+        20,
+        17
+      ],
+      "colour": "#349350"
+    }
+  },
+  "props": [
+    {
+      "propId": "dock_large",
+      "x": -98,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot1"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": -98,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot1"
+    },
+    {
+      "propId": "dock_large",
+      "x": -70,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot2"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": -70,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot2"
+    },
+    {
+      "propId": "dock_large",
+      "x": -42,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot3"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": -42,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot3"
+    },
+    {
+      "propId": "dock_large",
+      "x": -14,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot4"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": -14,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot4"
+    },
+    {
+      "propId": "dock_large",
+      "x": 14,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot5"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": 14,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot5"
+    },
+    {
+      "propId": "dock_large",
+      "x": 42,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot6"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": 42,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot6"
+    },
+    {
+      "propId": "dock_large",
+      "x": 70,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot7"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": 70,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot7"
+    },
+    {
+      "propId": "dock_large",
+      "x": 98,
+      "y": 0,
+      "z": -10,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Dock",
+      "parent": "Plot8"
+    },
+    {
+      "propId": "tank_glass_large",
+      "x": 98,
+      "y": 0.5,
+      "z": -38,
+      "yaw": 0,
+      "scale": 1,
+      "name": "AquariumHouse",
+      "parent": "Plot8"
+    },
+    {
+      "propId": "leaderboard",
+      "x": 29,
+      "y": 1.2,
+      "z": -134,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Leaderboard1"
+    },
+    {
+      "propId": "leaderboard",
+      "x": 47,
+      "y": 1.2,
+      "z": -134,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Leaderboard2"
+    },
+    {
+      "propId": "leaderboard",
+      "x": 65,
+      "y": 1.2,
+      "z": -134,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Leaderboard3"
+    },
+    {
+      "propId": "leaderboard",
+      "x": 83,
+      "y": 1.2,
+      "z": -134,
+      "yaw": 180,
+      "scale": 1,
+      "name": "Leaderboard4"
+    },
+    {
+      "propId": "gate_travel",
+      "x": -110,
+      "y": 0,
+      "z": -127,
+      "yaw": 180,
+      "scale": 1,
+      "name": "MistwoodGate"
+    },
+    {
+      "propId": "bench",
+      "x": -23,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": -23,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "bench",
+      "x": -66,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": -66,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "bench",
+      "x": -99,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": -99,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": -11,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": -55,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": -90,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": -141,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_m",
+      "x": -119,
+      "y": 0,
+      "z": -47,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": -119,
+      "y": 0,
+      "z": -55,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_m",
+      "x": -145,
+      "y": 0,
+      "z": -47,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": -145,
+      "y": 0,
+      "z": -55,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": -140,
+      "y": 3,
+      "z": -134,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": -46,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": -90,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": -130,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "buoy_ring",
+      "x": -116,
+      "y": -0.65,
+      "z": 150,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Near",
+      "parent": "WestRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": -116,
+      "y": -0.65,
+      "z": 350,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Mid",
+      "parent": "WestRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": -116,
+      "y": -0.65,
+      "z": 650,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Far",
+      "parent": "WestRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": -116,
+      "y": -0.65,
+      "z": 697,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Shore",
+      "parent": "WestRings"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -138,
+      "y": -0.65,
+      "z": 8,
+      "yaw": 107,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -132,
+      "y": -0.65,
+      "z": 18,
+      "yaw": 308,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -148,
+      "y": -0.65,
+      "z": 28,
+      "yaw": 145,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": -148,
+      "y": -0.65,
+      "z": 38,
+      "yaw": 185,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -145,
+      "y": -0.65,
+      "z": 48,
+      "yaw": 316,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -151,
+      "y": -0.65,
+      "z": 58,
+      "yaw": 16,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -145,
+      "y": -0.65,
+      "z": 68,
+      "yaw": 157,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": -152,
+      "y": -0.65,
+      "z": 78,
+      "yaw": 12,
+      "scale": 1.15,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": -129,
+      "y": -0.65,
+      "z": 88,
+      "yaw": 39,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -142,
+      "y": -0.65,
+      "z": 98,
+      "yaw": 204,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": -150,
+      "y": -0.65,
+      "z": 108,
+      "yaw": 358,
+      "scale": 1.15,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -138,
+      "y": -0.65,
+      "z": 118,
+      "yaw": 271,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -147,
+      "y": -0.65,
+      "z": 128,
+      "yaw": 308,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -150,
+      "y": -0.65,
+      "z": 148,
+      "yaw": 303,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -152,
+      "y": -0.65,
+      "z": 158,
+      "yaw": 267,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": -147,
+      "y": -0.65,
+      "z": 168,
+      "yaw": 60,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -134,
+      "y": -0.65,
+      "z": 178,
+      "yaw": 346,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -135,
+      "y": -0.65,
+      "z": 188,
+      "yaw": 33,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": -141,
+      "y": -0.65,
+      "z": 198,
+      "yaw": 98,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -130,
+      "y": -0.65,
+      "z": 208,
+      "yaw": 357,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -132,
+      "y": -0.65,
+      "z": 218,
+      "yaw": 111,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -128,
+      "y": -0.65,
+      "z": 228,
+      "yaw": 43,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -136,
+      "y": -0.65,
+      "z": 238,
+      "yaw": 45,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -151,
+      "y": -0.65,
+      "z": 248,
+      "yaw": 116,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": -133,
+      "y": -0.65,
+      "z": 258,
+      "yaw": 191,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -139,
+      "y": -0.65,
+      "z": 268,
+      "yaw": 261,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -138,
+      "y": -0.65,
+      "z": 288,
+      "yaw": 133,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -151,
+      "y": -0.65,
+      "z": 298,
+      "yaw": 340,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -145,
+      "y": -0.65,
+      "z": 308,
+      "yaw": 212,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -143,
+      "y": -0.65,
+      "z": 318,
+      "yaw": 285,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -146,
+      "y": -0.65,
+      "z": 328,
+      "yaw": 317,
+      "scale": 0.65,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -138,
+      "y": -0.65,
+      "z": 338,
+      "yaw": 166,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -152,
+      "y": -0.65,
+      "z": 348,
+      "yaw": 74,
+      "scale": 0.65,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -152,
+      "y": -0.65,
+      "z": 358,
+      "yaw": 144,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -139,
+      "y": -0.65,
+      "z": 368,
+      "yaw": 358,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -131,
+      "y": -0.65,
+      "z": 378,
+      "yaw": 324,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": -144,
+      "y": -0.65,
+      "z": 388,
+      "yaw": 286,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -134,
+      "y": -0.65,
+      "z": 398,
+      "yaw": 32,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": -144,
+      "y": -0.65,
+      "z": 408,
+      "yaw": 192,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_moss",
+      "x": -141,
+      "y": -0.65,
+      "z": 568,
+      "yaw": 235,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -152,
+      "y": -0.65,
+      "z": 578,
+      "yaw": 236,
+      "scale": 0.8,
+      "region": "mist"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -129,
+      "y": -0.65,
+      "z": 588,
+      "yaw": 82,
+      "scale": 0.65,
+      "region": "mist"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -145,
+      "y": -0.65,
+      "z": 598,
+      "yaw": 90,
+      "scale": 1,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -138,
+      "y": -0.65,
+      "z": 608,
+      "yaw": 22,
+      "scale": 0.65,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -141,
+      "y": -0.65,
+      "z": 618,
+      "yaw": 158,
+      "scale": 0.8,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -152,
+      "y": -0.65,
+      "z": 628,
+      "yaw": 308,
+      "scale": 0.8,
+      "region": "mist"
+    },
+    {
+      "propId": "rock_moss",
+      "x": -148,
+      "y": -0.65,
+      "z": 638,
+      "yaw": 192,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -140,
+      "y": -0.65,
+      "z": 648,
+      "yaw": 59,
+      "scale": 1,
+      "region": "mist"
+    },
+    {
+      "propId": "rock_moss",
+      "x": -152,
+      "y": -0.65,
+      "z": 658,
+      "yaw": 226,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -142,
+      "y": -0.65,
+      "z": 668,
+      "yaw": 31,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": -128,
+      "y": -0.65,
+      "z": 678,
+      "yaw": 109,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": -146,
+      "y": -0.65,
+      "z": 688,
+      "yaw": 184,
+      "scale": 1.15,
+      "region": "mist"
+    },
+    {
+      "propId": "gate_travel",
+      "x": 110,
+      "y": 0,
+      "z": -127,
+      "yaw": 180,
+      "scale": 1,
+      "name": "GlacierGate"
+    },
+    {
+      "propId": "bench",
+      "x": 23,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": 23,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "bench",
+      "x": 66,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": 66,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "bench",
+      "x": 99,
+      "y": 0,
+      "z": -99,
+      "yaw": 180,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": 99,
+      "y": 0,
+      "z": -103,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": 11,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": 55,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": 90,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "lantern_post_hub",
+      "x": 141,
+      "y": 0,
+      "z": -91,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_m",
+      "x": 119,
+      "y": 0,
+      "z": -47,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": 119,
+      "y": 0,
+      "z": -55,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_m",
+      "x": 145,
+      "y": 0,
+      "z": -47,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "flower_bed",
+      "x": 145,
+      "y": 0,
+      "z": -55,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": 140,
+      "y": 3,
+      "z": -134,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": 46,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": 90,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "tree_round_l",
+      "x": 130,
+      "y": 0,
+      "z": 765,
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "propId": "buoy_ring",
+      "x": 116,
+      "y": -0.65,
+      "z": 150,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Near",
+      "parent": "EastRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": 116,
+      "y": -0.65,
+      "z": 350,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Mid",
+      "parent": "EastRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": 116,
+      "y": -0.65,
+      "z": 650,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Far",
+      "parent": "EastRings"
+    },
+    {
+      "propId": "buoy_ring",
+      "x": 116,
+      "y": -0.65,
+      "z": 697,
+      "yaw": 0,
+      "scale": 1,
+      "name": "ZoneBuoy_Shore",
+      "parent": "EastRings"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": 139,
+      "y": -0.65,
+      "z": 8,
+      "yaw": 150,
+      "scale": 1.15,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 129,
+      "y": -0.65,
+      "z": 18,
+      "yaw": 212,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 138,
+      "y": -0.65,
+      "z": 28,
+      "yaw": 196,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 141,
+      "y": -0.65,
+      "z": 38,
+      "yaw": 313,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 132,
+      "y": -0.65,
+      "z": 48,
+      "yaw": 343,
+      "scale": 1.15,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 140,
+      "y": -0.65,
+      "z": 58,
+      "yaw": 142,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": 146,
+      "y": -0.65,
+      "z": 68,
+      "yaw": 183,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 149,
+      "y": -0.65,
+      "z": 78,
+      "yaw": 49,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 147,
+      "y": -0.65,
+      "z": 88,
+      "yaw": 48,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 144,
+      "y": -0.65,
+      "z": 98,
+      "yaw": 357,
+      "scale": 0.8,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 149,
+      "y": -0.65,
+      "z": 108,
+      "yaw": 99,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_s",
+      "x": 145,
+      "y": -0.65,
+      "z": 118,
+      "yaw": 122,
+      "scale": 1,
+      "region": "shallows"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 144,
+      "y": -0.65,
+      "z": 128,
+      "yaw": 260,
+      "scale": 0.65,
+      "region": "shallows"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 129,
+      "y": -0.65,
+      "z": 148,
+      "yaw": 239,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": 144,
+      "y": -0.65,
+      "z": 158,
+      "yaw": 68,
+      "scale": 0.8,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 133,
+      "y": -0.65,
+      "z": 168,
+      "yaw": 211,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 137,
+      "y": -0.65,
+      "z": 178,
+      "yaw": 288,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": 141,
+      "y": -0.65,
+      "z": 188,
+      "yaw": 204,
+      "scale": 1.15,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 148,
+      "y": -0.65,
+      "z": 198,
+      "yaw": 225,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": 151,
+      "y": -0.65,
+      "z": 208,
+      "yaw": 296,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": 144,
+      "y": -0.65,
+      "z": 218,
+      "yaw": 35,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 142,
+      "y": -0.65,
+      "z": 228,
+      "yaw": 206,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad_cluster",
+      "x": 140,
+      "y": -0.65,
+      "z": 238,
+      "yaw": 218,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": 141,
+      "y": -0.65,
+      "z": 248,
+      "yaw": 314,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "lily_pad",
+      "x": 130,
+      "y": -0.65,
+      "z": 258,
+      "yaw": 302,
+      "scale": 1,
+      "region": "reeds"
+    },
+    {
+      "propId": "reed_cluster",
+      "x": 130,
+      "y": -0.65,
+      "z": 268,
+      "yaw": 110,
+      "scale": 0.65,
+      "region": "reeds"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 136,
+      "y": -0.65,
+      "z": 288,
+      "yaw": 276,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 144,
+      "y": -0.65,
+      "z": 298,
+      "yaw": 47,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 153,
+      "y": -0.65,
+      "z": 308,
+      "yaw": 87,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 143,
+      "y": -0.65,
+      "z": 318,
+      "yaw": 312,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 134,
+      "y": -0.65,
+      "z": 328,
+      "yaw": 266,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 150,
+      "y": -0.65,
+      "z": 338,
+      "yaw": 8,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 138,
+      "y": -0.65,
+      "z": 348,
+      "yaw": 131,
+      "scale": 1,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 153,
+      "y": -0.65,
+      "z": 358,
+      "yaw": 244,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 147,
+      "y": -0.65,
+      "z": 368,
+      "yaw": 298,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 150,
+      "y": -0.65,
+      "z": 378,
+      "yaw": 198,
+      "scale": 0.65,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_l",
+      "x": 148,
+      "y": -0.65,
+      "z": 388,
+      "yaw": 315,
+      "scale": 1.15,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 145,
+      "y": -0.65,
+      "z": 398,
+      "yaw": 209,
+      "scale": 0.8,
+      "region": "rapids"
+    },
+    {
+      "propId": "rock_pebble_m",
+      "x": 130,
+      "y": -0.65,
+      "z": 408,
+      "yaw": 1,
+      "scale": 1.15,
+      "region": "rapids"
+    }
+  ],
+  "boundaries": {
+    "pebble line": {
+      "diameter": 3,
+      "colour": "#F5DCAB"
+    },
+    "lily line": {
+      "diameter": 4.5,
+      "colour": "#94D655"
+    },
+    "rock line": {
+      "diameter": 4,
+      "colour": "#667781"
+    },
+    "bubble line": {
+      "diameter": 1.6,
+      "colour": "#A6EAF7"
+    },
+    "reed line": {
+      "diameter": 3.5,
+      "colour": "#87BE89"
+    }
+  }
+}

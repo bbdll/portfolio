@@ -1,0 +1,4 @@
+finding	script	RequireProp.Carrier.Evil	ModuleScript	ModuleScript
+finding	script_in_part	RequireProp.Carrier.Evil	ModuleScript	nested in MeshPart Carrier
+finding	require	RequireProp.Carrier.Evil	ModuleScript	require(123)
+{"clean":false,"counts":{"MeshPart":1,"Model":1,"ModuleScript":1},"findingCount":3,"findings":[{"className":"ModuleScript","detail":"ModuleScript","kind":"script","path":"RequireProp.Carrier.Evil"},{"className":"ModuleScript","detail":"nested in MeshPart Carrier","kind":"script_in_part","path":"RequireProp.Carrier.Evil"},{"className":"ModuleScript","detail":"require(123)","kind":"require","path":"RequireProp.Carrier.Evil"}],"sounds":[]}

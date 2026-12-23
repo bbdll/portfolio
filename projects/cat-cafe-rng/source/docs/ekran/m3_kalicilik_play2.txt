@@ -1,0 +1,9 @@
+[UK:Us] harita kuruldu (8 üs)
+[UK:Bant] başladı; olasılıklar: Toz %62, Nebula %25, Kuasar %10, KaraDelik %2.8, Supernova %0.2
+[UK:Veri] başladı (store=UzayKacakcilari_Oyuncu_v1_Studio, sunucu=studio-3d93d672-b9b8-4b0f-b814-d69dff3594f3)
+[UK:Ana] Uzay Kaçakçıları M3 hazır
+[UK:Us] zxcxzcxzczxcxzczczxc -> Üs 1 (boş üs: 7)
+[UK:Veri] zxcxzcxzczxcxzczczxc yüklendi (yeni=false, para=64, kayıt=AÇIK)
+[UK:Yaratik] zxcxzcxzczxcxzczczxc: 1 yaratık çizildi, gelir 2/sn
+[UK:Hirsiz] zxcxzcxzczxcxzczczxc kalkan: 9:09 kaldı
+[UK:Bant] nadir yaratık: GalaksiEjderi (Supernova)

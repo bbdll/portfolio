@@ -1,0 +1,830 @@
+{
+ "art/ground/bed_deep_albedo.png": {
+  "assetId": "118086233701038",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/bed_deep_normal.png": {
+  "assetId": "97365599378441",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/bed_lily_albedo.png": {
+  "assetId": "130044003801321",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/bed_lily_normal.png": {
+  "assetId": "121624724170356",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/bed_shallows_albedo.png": {
+  "assetId": "118298831243480",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/bed_shallows_normal.png": {
+  "assetId": "134482003443554",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/grass_hub_albedo.png": {
+  "assetId": "78432093875483",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/grass_hub_normal.png": {
+  "assetId": "117827870189469",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/grass_light_albedo.png": {
+  "assetId": "107670779387003",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/grass_light_normal.png": {
+  "assetId": "114320042809172",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/moss_mistwood_albedo.png": {
+  "assetId": "133930547256393",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/moss_mistwood_normal.png": {
+  "assetId": "123659947716655",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/path_dirt_albedo.png": {
+  "assetId": "132193439962880",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/path_dirt_normal.png": {
+  "assetId": "130476099947214",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/pebble_shore_albedo.png": {
+  "assetId": "128121376027019",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/pebble_shore_normal.png": {
+  "assetId": "132401194030901",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/snow_glacier_albedo.png": {
+  "assetId": "135258412391952",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/ground/snow_glacier_normal.png": {
+  "assetId": "82283342677180",
+  "moderation": "Approved",
+  "note": "unused: earlier soft ground set, replaced by stud_v3",
+  "type": "Image"
+ },
+ "art/icons/badge_glacier_32.png": {
+  "assetId": "129528115394386",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/badge_glacier_512.png": {
+  "assetId": "86468300190352",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/badge_mistwood_32.png": {
+  "assetId": "107060531189306",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/badge_mistwood_512.png": {
+  "assetId": "125514661764417",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/badge_pebble_pond_32.png": {
+  "assetId": "136989696949534",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/badge_pebble_pond_512.png": {
+  "assetId": "95085988487986",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/currency_coins_32.png": {
+  "assetId": "81573253073123",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/currency_shards_32.png": {
+  "assetId": "106885406514466",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/currency_shells_32.png": {
+  "assetId": "114505366963389",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_arrow_32.png": {
+  "assetId": "112586288722100",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_friend_luck_32.png": {
+  "assetId": "137378540341665",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_golden_tide_32.png": {
+  "assetId": "130521905688187",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_group_32.png": {
+  "assetId": "134377015544032",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_luck_potion_32.png": {
+  "assetId": "73130819396157",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_lucky_bait_32.png": {
+  "assetId": "139005382439055",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_auto_32.png": {
+  "assetId": "70432571686280",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_bucket_32.png": {
+  "assetId": "101424948400009",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_coins_32.png": {
+  "assetId": "95360709124084",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_offline_32.png": {
+  "assetId": "99455581283192",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_slots_32.png": {
+  "assetId": "93264139386902",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pass_turbo_32.png": {
+  "assetId": "73355989591839",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_pointer_32.png": {
+  "assetId": "82118905516657",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_private_32.png": {
+  "assetId": "121160828676969",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_server_luck_32.png": {
+  "assetId": "72713616274477",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_splash_ink_32.png": {
+  "assetId": "86545446979537",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_splash_petal_32.png": {
+  "assetId": "87236828648291",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_splash_starburst_32.png": {
+  "assetId": "127332162637114",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_super_luck_32.png": {
+  "assetId": "132025546164129",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_theme_cabin_32.png": {
+  "assetId": "84422774330437",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_theme_midnight_32.png": {
+  "assetId": "71395803141776",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_theme_sunset_32.png": {
+  "assetId": "115894700723216",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_trail_bubble_32.png": {
+  "assetId": "121764254673573",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_trail_comet_32.png": {
+  "assetId": "112524258817433",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_trail_ember_32.png": {
+  "assetId": "86563186420923",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/item_trail_ripple_32.png": {
+  "assetId": "137864313542443",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_cannon_32.png": {
+  "assetId": "91160052659576",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_catapult_32.png": {
+  "assetId": "114508689031520",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_hand_32.png": {
+  "assetId": "83728644250780",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_reed_32.png": {
+  "assetId": "114745991352262",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_trebuchet_32.png": {
+  "assetId": "137608441143718",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/launcher_willow_32.png": {
+  "assetId": "129470267584368",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_bronze_32.png": {
+  "assetId": "84940528055025",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_bronze_512.png": {
+  "assetId": "90735012476205",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_gold_32.png": {
+  "assetId": "122509397060789",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_gold_512.png": {
+  "assetId": "102249291473650",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_pearl_32.png": {
+  "assetId": "91633294153394",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_pearl_512.png": {
+  "assetId": "72340576533410",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_silver_32.png": {
+  "assetId": "113953203909772",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/plaque_silver_512.png": {
+  "assetId": "82495875169578",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_aurora_shard_32.png": {
+  "assetId": "139136233962479",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_comet_core_32.png": {
+  "assetId": "83391730707183",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_flat_slate_32.png": {
+  "assetId": "83059512383028",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_fogglass_32.png": {
+  "assetId": "84765957415632",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_frost_prism_32.png": {
+  "assetId": "123020419436338",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_mist_agate_32.png": {
+  "assetId": "126259976827159",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_moonskipper_32.png": {
+  "assetId": "75476309778088",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_pebble_32.png": {
+  "assetId": "87302974789886",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/stone_river_disc_32.png": {
+  "assetId": "129285147100414",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/tag_golden_32.png": {
+  "assetId": "99163959502405",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/icons/tag_huge_32.png": {
+  "assetId": "95218470047217",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/models/creatures/101_mossback_minnow.fbx": {
+  "assetId": "72942471351168",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/102_puddle_newt.fbx": {
+  "assetId": "137743714914109",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/103_bubble_toad.fbx": {
+  "assetId": "130742296022528",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/104_reedsnap_pike.fbx": {
+  "assetId": "85091669098284",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/105_dewfin_axolotl.fbx": {
+  "assetId": "98232562939722",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/106_lilyshell_turtle.fbx": {
+  "assetId": "89996400382999",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/107_pondlight_koi.fbx": {
+  "assetId": "84153044251585",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/108_thunderbelly_toad.fbx": {
+  "assetId": "119470411080930",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/109_willowisp_serpent.fbx": {
+  "assetId": "110352144318659",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/110_mudcrown.fbx": {
+  "assetId": "136428706509864",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/151_chimsy.fbx": {
+  "assetId": "83417339963329",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/152_mittmoth.fbx": {
+  "assetId": "117224225592503",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/153_gulp_gap.fbx": {
+  "assetId": "119170619044524",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/201_fogfin_perch.fbx": {
+  "assetId": "107287691412953",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/202_lantern_tadpole.fbx": {
+  "assetId": "103761388432072",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/203_mistray.fbx": {
+  "assetId": "86303827652908",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/204_hollow_eel.fbx": {
+  "assetId": "94345147053395",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/205_barkclaw_crab.fbx": {
+  "assetId": "123628379238652",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/206_glimmer_gar.fbx": {
+  "assetId": "107562860856014",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/207_hush_jelly.fbx": {
+  "assetId": "78160491694305",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/208_stagfin_sturgeon.fbx": {
+  "assetId": "130941274241466",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/209_moonveil_manta.fbx": {
+  "assetId": "80233493394574",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/210_fogwarden.fbx": {
+  "assetId": "75894690442742",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/251_tippy_tuft.fbx": {
+  "assetId": "113482935344679",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/252_swaykin.fbx": {
+  "assetId": "96919562520745",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/253_yawn_ferry.fbx": {
+  "assetId": "104149257465310",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/301_icicle_smelt.fbx": {
+  "assetId": "86835539915726",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/302_snowball_puffer.fbx": {
+  "assetId": "115580771266357",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/303_rime_seal.fbx": {
+  "assetId": "136112860530406",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/304_glint_char.fbx": {
+  "assetId": "98378093459164",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/305_aurora_squid.fbx": {
+  "assetId": "129254792710494",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/306_shardshell_turtle.fbx": {
+  "assetId": "108980158737818",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/307_prism_narwhal.fbx": {
+  "assetId": "96737544530822",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/308_bergback_orca.fbx": {
+  "assetId": "130986800255814",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/309_borealis_wyrm.fbx": {
+  "assetId": "139874758359124",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/310_hoarfrost_titan.fbx": {
+  "assetId": "138493221568943",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/351_skidbit.fbx": {
+  "assetId": "124636806093860",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/352_nodloo.fbx": {
+  "assetId": "98344496968494",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/901_crimson_koi.fbx": {
+  "assetId": "79362389070142",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/902_bloodfin_shark.fbx": {
+  "assetId": "72474093441227",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/creatures/903_eclipse_serpent.fbx": {
+  "assetId": "114924069378173",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel creature models",
+  "type": "Model"
+ },
+ "art/models/pets/1101_dibbit.fbx": {
+  "assetId": "134807300610570",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1102_bobbun.fbx": {
+  "assetId": "74158086384373",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1201_jarnel.fbx": {
+  "assetId": "93021947498333",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1202_scullby.fbx": {
+  "assetId": "116358255086682",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1301_wicksy.fbx": {
+  "assetId": "111168991180032",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1302_tinglet.fbx": {
+  "assetId": "74615764253269",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1401_scoopbill.fbx": {
+  "assetId": "106265503454908",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1402_spinstride.fbx": {
+  "assetId": "72836230315388",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1501_sundial_ram.fbx": {
+  "assetId": "131488876580537",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1502_velvet_diver.fbx": {
+  "assetId": "136457241913178",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1601_ribbon_crane.fbx": {
+  "assetId": "127514220988974",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1602_doze_bat.fbx": {
+  "assetId": "111898237468002",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1701_orrery_stag.fbx": {
+  "assetId": "116857811760178",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/models/pets/1702_atlas_whale.fbx": {
+  "assetId": "80801189449728",
+  "moderation": "Approved",
+  "note": "v7 Roblox-feel pet models",
+  "type": "Model"
+ },
+ "art/textures/stud_albedo.png": {
+  "assetId": "72288327659071",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_normal.png": {
+  "assetId": "74790352212995",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/base_floor_albedo.png": {
+  "assetId": "74681686962803",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/base_floor_normal.png": {
+  "assetId": "124354186268118",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/bed_deep_albedo.png": {
+  "assetId": "81179351671742",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/bed_deep_normal.png": {
+  "assetId": "104716271790248",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/bed_shallows_albedo.png": {
+  "assetId": "117295087984424",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/bed_shallows_normal.png": {
+  "assetId": "116415257242414",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/grass_albedo.png": {
+  "assetId": "85386251445109",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/grass_normal.png": {
+  "assetId": "87586865716476",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/moss_albedo.png": {
+  "assetId": "113061133992817",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/moss_normal.png": {
+  "assetId": "81084769613194",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/pebble_shore_albedo.png": {
+  "assetId": "136874073140748",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/pebble_shore_normal.png": {
+  "assetId": "98023418410464",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/snow_albedo.png": {
+  "assetId": "140686260644597",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/snow_normal.png": {
+  "assetId": "79439649135529",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/walkway_albedo.png": {
+  "assetId": "133006812223877",
+  "moderation": "Approved",
+  "type": "Image"
+ },
+ "art/textures/stud_v3/walkway_normal.png": {
+  "assetId": "137292446060997",
+  "moderation": "Approved",
+  "type": "Image"
+ }
+}

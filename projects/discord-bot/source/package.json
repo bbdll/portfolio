@@ -1,0 +1,29 @@
+{
+  "name": "discord-bot",
+  "version": "1.0.0",
+  "description": "5v5, join-to-create, moderasyon, ticket, seviye ve daha fazlası olan Türkçe Discord botu",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node scripts/test.js",
+    "brand": "node scripts/brand.js",
+    "preview": "node scripts/preview.js",
+    "setup": "node scripts/setup.js",
+    "bot:start": "launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.yigit.discord-bot.plist",
+    "bot:stop": "launchctl bootout gui/$(id -u)/com.yigit.discord-bot",
+    "bot:restart": "launchctl kickstart -k gui/$(id -u)/com.yigit.discord-bot",
+    "bot:logs": "tail -n 50 -f ~/Library/Logs/discord-bot.log"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.134.0",
+    "@napi-rs/canvas": "^1.0.11",
+    "discord.js": "^14.27.0",
+    "dotenv": "^18.0.8",
+    "gifenc": "^1.0.3"
+  }
+}

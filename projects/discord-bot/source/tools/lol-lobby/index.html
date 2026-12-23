@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="lobby-token" content="__SESSION_TOKEN__"><title>LoL Lobi</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><div><span class="mark" aria-hidden="true">✦</span><strong>lobi</strong></div><span id="connection">Önce maç dosyanı aç</span></header>
+<section class="intro"><div><p class="kicker">CUSTOM MATCH</p><h1>LoL 5v5</h1><p>Takımlar Discord’dan, davetler LoL’den. Arkadaşların sadece daveti kabul etsin.</p></div><label class="file-button">Maç dosyasını aç<input id="file" type="file" accept=".json,application/json"></label></section>
+<div id="notice" role="status" aria-live="polite">Discord’da <b>/lollobi</b> yaz. İndirdiğin dosyayı burada aç.</div>
+<section id="match" hidden>
+<div class="match-heading"><h2 id="match-title">Takımlar</h2><span id="count">0 / 10 yerinde</span></div>
+<div class="teams"><section class="team blue"><h3><span class="team-label">TEAM A</span><small>Mavi taraf</small></h3><div id="team-A"></div></section><section class="team red"><h3><span class="team-label">TEAM B</span><small>Kırmızı taraf</small></h3><div id="team-B"></div></section></div>
+<p id="detail" class="detail">Oyuncuların lobiye katılması bekleniyor.</p>
+<div class="actions"><button id="create" data-action="create">Lobiyi aç</button><button id="invite" data-action="invite" disabled>Davetleri gönder</button><button id="team" data-action="team" disabled>Kendi tarafıma geç</button><button id="start" data-action="start" disabled>Şampiyon seçimini başlat</button></div>
+</section>
+<footer><p>Diğer oyuncular mavi / kırmızı tarafına LoL içinde geçer. Panel, kadro tam ve doğru olduğunda başlatmayı açar.</p><p>Yalnızca bu bilgisayarda çalışır. Riot şifresi veya Discord tokenı istemez.</p></footer>
+</main><script src="/app.js"></script></body></html>

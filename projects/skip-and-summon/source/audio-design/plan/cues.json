@@ -1,0 +1,792 @@
+[
+ {
+  "id": "UI-01",
+  "cue": "click",
+  "trigger": "button press",
+  "priority": "P0",
+  "length": "0.06 s",
+  "type": "one-shot",
+  "route": "procedural / Kenney CC0",
+  "prompt": "soft plastic toy button click, short, rounded, no ring"
+ },
+ {
+  "id": "UI-02",
+  "cue": "ting",
+  "trigger": "power/angle lock",
+  "priority": "P0",
+  "length": "0.13 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "small bright lock ting, glass marble tapped, clean decay"
+ },
+ {
+  "id": "UI-03",
+  "cue": "tingFifth",
+  "trigger": "perfect angle lock",
+  "priority": "P0",
+  "length": "0.15 s",
+  "type": "one-shot",
+  "route": "procedural (pitch UI-02)",
+  "prompt": "same lock ting a perfect fifth higher, slightly sparkly"
+ },
+ {
+  "id": "UI-04",
+  "cue": "buzz",
+  "trigger": "invalid action",
+  "priority": "P1",
+  "length": "0.15 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "quiet rubbery buzz, soft, not harsh, toy error sound"
+ },
+ {
+  "id": "UI-05",
+  "cue": "coin",
+  "trigger": "coin tick",
+  "priority": "P1",
+  "length": "0.08 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "single small coin tick, bright, plastic-metal"
+ },
+ {
+  "id": "UI-06",
+  "cue": "chaching",
+  "trigger": "purchase / coins gained",
+  "priority": "P1",
+  "length": "0.6 s",
+  "type": "one-shot",
+  "route": "library layer + procedural",
+  "prompt": "small cheerful coin chime, two notes, toy cash register"
+ },
+ {
+  "id": "UI-07",
+  "cue": "claim",
+  "trigger": "reward claimed",
+  "priority": "P1",
+  "length": "0.5 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "short happy pickup chime, music box, two ascending notes"
+ },
+ {
+  "id": "UI-08",
+  "cue": "index",
+  "trigger": "index entry added",
+  "priority": "P1",
+  "length": "0.7 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "page flip plus tiny bell, soft, sticker album feel"
+ },
+ {
+  "id": "UI-09",
+  "cue": "unlock",
+  "trigger": "lake or item unlocked",
+  "priority": "P1",
+  "length": "1.2 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "unlock chime, wind-up key click then rising music box arpeggio"
+ },
+ {
+  "id": "UI-10",
+  "cue": "welcome",
+  "trigger": "first join",
+  "priority": "P2",
+  "length": "1.5 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "warm welcoming glockenspiel phrase, gentle, short"
+ },
+ {
+  "id": "UI-11",
+  "cue": "horn",
+  "trigger": "event announcement (UI bus)",
+  "priority": "P2",
+  "length": "1.0 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "distant soft toy horn, muffled, friendly"
+ },
+ {
+  "id": "UI-12",
+  "cue": "gong",
+  "trigger": "rare announcement (UI bus)",
+  "priority": "P2",
+  "length": "1.8 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "low soft gong, warm, short tail, not ominous"
+ },
+ {
+  "id": "SK-01",
+  "cue": "whoosh",
+  "trigger": "stone released",
+  "priority": "P0",
+  "length": "0.16 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "soft stone whoosh through air, short, light"
+ },
+ {
+  "id": "SK-02",
+  "cue": "plip",
+  "trigger": "stone bounce (pitch +1 st per bounce)",
+  "priority": "P0",
+  "length": "0.09 s",
+  "type": "one-shot x3 variants",
+  "route": "library (have 9120507364) / procedural",
+  "prompt": "quiet water plip, small droplet hitting pond, short"
+ },
+ {
+  "id": "SK-03",
+  "cue": "plunk",
+  "trigger": "dull bounce / sink start",
+  "priority": "P1",
+  "length": "0.14 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "dull low water plunk, soft, rounded"
+ },
+ {
+  "id": "SK-04",
+  "cue": "plink",
+  "trigger": "perfect bounce",
+  "priority": "P0",
+  "length": "0.12 s",
+  "type": "one-shot",
+  "route": "library (have 9120516133)",
+  "prompt": "bright water plink, ceramic ping, cute"
+ },
+ {
+  "id": "SK-05",
+  "cue": "splash",
+  "trigger": "stone sinks",
+  "priority": "P1",
+  "length": "0.6 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "small pond splash, soft, a few droplets"
+ },
+ {
+  "id": "SK-06",
+  "cue": "impact",
+  "trigger": "stone hits shore",
+  "priority": "P1",
+  "length": "0.3 s",
+  "type": "one-shot",
+  "route": "Sonniss layer",
+  "prompt": "small stone landing on wet pebbles, soft thud"
+ },
+ {
+  "id": "CR-01",
+  "cue": "bubble",
+  "trigger": "creature surfaces",
+  "priority": "P0",
+  "length": "0.4 s",
+  "type": "one-shot",
+  "route": "library (have 9112872058)",
+  "prompt": "small bubble pop at water surface, cute"
+ },
+ {
+  "id": "CR-02",
+  "cue": "catchCute",
+  "trigger": "cute creature caught",
+  "priority": "P0",
+  "length": "0.45 s",
+  "type": "one-shot x3",
+  "route": "procedural + SA3",
+  "prompt": "cute catch plink, rising bubble chirp with tiny bell, bright and round"
+ },
+ {
+  "id": "CR-03",
+  "cue": "jingle",
+  "trigger": "reveal jingle (common-rare)",
+  "priority": "P0",
+  "length": "1.5 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "soft reveal jingle, music box, cheerful, four notes"
+ },
+ {
+  "id": "CR-04",
+  "cue": "fanfare",
+  "trigger": "reveal, epic+",
+  "priority": "P1",
+  "length": "2.5 s",
+  "type": "one-shot",
+  "route": "procedural + library",
+  "prompt": "short bright fanfare with glockenspiel and soft chimes, toy orchestra"
+ },
+ {
+  "id": "CR-05",
+  "cue": "choir",
+  "trigger": "reveal, legendary+",
+  "priority": "P1",
+  "length": "2.5 s",
+  "type": "one-shot",
+  "route": "SA3 Music",
+  "prompt": "quiet shimmering choir pad swell, magical, warm"
+ },
+ {
+  "id": "CR-06",
+  "cue": "swell",
+  "trigger": "reveal swell and bells",
+  "priority": "P1",
+  "length": "2.0 s",
+  "type": "one-shot",
+  "route": "library (have 1846553763)",
+  "prompt": "soft swell with bells, rising, gentle"
+ },
+ {
+  "id": "CR-07",
+  "cue": "drum",
+  "trigger": "reveal accent",
+  "priority": "P2",
+  "length": "0.3 s",
+  "type": "one-shot",
+  "route": "Sonniss",
+  "prompt": "soft muted drum hit, felt mallet"
+ },
+ {
+  "id": "CR-08",
+  "cue": "revealSecret",
+  "trigger": "secret rarity reveal",
+  "priority": "P1",
+  "length": "3.5 s",
+  "type": "one-shot",
+  "route": "SA3 Music + procedural",
+  "prompt": "magical secret reveal, glassy harmonics, slow sparkle, awe"
+ },
+ {
+  "id": "TF-01",
+  "cue": "TurnSting",
+  "trigger": "cute creature turns to true form",
+  "priority": "P0",
+  "length": "2.4 s",
+  "type": "one-shot",
+  "route": "procedural + SA3 SFX",
+  "prompt": "music box note bends downward into detune, reversed breath swell, low wet creature growl lands, creepy toy, no scream"
+ },
+ {
+  "id": "TF-02",
+  "cue": "turnRare",
+  "trigger": "true-form turn, legendary+",
+  "priority": "P0",
+  "length": "2.8 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + procedural",
+  "prompt": "cute chime warps and drops an octave, deep throat rattle, dripping goo tail, unsettling"
+ },
+ {
+  "id": "TF-03",
+  "cue": "turnSecret",
+  "trigger": "true-form turn, mythic/secret",
+  "priority": "P1",
+  "length": "3.2 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + procedural",
+  "prompt": "toy lullaby breaks, sub hit, many-layered low growl with wet clicks, eerie"
+ },
+ {
+  "id": "TF-04",
+  "cue": "trueIdle",
+  "trigger": "true form idle near player",
+  "priority": "P1",
+  "length": "2 to 4 s",
+  "type": "one-shot x4 variants, 3D",
+  "route": "SA3 SFX",
+  "prompt": "small cute creature voice slowed down, low breathy gurgle, quiet, wet"
+ },
+ {
+  "id": "TF-05",
+  "cue": "trueMove",
+  "trigger": "true form moves / lunges",
+  "priority": "P2",
+  "length": "0.6 s",
+  "type": "one-shot x3",
+  "route": "SA3 SFX",
+  "prompt": "wet rubbery scuttle, squishy footsteps, short"
+ },
+ {
+  "id": "TF-06",
+  "cue": "cuteIdle",
+  "trigger": "cute creature idle chirp",
+  "priority": "P2",
+  "length": "0.5 s",
+  "type": "one-shot x4",
+  "route": "SA3 SFX",
+  "prompt": "tiny cute squeak chirp, rubber toy, happy"
+ },
+ {
+  "id": "TF-07",
+  "cue": "RippleTelegraph",
+  "trigger": "Ripplejaw telegraph",
+  "priority": "P1",
+  "length": "1.0 s",
+  "type": "one-shot",
+  "route": "procedural + SA3",
+  "prompt": "rising bubble cue, accelerating bloop, tension"
+ },
+ {
+  "id": "TF-08",
+  "cue": "RippleSplash",
+  "trigger": "Ripplejaw splash",
+  "priority": "P1",
+  "length": "0.8 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "big water splash with low thud, pond sized"
+ },
+ {
+  "id": "GO-01",
+  "cue": "GoreChomp",
+  "trigger": "goo chomp",
+  "priority": "P1",
+  "length": "0.35 s",
+  "type": "one-shot x3",
+  "route": "SA3 SFX",
+  "prompt": "cartoon chomp, rubbery bite, squishy, playful"
+ },
+ {
+  "id": "GO-02",
+  "cue": "GoreSquelch",
+  "trigger": "goo squelch",
+  "priority": "P1",
+  "length": "0.5 s",
+  "type": "one-shot x3",
+  "route": "SA3 SFX",
+  "prompt": "stylized soft goo squelch, thick slime, short"
+ },
+ {
+  "id": "GO-03",
+  "cue": "GoreBubbles",
+  "trigger": "goo bubble tail",
+  "priority": "P1",
+  "length": "0.8 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "bubbling slime with sparkle tail, soft pops"
+ },
+ {
+  "id": "MU-01",
+  "cue": "musicPebble",
+  "trigger": "day music, Pebble Pond",
+  "priority": "P0",
+  "length": "60 to 90 s",
+  "type": "loop",
+  "route": "keep APMOfficial 1847672718",
+  "prompt": "(existing) fingerpicked acoustic soft loop"
+ },
+ {
+  "id": "MU-02",
+  "cue": "musicMistwood",
+  "trigger": "day music, lake 2",
+  "priority": "P1",
+  "length": "60 to 90 s",
+  "type": "loop",
+  "route": "keep APMOfficial 1847004066",
+  "prompt": "(existing) warm synth pad seamless"
+ },
+ {
+  "id": "MU-03",
+  "cue": "musicGlacier",
+  "trigger": "day music, lake 3",
+  "priority": "P1",
+  "length": "60 to 90 s",
+  "type": "loop",
+  "route": "keep APMOfficial 1838887362",
+  "prompt": "(existing) soft celesta slow"
+ },
+ {
+  "id": "MU-04",
+  "cue": "musicBlood",
+  "trigger": "Blood Moon music",
+  "priority": "P1",
+  "length": "60 s",
+  "type": "loop",
+  "route": "keep APMOfficial 1845194881",
+  "prompt": "(existing) dark low motif seamless loop"
+ },
+ {
+  "id": "MU-05",
+  "cue": "musicNight",
+  "trigger": "night base music",
+  "priority": "P0",
+  "length": "75 s",
+  "type": "loop",
+  "route": "SA3 Music",
+  "prompt": "slow creepy music box lullaby in D minor, soft low drone, sparse, toy piano, uneasy but gentle, seamless loop"
+ },
+ {
+  "id": "MU-06",
+  "cue": "duskTransition",
+  "trigger": "dusk, 30 s",
+  "priority": "P0",
+  "length": "30 s",
+  "type": "one-shot",
+  "route": "SA3 Music + procedural",
+  "prompt": "dusk transition, music box slowing down and detuning, wind rising softly, crickets beginning"
+ },
+ {
+  "id": "MU-07",
+  "cue": "dawnResolve",
+  "trigger": "dawn after Night Howl",
+  "priority": "P1",
+  "length": "8 s",
+  "type": "one-shot",
+  "route": "SA3 Music",
+  "prompt": "dawn resolve, warm rising chimes into major key, birds waking, relief"
+ },
+ {
+  "id": "AM-01",
+  "cue": "bedPebble",
+  "trigger": "Pebble Pond bed",
+  "priority": "P0",
+  "length": "60 s",
+  "type": "loop",
+  "route": "keep ProSoundEffects 9113665498",
+  "prompt": "(existing) shore lap quiet water"
+ },
+ {
+  "id": "AM-02",
+  "cue": "bedHub",
+  "trigger": "Hub bed",
+  "priority": "P1",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX",
+  "prompt": "quiet toy village ambience, soft breeze, distant wind chimes, gentle water"
+ },
+ {
+  "id": "AM-03",
+  "cue": "washRain",
+  "trigger": "rain weather",
+  "priority": "P2",
+  "length": "60 s",
+  "type": "loop",
+  "route": "keep ProSoundEffects 9112852668",
+  "prompt": "(existing) mild rain wash"
+ },
+ {
+  "id": "AM-04",
+  "cue": "washWind",
+  "trigger": "wind weather",
+  "priority": "P2",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX / Sonniss",
+  "prompt": "soft wind through reeds, airy, gentle"
+ },
+ {
+  "id": "AM-05",
+  "cue": "spotBird",
+  "trigger": "day spot sound",
+  "priority": "P2",
+  "length": "2 s",
+  "type": "one-shot, 3D",
+  "route": "SA3 SFX",
+  "prompt": "single distant small bird chirp, meadow"
+ },
+ {
+  "id": "NI-01",
+  "cue": "bedNight",
+  "trigger": "night ambience bed",
+  "priority": "P0",
+  "length": "80 s",
+  "type": "loop",
+  "route": "SA3 SFX + Sonniss wind",
+  "prompt": "night pond ambience, slow water lapping, low wind along a tall wall, distant creaks, sparse drips, eerie calm"
+ },
+ {
+  "id": "NI-02",
+  "cue": "nightCrickets",
+  "trigger": "night insect layer",
+  "priority": "P1",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX",
+  "prompt": "soft night crickets, sparse, slightly slowed, quiet"
+ },
+ {
+  "id": "NI-03",
+  "cue": "spotCreak",
+  "trigger": "night spot sound",
+  "priority": "P2",
+  "length": "2 s",
+  "type": "one-shot, 3D x3",
+  "route": "Sonniss",
+  "prompt": "wooden tower creak, slow, old timber"
+ },
+ {
+  "id": "NI-04",
+  "cue": "spotOwl",
+  "trigger": "night spot sound",
+  "priority": "P2",
+  "length": "2 s",
+  "type": "one-shot, 3D",
+  "route": "SA3 SFX",
+  "prompt": "distant owl hoot, single, soft"
+ },
+ {
+  "id": "NI-05",
+  "cue": "nightWhisper",
+  "trigger": "rare night spot",
+  "priority": "P2",
+  "length": "3 s",
+  "type": "one-shot, 3D",
+  "route": "SA3 SFX",
+  "prompt": "faint airy whisper of movement in fog, no words, subtle"
+ },
+ {
+  "id": "NI-06",
+  "cue": "bannerWarn",
+  "trigger": "banner 20 s before an event",
+  "priority": "P0",
+  "length": "1.5 s",
+  "type": "one-shot",
+  "route": "procedural",
+  "prompt": "low soft bell with reversed swell, warning but not loud, toy-like"
+ },
+ {
+  "id": "PE-01",
+  "cue": "eclipseStart",
+  "trigger": "Purple Eclipse begins",
+  "priority": "P0",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + Music",
+  "prompt": "glass dome shimmer with deep soft swell, violet magic, awe and unease"
+ },
+ {
+  "id": "PE-02",
+  "cue": "eclipseLoop",
+  "trigger": "during Purple Eclipse",
+  "priority": "P0",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 Music",
+  "prompt": "slow glassy shimmer pulses over dark drone pad, mysterious, spacious, seamless"
+ },
+ {
+  "id": "PE-03",
+  "cue": "eclipseEnd",
+  "trigger": "Purple Eclipse ends",
+  "priority": "P1",
+  "length": "2.5 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "shimmer fading downward with soft airy release"
+ },
+ {
+  "id": "AS-01",
+  "cue": "ashStart",
+  "trigger": "Ash Storm begins",
+  "priority": "P0",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "dry wind gust rising with hissing ash, muffled, dusty"
+ },
+ {
+  "id": "AS-02",
+  "cue": "ashLoop",
+  "trigger": "during Ash Storm",
+  "priority": "P0",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX + Sonniss",
+  "prompt": "purple ash storm wind, dry hiss, fine grit pattering, muffled low rumble, seamless loop"
+ },
+ {
+  "id": "AS-03",
+  "cue": "ashGust",
+  "trigger": "gust spot during storm",
+  "priority": "P2",
+  "length": "3 s",
+  "type": "one-shot x3",
+  "route": "SA3 SFX",
+  "prompt": "single dry gust of wind with gritty particles"
+ },
+ {
+  "id": "AS-04",
+  "cue": "ashEnd",
+  "trigger": "Ash Storm ends",
+  "priority": "P1",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "wind dying down, last grit falling, settling"
+ },
+ {
+  "id": "DB-01",
+  "cue": "bellsStart",
+  "trigger": "Drowned Bells begins",
+  "priority": "P0",
+  "length": "4 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + Sonniss bell",
+  "prompt": "underwater bell toll, slow, pitch bent, bubbles rising"
+ },
+ {
+  "id": "DB-02",
+  "cue": "bellsLoop",
+  "trigger": "during Drowned Bells",
+  "priority": "P0",
+  "length": "70 s",
+  "type": "loop",
+  "route": "Sonniss bells + underwater processing",
+  "prompt": "distant rusted bells ringing slowly underwater, muffled, irregular, bubbles, eerie, seamless"
+ },
+ {
+  "id": "DB-03",
+  "cue": "lanternCreak",
+  "trigger": "lanterns along shore",
+  "priority": "P2",
+  "length": "1.5 s",
+  "type": "one-shot, 3D x3",
+  "route": "Sonniss",
+  "prompt": "rusty lantern swaying creak with faint chain rattle"
+ },
+ {
+  "id": "DB-04",
+  "cue": "bellClaim",
+  "trigger": "player finds the Bell (bait reward)",
+  "priority": "P1",
+  "length": "1.5 s",
+  "type": "one-shot",
+  "route": "procedural + bell layer",
+  "prompt": "small clear bell ring with bubble sparkle, reward"
+ },
+ {
+  "id": "DB-05",
+  "cue": "bellsEnd",
+  "trigger": "Drowned Bells ends",
+  "priority": "P1",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "last bell fading underwater, bubbles settling"
+ },
+ {
+  "id": "EY-01",
+  "cue": "eyesStart",
+  "trigger": "Eyes in the Treeline begins",
+  "priority": "P0",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + procedural",
+  "prompt": "sudden hush, ambience sucked away, faint double blink click, creepy quiet"
+ },
+ {
+  "id": "EY-02",
+  "cue": "eyesLoop",
+  "trigger": "during Eyes in the Treeline",
+  "priority": "P0",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX",
+  "prompt": "near silent night forest, very low drone, occasional twig snap, something watching, seamless"
+ },
+ {
+  "id": "EY-03",
+  "cue": "eyeBlink",
+  "trigger": "near an eye pair",
+  "priority": "P1",
+  "length": "0.4 s",
+  "type": "one-shot, 3D x3",
+  "route": "procedural",
+  "prompt": "tiny wet double blink, soft, close"
+ },
+ {
+  "id": "EY-04",
+  "cue": "eyeTap",
+  "trigger": "player taps eyes for treat",
+  "priority": "P1",
+  "length": "0.5 s",
+  "type": "one-shot",
+  "route": "procedural + SA3",
+  "prompt": "small surprised squeak then treat pop, cute-creepy"
+ },
+ {
+  "id": "EY-05",
+  "cue": "eyesEnd",
+  "trigger": "eyes close / event ends",
+  "priority": "P1",
+  "length": "2 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "soft rustle retreating into trees, ambience returning"
+ },
+ {
+  "id": "LR-01",
+  "cue": "riftStart",
+  "trigger": "Lake Rift opens",
+  "priority": "P0",
+  "length": "4 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "lake surface tearing open, sucking portal, deep warped tone, water spiralling, purple energy"
+ },
+ {
+  "id": "LR-02",
+  "cue": "riftLoop",
+  "trigger": "during Lake Rift (3D at centre)",
+  "priority": "P0",
+  "length": "60 s",
+  "type": "loop",
+  "route": "SA3 SFX",
+  "prompt": "swirling portal hum over water vortex, low pulsing, goo dripping, seamless loop"
+ },
+ {
+  "id": "LR-03",
+  "cue": "gooRain",
+  "trigger": "goo rain during rift and finale",
+  "priority": "P1",
+  "length": "40 s",
+  "type": "loop",
+  "route": "SA3 SFX",
+  "prompt": "thick slime droplets falling on water and ground, soft plops, playful gross"
+ },
+ {
+  "id": "LR-04",
+  "cue": "riftEnd",
+  "trigger": "Lake Rift closes",
+  "priority": "P1",
+  "length": "3 s",
+  "type": "one-shot",
+  "route": "SA3 SFX",
+  "prompt": "portal snapping shut with watery gulp, bubbles"
+ },
+ {
+  "id": "NH-01",
+  "cue": "howlStart",
+  "trigger": "Night Howl finale begins",
+  "priority": "P0",
+  "length": "6 s",
+  "type": "one-shot",
+  "route": "SA3 SFX + procedural",
+  "prompt": "long eerie howl from a strange lake creature, not a wolf, layered with breathy choir, fog shaking, haunting"
+ },
+ {
+  "id": "NH-02",
+  "cue": "howlLoop",
+  "trigger": "during finale",
+  "priority": "P1",
+  "length": "45 s",
+  "type": "loop",
+  "route": "SA3 Music",
+  "prompt": "tense finale underscore, slow pulsing drone, distant howl echoes, building toward dawn"
+ },
+ {
+  "id": "NH-03",
+  "cue": "howlEnd",
+  "trigger": "finale ends, dawn",
+  "priority": "P0",
+  "length": "8 s",
+  "type": "one-shot",
+  "route": "= MU-07",
+  "prompt": "(reuse dawn resolve)"
+ }
+]

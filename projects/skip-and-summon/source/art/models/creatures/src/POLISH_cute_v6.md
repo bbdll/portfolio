@@ -1,0 +1,33 @@
+- 101 Mossback Minnow wears a three-leaf sprout above a kitten smile. Two tiny teal stitches sit in one eye.
+- 102 Puddle Newt grins sideways over stubby toes and a curled tail. A teal fleck hides under one catchlight.
+- 103 Bubble Toad balances two bubbles above a wide-eyed laugh. One eye has a teal pinprick.
+- 104 Reedsnap Pike has a butter-yellow button snout and three soft reed fins. Two pale dots hint at a button eye.
+- 105 Dewfin Axolotl has starry eyes, a deep smile and six pink gills tipped with dew. One star has a teal fleck below it.
+- 106 Lilyshell Turtle peeks out under a pink water lily with a tiny smiling beak. One eye catches a spot of teal.
+- 107 Pondlight Koi sings under a bow-tied lamp. A teal dot sits beneath one heart-shaped reflection.
+- 108 Thunderbelly Toad laughs over a gold star on its round drum belly. One raised lower lid frames a teal glint.
+- 109 Willowisp Serpent carries a mint bobble above its round head. Two fine teal stitches sit below one star reflection.
+- 110 Mudcrown rests its caramel cheeks between gold slippers and a pearl-tipped crown. One eye holds two short teal threads.
+- 201 Fogfin Perch has pear-shaped eyes, a tiny open smile and paired fan fins. One eye reflects a teal speck.
+- 202 Lantern Tadpole shares heart-shaped highlights with its little smiling lantern. Each face has one teal pinprick.
+- 203 Mistray curls its wingtips up around a broad grin. Two teal stitches hide under one catchlight.
+- 204 Hollow Eel wears a coral bow on its doughnut curl. One eye has a teal glint above the crooked smile.
+- 205 Barkclaw Crab cups its cheeks between round leaf-tipped mittens. One eye has a tiny teal spot.
+- 206 Glimmer Gar has a short upturned bill and three firefly stars on each flank. A teal fleck sits below one eye star.
+- 207 Hush Jelly wears a sky-blue bow over a scalloped bell and short tassels. One lashed eye has a teal glint.
+- 208 Stagfin Sturgeon has rounded gold antlers and a cream whisker pad. Two teal stitches sit low in one eye.
+- 209 Moonveil Manta carries a crescent above a shy smile and a star on its tail. One eye has a teal pinprick.
+- 210 Fogwarden tucks short flippers against a mint collar with a gold clasp. One pear-shaped eye catches a teal dot.
+- 301 Icicle Smelt has twin ice tufts and a tiny singing mouth. Two pale button holes hide beneath one star reflection.
+- 302 Snowball Puffer has soft snow pearls, little cream brows and a surprised smile. One eye holds a teal fleck.
+- 303 Rime Seal wears a blue bow above a cream muzzle and short whiskers. Two teal stitches sit in one eye.
+- 304 Glint Char pairs slanted mirror highlights with a lopsided grin and peach scales. One reflection has a teal dot below it.
+- 305 Aurora Squid has heart-shaped highlights, two candy bands and curled arms. A teal pinprick hides in one eye.
+- 306 Shardshell Turtle has a plump crystal shell and a crooked smile on its ice-blue beak. One eye has a teal fleck.
+- 307 Prism Narwhal has a short striped horn and a starry grin. Two cream dots suggest button holes in one eye.
+- 308 Bergback Orca has mint eye patches and a low crown of ice blocks. Two pale dots sit inside one eye.
+- 309 Borealis Wyrm frames a sideways smile with a fan of mint buds. Two teal stitches hide below one catchlight.
+- 310 Hoarfrost Titan has a pink forehead heart, starry eyes and thick little flippers. One eye has a teal speck.
+- 901 Crimson Koi has crescent reflections, curled whiskers and a three-petal tail. Two tiny button holes sit below one crescent.
+- 902 Bloodfin Shark has a candy-tipped dorsal fin and a toothless laugh. Two teal stitches show in one eye.
+- 903 Eclipse Serpent has gold ears, a crescent forehead and a kitten smile. One heart-shaped highlight has a teal dot beneath it.

@@ -1,0 +1,49 @@
+econ sim: seeds 1..200
+§5.9 day model
+checkpoint     target        band              p10           p50           p90           status
+Minute 1               8.00  6.00..10.00         16.90         34.00         91.41  FAIL
+  median seed 17  lake Pebble Pond, Flat Slate, Hand, slots 7, filter 0, Night Light 0, index 5/0/0, income 34.00
+Minute 5                150  113..188           190           348           688  FAIL
+  median seed 53  lake Pebble Pond, River Disc, Willow Sling, slots 12, filter 7, Night Light 0, index 7/0/0, income 346
+Minute 30             1,600  1,200..2,000         1,553         5,996        23,047  FAIL
+  median seed 4  lake Mistwood Lake, Moonskipper, Willow Sling, slots 16, filter 12, Night Light 1, index 9/8/0, income 5,971
+Day 1 end            45,600  34,200..57,000        28,152        46,127        89,374  PASS
+  median seed 19  lake Mistwood Lake, Fogglass, Reed Rod, slots 20, filter 19, Night Light 2, index 9/8/0, income 46,040
+Day 3                45,600  34,200..57,000        99,240       147,252       912,636  FAIL
+  median seed 35  lake Mistwood Lake, Fogglass, Copper Catapult, slots 24, filter 25, Night Light 3, index 9/9/0, income 146,832
+Day 7               547,200  410,400..684,000     1,965,530     2,836,577     4,017,761  FAIL
+  median seed 95  lake Glacier Mirror, Aurora Shard, Tide Cannon, slots 24, filter 31, Night Light 4, index 9/9/9, income 2,821,522
+
+Mistwood unlock   p10 16.64 min (Day 1)   p50 26.05 min (Day 1)   p90 30.00 min (Day 1)   by 35 min 100.0%
+Glacier unlock    p10 103.76 min (through Day 2.5)   p50 135.00 min (Day 3)   p90 153.75 min (Day 4)   by Day 3 73.5%
+Earnings by minute 30   p10 1,953,500   p50 3,421,932   p90 12,902,622   target >= 988,884
+
+Day 3 lower-median seed 35  income 146,832  active 16.5%  sales 0.05%  gross 1,709,696,202
+  online 282,655,482  offline 1,226,659,140  quest 199,465,200  login 0.00  sales 916,380
+Day 3 upper-median seed 96  active 16.0%  sales 0.04%
+[FAIL] Minute 1 income/s p50  expected 6.00 .. 10.00 (±25% of 8.00)  actual 34.00
+[FAIL] Minute 5 income/s p50  expected 113 .. 188 (±25% of 150)  actual 348
+[FAIL] Minute 30 income/s p50  expected 1,200 .. 2,000 (±25% of 1,600)  actual 5,996
+[PASS] Day 1 end income/s p50  expected 34,200 .. 57,000 (±25% of 45,600)  actual 46,127
+[FAIL] Day 3 income/s p50  expected 34,200 .. 57,000 (±25% of 45,600)  actual 147,252
+[FAIL] Day 7 income/s p50  expected 410,400 .. 684,000 (±25% of 547,200)  actual 2,836,577
+[PASS] Mistwood median unlock  expected 22 .. 45 min  actual 26.05 min (Day 1)
+[PASS] Glacier median unlock  expected Day 2.5 .. Day 4  actual 135.00 min (Day 3)
+[PASS] Mistwood share by 35 min  expected >= 50%  actual 100.0%
+[PASS] Glacier share by end of Day 3  expected >= 50%  actual 73.5%
+[PASS] Earnings by minute 30  expected >= 988,884  actual 3,421,932
+[FAIL] Day 3 median seed active aquarium share  expected >= 35% of that day's gross  actual 16.53%
+[PASS] Day 3 median seed sale share  expected <= 3% of that day's gross  actual 0.05%
+seeds 200, failed checks 6
+
+cadence fixture  flight 2.76s  at 1.5× 1.84s  throws/h 1956.52  ratio 4.348  manual 450/h  shards 990/h
+§5.9 farming (8-seed mean, shards include expected Blood +5 at 5%)
+row                      coins/hour        coins/day  catches/h     shards/h
+Free manual               165430462       3970331100      450.0       1744.4
+Free perfect              169051714       4057241130     1590.0       6926.4
+Paid Auto/Turbo           340708478       8177003460     3260.0      11899.1
+Full-bucket sale          166102200       3986452800      450.0       1744.4
+Matched-gear tank         164160000       3939840000        0.0          0.0
+paid active / free manual active = 2.060 (limit 6)
+Day 3 median-seed sale share 0.05%
+Day 3 median-seed active aquarium share 16.53%

@@ -1,0 +1,81 @@
+{
+  "name": "SkipAndSummon",
+  "servePort": 34872,
+  "servePlaceIds": [109101017289047],
+  "globIgnorePaths": ["**/*.spec.luau", "**/.gitkeep"],
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "MainHUD": {
+        "$path": "MainHUD.rbxm"
+      },
+      "Shared": {
+        "$path": "../../common/shared"
+      },
+      "Packages": {
+        "$path": "../../Packages"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "../../common/server"
+      },
+      "ServerPackages": {
+        "$path": "../../ServerPackages"
+      },
+      "Bootstrap": {
+        "$path": "server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "client",
+          "UI": {
+            "$path": "../../common/client/UI"
+          },
+          "Controllers": {
+            "$path": "../../common/client/Controllers"
+          },
+          "Util": {
+            "$path": "../../common/client/Util"
+          }
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 128,
+        "StreamingTargetRadius": 1024,
+        "StreamingIntegrityMode": "MinimumRadiusPause",
+        "StreamOutBehavior": "Opportunistic"
+      },
+      "$path": "world/Map.rbxm"
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "ShadowMap",
+        "GlobalShadows": true,
+        "ClockTime": 14,
+        "Brightness": 2.5,
+        "Ambient": [0.439216, 0.439216, 0.439216],
+        "OutdoorAmbient": [0.560784, 0.639216, 0.721569],
+        "ColorShift_Top": [1, 0.956863, 0.862745],
+        "FogStart": 0,
+        "FogEnd": 100000
+      },
+      "$path": "world/Lighting.rbxm"
+    },
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$path": "world/Materials.rbxm"
+    }
+  }
+}

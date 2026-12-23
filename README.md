@@ -7,7 +7,7 @@ I'm Yiğit, a solo developer working on a Mac. I build Roblox games, web project
 - Games: [Skip and Summon](#skip-and-summon) · [Cat Café RNG](#cat-café-rng)
 - Web: [Shadow Slave Experience](#shadow-slave-experience) · [Forma console](#forma-console)
 - Tools: [Vault Galaxy](#vault-galaxy) · [Discord bot](#discord-bot) · [OLED Black and Apple Watch](#oled-black-and-apple-watch)
-- Video and audio: [SutlacRender](#sutlacrender) · [Music](#music)
+- Audio: [Music](#music)
 - How I work: [Pipelines](#pipelines) · [Agent skills and workflow](#agent-skills-and-workflow)
 
 ## Skip and Summon
@@ -28,7 +28,9 @@ The game runs on a Rojo, Luau and Lune stack with ProfileStore saves and Zap net
 | World | A stud-brick lake hub with aquarium plots, themed lakes, a day/night cycle and locked outer zones |
 | Assets | 151 entries in the uploaded-asset registry |
 
-The game is not published yet, so there are no player numbers to report.
+The game is not published yet, so there are no player numbers to report. The source below is the committed snapshot from commit 4a377b2.
+
+The [source snapshot](projects/skip-and-summon/source/) includes the Luau game code, tests, tools, Blender generators, current models, icons, places and design docs. It also has the lore bible and quest data, plus the sound bible and cue list. Superseded model versions, reference sheets and agent job folders are left out.
 
 ### Creatures and pets
 
@@ -64,13 +66,11 @@ Each creature is a parametric Blender model. The cute forms read as toys at firs
 - `icon_generate.luau`: icon generation.
 - `scan_asset.luau`, `strip_scripts.luau`: the intake gate for free third-party assets. Models are scanned for scripts and stripped before anything is used.
 
-These are samples for reading. They expect the full game repository, which is not included here.
+These are samples for reading. The committed game source is in [projects/skip-and-summon/source/](projects/skip-and-summon/source/).
 
 ## Cat Café RNG
 
-Before Skip and Summon, I built a Roblox game that pairs a cozy cat café with a chance-based collection system. I used Blender scripts to make the key art, thumbnails, icon and pass art. The private Kedi Kafe repository has 207 commits, about 37,000 lines of Luau in `src` and 48 test files.
-
-![Cat Café RNG gameplay](media/projects/cat-cafe-gameplay.jpg)
+Before Skip and Summon, I built a Roblox game that pairs a cozy cat café with a chance-based collection system. I used Blender scripts to make the key art, thumbnails, icon and pass art. [The source is included here](projects/cat-cafe-rng/source/). The Kedi Kafe repository has 207 commits, about 37,000 lines of Luau in `src` and 48 test files.
 
 ![Party thumbnail for Cat Café RNG](media/projects/cat-cafe-thumb-party.jpg)
 
@@ -80,7 +80,7 @@ Before Skip and Summon, I built a Roblox game that pairs a cozy cat café with a
 
 ## Shadow Slave Experience
 
-I built this unofficial WebGL fan project around paintings by NotEpic (X @Logicsterrr). It's a tribute to *Shadow Slave* by Guiltythree / Webnovel. Scrolling moves the camera through First Nightmare, Shadow Core, Awakening and Forgotten Shore. I used Vite, TypeScript and three.js to time the cuts between acts, layer particles and make the Spell HUD type and glitch. Shaders draw the coral, fog, embers and black sun.
+I built this unofficial WebGL fan project around paintings by NotEpic (X @Logicsterrr). It's a tribute to *Shadow Slave* by Guiltythree / Webnovel. Scrolling moves the camera through First Nightmare, Shadow Core, Awakening and Forgotten Shore. I used Vite, TypeScript and three.js to time the cuts between acts, layer particles and make the Spell HUD type and glitch. Shaders draw the coral, fog, embers and black sun. [My code for the site is included here](projects/shadow-slave-experience/source/); the paintings, the soundtrack and a reference write-up are not.
 
 ![Lost from Light, featuring artwork by NotEpic](media/projects/shadow-slave-lost-from-light.jpg)
 
@@ -100,7 +100,7 @@ I built Vault Galaxy 1.1.1 to explore the links between Obsidian notes in 3D. Th
 
 ## Discord bot
 
-I built a Turkish Discord bot for a community that plays 5v5 League of Legends and Valorant matches. Members can organize a match and create a private voice room by joining a channel. The bot also handles server protection, moderation, tickets, levels, an economy, giveaways and a starboard. Members can chat with an AI companion in DMs. The project has 32 commands and 32 test files.
+I built a Turkish Discord bot for a community that plays 5v5 League of Legends and Valorant matches. Members can organize a match and create a private voice room by joining a channel. The bot also handles server protection, moderation, tickets, levels, an economy, giveaways and a starboard. Members can chat with an AI companion in DMs. The project has 32 commands and 32 test files. [The source is included here](projects/discord-bot/source/), without the Poro art.
 
 ![Banner for the 5v5 community bot](media/projects/discord-bot-banner.jpg)
 
@@ -111,14 +111,6 @@ I built a Turkish Discord bot for a community that plays 5v5 League of Legends a
 I made matte black-and-white themes for macOS Terminal, Cursor, VS Code, Claude Code CLI, Codex CLI and Blender. A headless Python script applies the Blender theme. I also prepared a ChatGPT theme import and Stylus styles for claude.ai and chatgpt.com. The [OLED files](projects/oled-themes/) include the theme configs, the five Apple Watch backgrounds and a pairing recommendation for the Modular Ultra face.
 
 ![Spiral, Wave, Orbit, Peaks and Bird Apple Watch backgrounds](media/projects/apple-watch-oled-faces.jpg)
-
-## SutlacRender
-
-I built SutlacRender to turn “In this town...” stories into vertical Roblox-style shorts for TikTok. One command writes the story, generates a voiceover with word timings, plans shots, renders them in Blender and assembles the video. Each run produces a 1080 × 1920 video about 60 to 70 seconds long, a cover and posting metadata. I also use a Remotion project called “blocky” to test the look in stills.
-
-![SutlacRender short cover](media/projects/sutlac-render-cover.jpg)
-
-![Street scene rendered for SutlacRender](media/projects/sutlac-render-street.jpg)
 
 ## Music
 
@@ -144,6 +136,10 @@ Here are five of the skills I use most directly in that workflow.
 
 I've included [24 Obsidian notes](vault/SkipAndSummon/) on creature models, maps, pets, night species, HUD revisions, release checklists and reviews.
 
+## License
+
+My own work in this repository is under the [MIT License](LICENSE). Third-party material keeps its own terms; see the note in the license file.
+
 ## What's not here
 
-The full game source, third-party reference material from my vault, downloaded asset packs, account details and chat logs are left out on purpose. See [docs/EXCLUSIONS.md](docs/EXCLUSIONS.md).
+Third-party reference material from my vault, downloaded asset packs, account details and chat logs are left out on purpose. See [docs/EXCLUSIONS.md](docs/EXCLUSIONS.md).

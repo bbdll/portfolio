@@ -1,0 +1,11 @@
+[UK:Us] harita kuruldu (8 üs)
+[UK:Bant] başladı; olasılıklar: Toz %62, Nebula %25, Kuasar %10, KaraDelik %2.8, Supernova %0.2
+[UK:Veri] başladı (store=UzayKacakcilari_Oyuncu_v1_Studio, sunucu=studio-8dd809b7-6209-41be-904b-85c96b98069a)
+[UK:Ana] Uzay Kaçakçıları M3 hazır
+[UK:Us] zxcxzcxzczxcxzczczxc -> Üs 1 (boş üs: 7)
+[UK:Veri] zxcxzcxzczxcxzczczxc yüklendi (yeni=true, para=300, kayıt=AÇIK)
+[UK:Yaratik] zxcxzcxzczxcxzczczxc: 0 yaratık çizildi, gelir 0/sn
+[UK:Hirsiz] zxcxzcxzczxcxzczczxc kalkan: 9:59 kaldı
+[UK:Bant] zxcxzcxzczxcxzczczxc satın aldı: Zipzip (Toz) -270, yuva 1
+[UK:Us] zxcxzcxzczxcxzczczxc çıktı, Üs 1 boşaldı
+[UK:Veri] zxcxzcxzczxcxzczczxc kaydedildi (para=64, süre=50s, kilit bırakıldı)

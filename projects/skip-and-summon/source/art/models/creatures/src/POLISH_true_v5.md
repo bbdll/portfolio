@@ -1,0 +1,33 @@
+- `101_mossback_minnow` · **Common** — Both flanks unzip into teal-edged rows of teeth. The button eye stays put.
+- `102_puddle_newt` · **Common** — The lower jaw drops past the feet, pulling two violet stitches tight.
+- `103_bubble_toad` · **Uncommon** — A diagonal tear runs from belly to brow. A violet eye peers through the teeth.
+- `104_reedsnap_pike` · **Uncommon** — The snout splits four ways, exposing hooked tips and four combs of teeth.
+- `105_dewfin_axolotl` · **Rare** — Six claws pull the gills apart. The grin cuts sideways under two uneven eyes.
+- `106_lilyshell_turtle` · **Rare** — Two halves of the lily shell lift to expose a giant teal eye behind a fence of teeth.
+- `107_pondlight_koi` · **Epic** — The jaw drops to a point. A purple tongue curls up through the gap and ends in the lure’s teal eye.
+- `108_thunderbelly_toad` · **Legendary** — A lightning bolt tears across the drum. One violet eye stretches the stitches between two broken combs of teeth.
+- `109_willowisp_serpent` · **Mythic** — Seven legs unfold along the S-shaped spine. Two curved fangs flank a vertical slit that spills a curling tongue.
+- `110_mudcrown` · **Secret** — The crown lifts the face open over a seventh eye on the tongue. Two more eyes peer out of the torn mantle.
+- `201_fogfin_perch` · **Common** — A dark shell swallows the button eyes. The snout flares wider than the body, with eighteen hooked teeth inside a teal rim.
+- `202_lantern_tadpole` · **Common** — The lantern opens from cap to base. A purple tongue hangs below the broken frame.
+- `203_mistray` · **Uncommon** — A single grin stretches from wing to wing and curls up into two black hooks.
+- `204_hollow_eel` · **Uncommon** — The hollow center fills with a spiral of teeth. Seven fins turn the outer coil into a saw.
+- `205_barkclaw_crab` · **Rare** — The claws split into two crooked mouths, each with an eye inside. The right one opens wider.
+- `206_glimmer_gar` · **Rare** — The long bill opens lengthwise. Three eyes stare up between two rows of teeth.
+- `207_hush_jelly` · **Epic** — Four eyes hang at different heights inside the hollow bell. Fangs jut down from its scalloped hem.
+- `208_stagfin_sturgeon` · **Legendary** — The antlers fork downward and pull the snout apart. Three violet eyes stare through the gap between the stitches.
+- `209_moonveil_manta` · **Mythic** — A curtain of teeth hangs beneath the moon eye. Smaller eyes climb the torn wings above two trailing ribbons.
+- `210_fogwarden` · **Secret** — Eleven eyes ring the fallen halo. Four fangs curl around a twelfth eye where the seams cross.
+- `301_icicle_smelt` · **Common** — Six ice blades peel forward from the tail, each carrying a comb of inward teeth.
+- `302_snowball_puffer` · **Common** — Uneven quills stretch the shell until two long incisors slip through the cross-stitches.
+- `303_rime_seal` · **Uncommon** — The muzzle splits between two watching tusks. One hooks farther down than the other.
+- `304_glint_char` · **Uncommon** — Two rows of scales flip outward on each flank, exposing teeth along a violet seam.
+- `305_aurora_squid` · **Rare** — One eye fills the mantle above a hooked beak. Two arms curl back up to watch it.
+- `306_shardshell_turtle` · **Rare** — A long neck lunges out of the shell as nine jagged spires rise behind it.
+- `307_prism_narwhal` · **Epic** — The horn splits into three barbed prongs. A teal eye opens in the triangular gap at their base.
+- `308_bergback_orca` · **Legendary** — A diagonal crack opens from cheek to dorsal ridge. Eight eyes line the two banks of ice.
+- `309_borealis_wyrm` · **Mythic** — Eight eyes fan out on the frill. The jaw drops below two long fangs as a violet seam opens along the spine.
+- `310_hoarfrost_titan` · **Secret** — The visor rises into two uneven towers. Six legs brace the stepped jaw as three rows of ice teeth close around an eye.
+- `901_crimson_koi` · **Epic** — Four curved fangs twist around a teal eye. Eight petals peel back, each alternate petal carrying a violet eye.
+- `902_bloodfin_shark` · **Legendary** — The jaw swings down from the gills, stretching two teal threads. Three rows of teeth run the length of the snout.
+- `903_eclipse_serpent` · **Mythic** — Nine curved rays surround a toothed eclipse. Smaller eyes follow the coil to the tail ring.

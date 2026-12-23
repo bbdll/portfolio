@@ -1,0 +1,22 @@
+[UK:Us] harita kuruldu (8 üs)
+[UK:Bant] başladı; olasılıklar: Toz %62, Nebula %25, Kuasar %10, KaraDelik %2.8, Supernova %0.2
+[UK:Veri] DataStore alınamadı, KAYITSIZ MOD: You must publish this place to the web to access DataStore.
+[UK:Veri] başladı (store=YOK, sunucu=studio-efcce4c7-d6e8-41e9-8260-fb089900f32f)
+[UK:Ana] Uzay Kaçakçıları M2 hazır
+[UK:Us] zxcxzcxzczxcxzczczxc -> Üs 1 (boş üs: 7)
+[UK:Veri] zxcxzcxzczxcxzczczxc yüklendi (yeni=true, para=100, kayıt=KAPALI)
+[UK:Yaratik] zxcxzcxzczxcxzczczxc: 0 yaratık çizildi, gelir 0/sn
+[UK:Para] zxcxzcxzczxcxzczczxc: geçersiz ekleme -5 (devcheck)
+[UK:Para] zxcxzcxzczxcxzczczxc: geçersiz ekleme 1.5 (devcheck)
+[UK:Para] zxcxzcxzczxcxzczczxc: geçersiz ekleme nan (devcheck)
+[UK:Test] RNG 100000 çekiliş (gerçek/gösterilen %): Toz 62.02/62.00, Nebula 25.14/25.00, Kuasar 9.84/10.00, KaraDelik 2.80/2.80, Supernova 0.20/0.20
+[UK:Yaratik] zxcxzcxzczxcxzczczxc birleştirdi: Blip Sv2 (yuva 1, boşalan 2,3)
+[UK:Yaratik] zxcxzcxzczxcxzczczxc sattı: Blip Sv2 yuva 1, +37
+[UK:Test] zxcxzcxzczxcxzczczxc: 16/16 kontrol geçti, para 100 -> 337
+[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Scriptable back to Enum.CameraType.Custom
+[UK:Bant] nadir yaratık: KaraDelikAhtapotu (KaraDelik)
+[UK:Bant] zxcxzcxzczxcxzczczxc satın aldı: Blip (Toz) -25, yuva 1
+[UK:Ag] zxcxzcxzczxcxzczczxc: UsseDon geçersiz argüman
+[UK:Ag] zxcxzcxzczxcxzczczxc: UsseDon oran sınırına takıldı
+[UK:Ag] zxcxzcxzczxcxzczczxc: Bildirim istemciden tetiklendi (yok sayıldı)
+[UK:Bant] nadir yaratık: KaraDelikAhtapotu (KaraDelik)

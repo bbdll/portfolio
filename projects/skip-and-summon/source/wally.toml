@@ -1,0 +1,14 @@
+[package]
+name = "yigit/anime-defense"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+private = true
+
+[dependencies]
+fusion = "elttob/fusion@0.3.0"
+trove = "sleitnick/trove@^1"
+signal = "sleitnick/signal@^2"
+
+[server-dependencies]
+profilestore = "lm-loleris/profilestore@^1"

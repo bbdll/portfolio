@@ -1,0 +1,10 @@
+# Üretim çıktıları (tools/catmesh/build_obj.py yeniden üretir)
+build/
+__pycache__/
+*.pyc
+.DS_Store
+# Studio yerel dosyaları
+*.rbxl
+*.rbxlx
+*.lock
+.claude/

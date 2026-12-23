@@ -1,0 +1,14 @@
+.orchestra/logs/
+.orchestra/HANDOFF-archive.md
+build/
+*.rbxl
+*.rbxlx
+refs/
+Packages/
+ServerPackages/
+sourcemap.json
+docs/reviews/econ-sim-report*.txt
+docs/genre-packs/
+docs/agent-reference.md
+
+._*

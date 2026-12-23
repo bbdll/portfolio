@@ -1,0 +1,1059 @@
+:root {
+  --void: #050506;
+  --bone: #c8bba8;
+  --chrome-muted: #a19788;
+  --teal-ghost: #1a3a3c;
+  --rim-crimson: #8b1a1a;
+  --shore-sky: #6a6a6e;
+  --coral-sea: #8c1c22;
+  --header-h: clamp(3.5rem, 3.25rem + 0.6vw, 4rem);
+  --footer-h: 4.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* The loader locks scroll; the gutter stays reserved, so unlocking shifts nothing */
+html {
+  scrollbar-gutter: stable;
+}
+
+html.is-loading {
+  overflow: hidden;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--void);
+  color: var(--bone);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1rem, 1rem + 0.2vw, 1.125rem);
+  line-height: 1.5;
+}
+
+#app {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#gl {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+}
+
+.chrome {
+  position: fixed;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+  pointer-events: none;
+}
+
+.chrome > * {
+  pointer-events: auto;
+}
+
+.chrome.head {
+  top: 0;
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+  padding-bottom: 0.5rem;
+  min-height: var(--header-h);
+  background: rgba(5, 5, 6, 0.88);
+  transition: background-color 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Shore beats 12-14: the header band clears so the grey sky runs to the top edge. The act and sound buttons
+   keep their own 0.92 fill; a soft full-width band along the top edge holds the brand at >= 4.5:1 over the
+   palest fog (about 0.5 behind the letters), then fades out down the sky */
+.is-shore .chrome.head {
+  background-color: rgba(5, 5, 6, 0);
+}
+
+.chrome.head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--header-h) + 4.5rem);
+  z-index: -1;
+  background: linear-gradient(
+    to bottom,
+    rgba(5, 5, 6, 0.55),
+    rgba(5, 5, 6, 0.5) 40%,
+    rgba(5, 5, 6, 0.24) 68%,
+    rgba(5, 5, 6, 0.07) 87%,
+    rgba(5, 5, 6, 0)
+  );
+  opacity: 0;
+  transition: opacity 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+  pointer-events: none;
+}
+
+.is-shore .chrome.head::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chrome.head,
+  .chrome.head::before {
+    transition: none;
+  }
+}
+
+.chrome.foot {
+  bottom: 0;
+  top: auto;
+  align-items: flex-end;
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  padding-top: 2.5rem;
+  background: linear-gradient(
+    to top,
+    var(--void) 0%,
+    rgba(5, 5, 6, 0.94) 55%,
+    rgba(5, 5, 6, 0.65) 82%,
+    transparent 100%
+  );
+  transition: opacity 400ms ease, visibility 0s linear 0s;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.75rem, 0.75rem + 0.12vw, 0.875rem);
+  letter-spacing: 0.04em;
+  color: var(--chrome-muted);
+}
+
+.brand {
+  margin: 0;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.brand-short {
+  display: none;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: center;
+}
+
+.acts button,
+.audio-btn {
+  appearance: none;
+  border: 1px solid rgba(200, 187, 168, 0.25);
+  background: rgba(5, 5, 6, 0.92);
+  color: var(--bone);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.875rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.85rem;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+
+/* Sound toggle: four level bars (ui/audioBars.ts sizes them; flat when muted) */
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.audio-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 0.75rem;
+}
+
+.audio-bars i {
+  display: block;
+  width: 2px;
+  height: 100%;
+  background: currentColor;
+  transform: scaleY(0.2);
+  transform-origin: bottom;
+}
+
+.acts button.is-active {
+  border: 2px solid var(--bone);
+  background: rgba(200, 187, 168, 0.12);
+}
+
+.acts button:focus-visible,
+.audio-btn:focus-visible,
+.nav-toggle:focus-visible,
+.hold-control:focus-visible {
+  outline: 2px solid var(--bone);
+  outline-offset: 2px;
+}
+
+.scroll-track {
+  position: relative;
+  z-index: 1;
+  /* One trailing viewport so max scroll equals the beats' total length */
+  padding-bottom: 100vh;
+}
+
+/* Fixed text stage, inset clear of the header (top) and footer (bottom).
+   Every beat's text sits here; only the current beat's is visible. */
+.beat-text {
+  position: fixed;
+  top: calc(var(--header-h) + 0.75rem);
+  bottom: calc(var(--footer-h) + env(safe-area-inset-bottom, 0px) + 0.5rem);
+  left: 8vw;
+  right: 8vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 8vh;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.beat-display {
+  margin: 0 0 0.9rem;
+  max-width: 14ch;
+  text-wrap: balance;
+  font-weight: 600;
+  font-size: clamp(2.5rem, 2rem + 3.2vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+}
+
+.is-lockup .beat-display {
+  font-weight: 400;
+  font-size: clamp(2.75rem, 2.5rem + 5vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+}
+
+.beat-caption {
+  margin: 0;
+  max-width: 48ch;
+  text-wrap: pretty;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.875rem, 0.85rem + 0.1vw, 1rem);
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: rgba(200, 187, 168, 0.82);
+}
+
+/* Beat 10 (throne) caption: dim kicker tone from the style bible */
+.beat[data-beat="awake"] .beat-caption {
+  color: var(--chrome-muted);
+}
+
+/* Shore (act 3): dim caption tone; a soft shadow where type crosses the grey sky */
+.beat[data-act="3"] .beat-caption,
+.beat-kicker {
+  color: var(--chrome-muted);
+}
+
+.beat[data-act="3"] .beat-text {
+  text-shadow: 0 0 4px rgba(1, 1, 1, 0.3);
+}
+
+.beat-kicker {
+  margin: 0 0 1.1rem;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.875rem);
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+
+/* Caption wipes (ui/stripReveal.ts clips them with the beat's progress). Beats 2-3: a thin mono box, Spell-HUD style,
+   instead of a floating line; the 0.78 void fill keeps bone type >= 5.7:1 even over a white plate */
+.beat-caption[data-reveal="box"] {
+  align-self: flex-start;
+  max-width: min(46ch, 100%);
+  padding: 0.6rem 0.95rem 0.65rem;
+  border: 1px solid rgba(200, 187, 168, 0.28);
+  border-left: 2px solid var(--bone);
+  background: rgba(5, 5, 6, 0.78);
+  color: var(--bone);
+  font-size: clamp(0.8125rem, 0.79rem + 0.1vw, 0.9375rem);
+  letter-spacing: 0.05em;
+}
+
+/* Beat 9: the line rises up a crimson edge */
+.beat-caption[data-reveal="rise"] {
+  align-self: flex-start;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--rim-crimson);
+}
+
+/* Beat 14 strings of fate (ui/seamStrips.ts): tilted strips whose halves meet at the cut line down the middle */
+.seam {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.seam-strip {
+  position: absolute;
+  left: -15vw;
+  width: 130vw;
+}
+
+.seam-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+}
+
+.seam-half.is-l {
+  left: 0;
+}
+
+.seam-half.is-r {
+  right: 0;
+}
+
+.seam-strip.is-line .seam-half {
+  background: rgba(200, 187, 168, 0.72);
+}
+
+.seam-strip.is-band .seam-half {
+  background: rgba(5, 5, 6, 0.5);
+  border-block: 1px solid rgba(200, 187, 168, 0.55);
+}
+
+.is-inverse .seam-half {
+  background: #010101;
+}
+
+/* Coda: light on black, a larger regular-weight lockup revealed word by word */
+.is-coda .beat-display {
+  max-width: 18ch;
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6.4vw, 5.4rem);
+  line-height: 1;
+  letter-spacing: -0.005em;
+}
+
+.coda-word,
+.is-coda .beat-kicker,
+.is-coda .beat-caption {
+  opacity: 0;
+}
+
+.coda-word {
+  display: inline-block;
+  will-change: opacity, transform;
+}
+
+.is-coda .beat-caption {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+}
+
+/* Beat 14 inverse flash: for its few frames the type is ink on the bone field */
+.is-inverse .beat-text,
+.is-inverse .beat-text .beat-caption,
+.is-inverse .chrome,
+.is-inverse .chrome button {
+  color: #010101;
+  text-shadow: none;
+}
+
+.is-inverse .chrome button {
+  border-color: rgba(1, 1, 1, 0.4);
+  background: transparent;
+}
+
+.hold-hint {
+  font-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.875rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--chrome-muted);
+}
+
+.hold-control {
+  position: fixed;
+  z-index: 3;
+  left: 50%;
+  bottom: calc(var(--footer-h) + max(0.75rem, env(safe-area-inset-bottom)));
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+  min-width: 11rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid rgba(200, 187, 168, 0.35);
+  border-radius: 2px;
+  background: rgba(5, 5, 6, 0.92);
+  color: var(--bone);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.875rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.hold-control[hidden] {
+  display: none;
+}
+
+.hold-control__bar {
+  display: block;
+  height: 6px;
+  background: rgba(200, 187, 168, 0.18);
+  overflow: hidden;
+  border-radius: 1px;
+}
+
+.hold-control__fill {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: var(--bone);
+}
+
+.hold-control__text {
+  text-align: center;
+}
+
+/* Hold cursor (ui/holdCursor.ts): a bone disc labelled HOLD / CUT inside the hold and cut windows, for a mouse.
+   Held, it shrinks to a dot inside a ring that fills with the hold. The OS cursor hides only while it shows */
+.has-hold-cursor,
+.has-hold-cursor body {
+  cursor: none;
+}
+
+.has-hold-cursor .chrome {
+  cursor: auto;
+}
+
+.hold-cursor {
+  position: fixed;
+  z-index: 5;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 160ms ease-out, visibility 0s linear 160ms;
+}
+
+.hold-cursor.is-on {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 160ms ease-out;
+}
+
+.hold-cursor__disc {
+  position: absolute;
+  left: -32px;
+  top: -32px;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bone);
+  transform: scale(0.92);
+  transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.hold-cursor.is-on .hold-cursor__disc {
+  transform: scale(1);
+}
+
+/* Pressing is the deliberate half: a slower shrink than the release */
+.hold-cursor.is-held .hold-cursor__disc {
+  transform: scale(0.2);
+  transition-duration: 320ms;
+}
+
+.hold-cursor__label {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-weight: 500;
+  font-size: 0.6875rem;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--void);
+  transition: opacity 120ms ease-out;
+}
+
+.hold-cursor.is-held .hold-cursor__label {
+  opacity: 0;
+}
+
+.hold-cursor__ring {
+  position: absolute;
+  left: -36px;
+  top: -36px;
+  width: 72px;
+  height: 72px;
+  overflow: visible;
+  transform: rotate(-90deg);
+}
+
+.hold-cursor__ring circle {
+  fill: none;
+  stroke: var(--bone);
+  stroke-width: 1.5;
+}
+
+.hold-cursor__track {
+  opacity: 0;
+  transition: opacity 160ms ease-out;
+}
+
+.hold-cursor.is-held .hold-cursor__track {
+  opacity: 0.28;
+}
+
+/* With the disc up, the on-page hint steps back (it returns for keyboard focus and keyboard/touch input) */
+.hold-control {
+  transition: opacity 200ms ease;
+}
+
+.has-hold-cursor .hold-control:not(:focus-visible) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Act-door type (ui/typeset.ts): words keep together; display letters and caption words rise in */
+.tw,
+.tl {
+  display: inline-block;
+}
+
+.tw {
+  white-space: nowrap;
+}
+
+.is-lockup > .is-split {
+  animation: none;
+}
+
+/* Karaoke: one word at a time takes the act's accent while the track plays */
+.tw,
+.coda-word {
+  transition: color 200ms ease;
+}
+
+.beat[data-act="0"] .is-singing .tw:not(.is-said) {
+  color: rgba(200, 187, 168, 0.55);
+}
+
+.beat[data-act="0"] .is-said {
+  color: var(--bone);
+}
+
+.beat[data-act="2"] .is-said {
+  color: var(--rim-crimson);
+}
+
+.beat[data-act="3"] .is-said {
+  color: var(--coral-sea);
+}
+
+/* First-screen entrance, staggered */
+.is-lockup > * {
+  animation: lockup-in 1100ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.is-lockup > :nth-child(2) {
+  animation-delay: 180ms;
+}
+
+@keyframes lockup-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* Loader (ui/loader.ts): the mark over a thin mono box whose bottom edge is the bar. Its type fades in once its
+   two faces are in, so it never swaps fonts on screen */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.25rem;
+  background: var(--void);
+  color: var(--bone);
+  touch-action: none;
+}
+
+.loader__mark,
+.loader__box {
+  opacity: 0;
+  transition: opacity 240ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.loader.has-type .loader__mark,
+.loader.has-type .loader__box {
+  opacity: 1;
+}
+
+.loader__mark {
+  margin: 0;
+  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.75rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.loader__box {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2.5rem;
+  min-width: 15.5rem;
+  padding: 0.55rem 0.8rem 0.6rem;
+  border: 1px solid rgba(200, 187, 168, 0.28);
+  border-left: 2px solid var(--bone);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.loader__label,
+.loader__pct {
+  margin: 0;
+}
+
+.loader__pct {
+  color: var(--chrome-muted);
+}
+
+.loader__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: var(--bone);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* Spell HUD (ui/spellHud.ts): top left in the beat text's column, clear of the header, the bottom-left beat text and
+   the bottom-centre hold control. Same thin box as the beat 2-3 captions; the 0.78 void fill keeps bone >= 5.7:1 */
+.spell-hud {
+  position: fixed;
+  z-index: 2;
+  top: calc(var(--header-h) + 1.25rem);
+  left: 8vw;
+  max-width: min(54ch, 84vw);
+  margin: 0;
+  padding: 0.55rem 0.85rem 0.6rem;
+  border: 1px solid rgba(200, 187, 168, 0.28);
+  border-left: 2px solid var(--hud-accent, var(--bone));
+  background: rgba(5, 5, 6, 0.78);
+  color: var(--bone);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: clamp(0.6875rem, 0.66rem + 0.1vw, 0.8125rem);
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  contain: layout paint;
+}
+
+/* One accent per act on the left edge; the type stays bone */
+.spell-hud[data-act="1"] {
+  --hud-accent: #6e7a8a;
+}
+
+.spell-hud[data-act="2"] {
+  --hud-accent: var(--rim-crimson);
+}
+
+.spell-hud[data-act="3"] {
+  --hud-accent: var(--coral-sea);
+}
+
+.spell-hud__line {
+  display: grid;
+  margin: 0;
+}
+
+/* The ghost holds the full line, so the box is its final size from the first frame; pre-wrap keeps the status
+   panel's columns and the line breaks */
+.spell-hud__ghost,
+.spell-hud__out {
+  grid-area: 1 / 1;
+  white-space: pre-wrap;
+}
+
+.spell-hud__ghost {
+  visibility: hidden;
+}
+
+.spell-hud__ghost::after {
+  content: "";
+  display: inline-block;
+  width: calc(0.6ch + 0.2em);
+}
+
+.spell-hud__caret {
+  display: inline-block;
+  width: 0.6ch;
+  height: 1.05em;
+  margin-left: 0.2em;
+  vertical-align: -0.17em;
+  background: var(--bone);
+  opacity: 0;
+}
+
+.spell-hud.is-on .spell-hud__caret {
+  animation: spell-caret 1.06s steps(1) infinite;
+}
+
+.spell-hud.is-typing .spell-hud__caret {
+  animation: none;
+  opacity: 1;
+}
+
+@keyframes spell-caret {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.progress {
+  position: fixed;
+  z-index: 2;
+  top: calc(var(--header-h) + 0.5rem);
+  bottom: calc(var(--footer-h) + env(safe-area-inset-bottom, 0px));
+  right: max(1rem, env(safe-area-inset-right));
+  width: 1px;
+  background: rgba(200, 187, 168, 0.14);
+  pointer-events: none;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--bone);
+  transform: scaleY(0);
+  transform-origin: top;
+}
+
+.cue {
+  margin: 0;
+  color: var(--chrome-muted);
+}
+
+/* The coda carries the credit, so the footer steps aside (experience.ts) */
+.chrome.foot.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 400ms ease, visibility 0s linear 400ms;
+}
+
+@media (max-width: 699px) {
+  .brand-long {
+    display: none;
+  }
+
+  .brand-short {
+    display: inline;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    appearance: none;
+    border: 1px solid rgba(200, 187, 168, 0.25);
+    background: rgba(5, 5, 6, 0.92);
+    color: var(--bone);
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+  }
+
+  .acts {
+    display: none;
+    position: fixed;
+    z-index: 4;
+    top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+    left: max(1rem, env(safe-area-inset-left));
+    right: max(1rem, env(safe-area-inset-right));
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.75rem;
+    background: rgba(5, 5, 6, 0.96);
+    border: 1px solid rgba(200, 187, 168, 0.2);
+  }
+
+  .acts.is-open {
+    display: flex;
+  }
+
+  .acts button {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .foot .cue {
+    display: none;
+  }
+
+  .beat-text {
+    left: 1.25rem;
+    right: 1.75rem;
+    bottom: calc(var(--footer-h) + max(3.5rem, env(safe-area-inset-bottom)) + 0.25rem);
+  }
+
+  .hold-control {
+    width: min(16rem, calc(100vw - 2.5rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-lockup > * {
+    animation: none;
+  }
+
+  /* A static loader: the mark and the box, no count or bar */
+  .loader__pct,
+  .loader__bar {
+    display: none;
+  }
+
+  .loader__mark,
+  .loader__box {
+    transition: none;
+  }
+
+  .loader__box {
+    min-width: 0;
+  }
+
+  /* The disc sits still on the pointer: no scale, no fades */
+  .hold-cursor,
+  .hold-cursor.is-on,
+  .hold-cursor__disc,
+  .hold-cursor__label,
+  .tw,
+  .coda-word {
+    transition: none;
+  }
+
+  .hold-cursor.is-held .hold-cursor__disc {
+    transform: scale(1);
+  }
+}
+
+/* Spell HUD on a phone: the beat text's insets, a tighter box */
+@media (max-width: 699px) {
+  .spell-hud {
+    top: calc(var(--header-h) + 0.75rem);
+    left: 1.25rem;
+    max-width: calc(100vw - 3rem);
+    padding: 0.45rem 0.7rem 0.5rem;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Spell HUD, reduced motion: whole lines, no caret */
+@media (prefers-reduced-motion: reduce) {
+  .spell-hud__caret {
+    display: none;
+  }
+}
+
+/* Act-boundary cuts (ui/actCuts.ts): void bars that close to black and open on the next act, and a roman numeral on
+   the black. Over the canvas, under the beat text and the chrome. Transform and opacity only */
+.cine {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.cine-bar,
+.cine-veil {
+  position: absolute;
+  background: var(--void);
+  will-change: transform;
+}
+
+.cine-bar.is-top,
+.cine-bar.is-bottom {
+  left: 0;
+  right: 0;
+  height: 50.5%;
+}
+
+.cine-bar.is-top {
+  top: 0;
+  transform: translate3d(0, -100%, 0);
+}
+
+.cine-bar.is-bottom {
+  bottom: 0;
+  transform: translate3d(0, 100%, 0);
+}
+
+.cine-bar.is-left,
+.cine-bar.is-right {
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+}
+
+.cine-bar.is-left {
+  left: 0;
+  transform: translate3d(-100%, 0, 0);
+}
+
+.cine-bar.is-right {
+  right: 0;
+  transform: translate3d(100%, 0, 0);
+}
+
+/* A hairline of bone on the inner edge while the bars travel; gone once they meet */
+.cine-bar::after {
+  content: "";
+  position: absolute;
+  background: rgba(200, 187, 168, 0.22);
+  opacity: var(--edge, 0);
+}
+
+.cine-bar.is-top::after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+}
+
+.cine-bar.is-bottom::after {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+}
+
+.cine-bar.is-left::after {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 1px;
+}
+
+.cine-bar.is-right::after {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+}
+
+.cine-veil {
+  inset: 0;
+  opacity: 0;
+  will-change: opacity;
+}
+
+.cine-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 0;
+  padding-left: 0.32em; /* the tracking's trailing space, so the word sits on centre */
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  line-height: 1;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--bone);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate3d(-50%, -50%, 0);
+  will-change: opacity, transform;
+}
+
+/* A thin bone rule under the numeral, drawn out from the centre as the black lands (--rule, 0..1) */
+.cine-card::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 0.55em);
+  width: 2.6em;
+  height: 1px;
+  margin-left: -1.3em; /* the padding balances the tracking, so the box centre is the numeral's */
+  background: rgba(200, 187, 168, 0.55);
+  transform: scaleX(var(--rule, 0));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cine-bar.is-top,
+  .cine-bar.is-bottom {
+    transform: none;
+    opacity: 0;
+  }
+}

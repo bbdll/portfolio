@@ -1,0 +1,2 @@
+sound	Crate.Inner.Hum	rbxassetid://777
+{"clean":true,"counts":{"Attachment":1,"Decal":1,"MeshPart":1,"Model":1,"Part":9,"ParticleEmitter":1,"Sound":1,"SpecialMesh":1,"SurfaceAppearance":1,"Texture":1,"WeldConstraint":1},"findingCount":0,"findings":[],"sounds":[{"path":"Crate.Inner.Hum","soundId":"rbxassetid://777"}]}

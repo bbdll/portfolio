@@ -1,0 +1,54 @@
+<roblox version="4">
+  <Item class="Model" referent="0">
+    <Properties>
+      <string name="Name">WeldProp</string>
+      <CoordinateFrame name="WorldPivot">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+    </Properties>
+    <Item class="Part" referent="1">
+      <Properties>
+        <string name="Name">Inner</string>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>2</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>4</X>
+          <Y>2</Y>
+          <Z>4</Z>
+        </Vector3>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Weld" referent="2">
+      <Properties>
+        <string name="Name">BadWeld</string>
+        <Ref name="Part0">1</Ref>
+        <Ref name="Part1">null</Ref>
+      </Properties>
+    </Item>
+    <Item class="Motor6D" referent="3">
+      <Properties>
+        <string name="Name">LooseMotor</string>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="4">
+      <Properties>
+        <string name="Name">LooseConstraint</string>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

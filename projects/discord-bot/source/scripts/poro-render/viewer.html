@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#131720}canvas{display:block}</style><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body><script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {KTX2Loader} from 'three/addons/loaders/KTX2Loader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+import {backdrop} from './scene.js';
+const scene=new THREE.Scene();scene.background=await backdrop(THREE);
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(560,440);renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;document.body.append(renderer.domElement);
+const camera=new THREE.PerspectiveCamera(35,560/440,.01,100);camera.position.set(0,1.4,3.5);camera.lookAt(0,.55,0);
+scene.add(new THREE.HemisphereLight(0xcce9f1,0x627b9c,2));const light=new THREE.DirectionalLight(0xffedd6,2.4);light.position.set(2,4,3);scene.add(light);
+const ktx=new KTX2Loader().setTranscoderPath('/node_modules/three/examples/jsm/libs/basis/').detectSupport(renderer);
+const loader=new GLTFLoader().setKTX2Loader(ktx).setMeshoptDecoder(MeshoptDecoder);
+const gltf=await loader.loadAsync('/poro.glb');
+gltf.scene.traverse(o=>{if(o.isMesh)o.frustumCulled=false;});
+const root=new THREE.Group();scene.add(root);root.add(gltf.scene);
+const box=new THREE.Box3().setFromObject(gltf.scene), size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
+const scale=1.5/Math.max(size.x,size.y,size.z);gltf.scene.scale.setScalar(scale);gltf.scene.position.set(-center.x*scale,-box.min.y*scale,-center.z*scale);
+const mixer=new THREE.AnimationMixer(gltf.scene);
+const shadowCanvas=document.createElement('canvas');shadowCanvas.width=128;shadowCanvas.height=128;const sc=shadowCanvas.getContext('2d');const gradient=sc.createRadialGradient(64,64,5,64,64,64);gradient.addColorStop(0,'rgba(14,39,58,.4)');gradient.addColorStop(1,'rgba(14,39,58,0)');sc.fillStyle=gradient;sc.fillRect(0,0,128,128);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(1.9,1.3),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false}));floor.rotation.x=-Math.PI/2;floor.position.y=-.02;scene.add(floor);
+const accessoryGroup=new THREE.Group();scene.add(accessoryGroup);
+let mode='idle', look='yok';
+const mat=(color)=>new THREE.MeshStandardMaterial({color,roughness:.8});
+const prop=(geo,material,x,y,z)=>{const m=new THREE.Mesh(geo,material);m.position.set(x,y,z);accessoryGroup.add(m);return m;};
+window.setLook=(key)=>{look=key;accessoryGroup.clear();
+ if(key==='atki'){const m=prop(new THREE.TorusGeometry(.59,.055,10,48),mat(0x7698b5),0,0,0);m.rotation.x=Math.PI/2;prop(new THREE.BoxGeometry(.12,.3,.045),mat(0x7698b5),.25,-.1,.56);}
+ if(key==='tac'){prop(new THREE.CylinderGeometry(.25,.25,.1,32,true),mat(0xe6bd63),0,0,0);for(let n=0;n<5;n++){const a=n*Math.PI*2/5;prop(new THREE.ConeGeometry(.065,.18,4),mat(0xe6bd63),Math.sin(a)*.23,.12,Math.cos(a)*.23);}}
+ if(key==='gozluk'){for(const x of [-.22,.22]){const lens=prop(new THREE.CircleGeometry(.14,24),mat(0x121925),x,0,0);lens.rotation.y=x*.6;}prop(new THREE.BoxGeometry(.2,.035,.035),mat(0x1b1b23),0,.01,.02);}
+ if(key==='biyik'){for(const side of [-1,1]){const m=prop(new THREE.CapsuleGeometry(.05,.23,6,12),mat(0x5a3623),side*.13,0,0);m.rotation.z=side*1.2;}}
+};
+const cookie=new THREE.Group();const disk=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,.045,24),mat(0xb58550));disk.rotation.x=Math.PI/2;cookie.add(disk);for(let n=0;n<5;n++){const crumb=new THREE.Mesh(new THREE.SphereGeometry(.018,8,6),mat(0x553522));crumb.position.set(Math.sin(n*7)*.08,Math.cos(n*7)*.08,.03);cookie.add(crumb);}cookie.position.set(0,.48,.8);scene.add(cookie);
+const ball=new THREE.Mesh(new THREE.SphereGeometry(.13,24,16),mat(0xe2ecf6));scene.add(ball);
+const zcanvas=document.createElement('canvas');zcanvas.width=256;zcanvas.height=128;const zctx=zcanvas.getContext('2d');zctx.font='bold 60px sans-serif';zctx.fillStyle='#aabbd8';zctx.fillText('z Z',20,90);const zzz=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(zcanvas),transparent:true}));zzz.position.set(.65,1.55,0);zzz.scale.set(.65,.32,1);scene.add(zzz);
+window.setMode=(value)=>{mode=value;cookie.visible=value==='eat';ball.visible=value==='play';zzz.visible=value==='sleep';};window.setMode('idle');
+window.animations=gltf.animations.map(a=>({name:a.name,duration:a.duration}));
+const anchors=new Map(gltf.animations.map(clip=>[clip.name,mixer.clipAction(clip.clone())]));
+window.frame=(name,t,duration)=>{
+ const clip=gltf.animations.find(a=>a.name===name);duration??=clip.duration;
+ mixer.stopAllAction();const action=mixer.clipAction(clip);action.reset().setEffectiveWeight(1).play();mixer.update(t);
+ // Finish on the opening pose instead of cutting an unfinished movement.
+ const blend=Math.min(.45,duration*.2),u=Math.max(0,(t-(duration-blend))/blend),w=u*u*(3-2*u);
+ if(w>0){action.setEffectiveWeight(1-w);const anchor=anchors.get(name);anchor.reset().play();anchor.paused=true;anchor.time=0;anchor.setEffectiveWeight(w);mixer.update(0);}
+ root.position.set(0,0,0);root.updateMatrixWorld(true);gltf.scene.traverse(o=>{if(o.isSkinnedMesh){o.skeleton.update();o.computeBoundingBox();}});
+ const box=new THREE.Box3().setFromObject(gltf.scene,true),ac=box.getCenter(new THREE.Vector3());
+ const phase=t/duration,hop=mode==='play'?Math.sin(Math.PI*phase)**2*.25:0;
+ root.position.set(-ac.x,-box.min.y+hop,-ac.z);root.updateMatrixWorld(true);
+ const headBox=box.translate(root.position);camera.position.set(0,mode==='play'?1.9:1.6,mode==='play'?4.3:3.5);camera.lookAt(0,mode==='play'?1:.77,0);floor.position.set(0,-.02,0);
+ const le=gltf.scene.getObjectByName('L_Eye').getWorldPosition(new THREE.Vector3());const re=gltf.scene.getObjectByName('R_Eye').getWorldPosition(new THREE.Vector3());const eyes=le.add(re).multiplyScalar(.5);
+ if(look==='tac')accessoryGroup.position.set(0,headBox.max.y-.04,0);
+ if(look==='atki')accessoryGroup.position.set(0,headBox.min.y+.28,0);
+ if(look==='gozluk')accessoryGroup.position.set(eyes.x,eyes.y,eyes.z+.24);
+ if(look==='biyik')accessoryGroup.position.set(eyes.x,eyes.y-.17,eyes.z+.4);
+ cookie.position.set(0,.48,.8);cookie.rotation.z=Math.sin(phase*Math.PI*2)*.15;
+ ball.position.set(Math.sin(phase*Math.PI*2)*.75,.14,.75);
+ zzz.position.set(.65,1.55+Math.sin(phase*Math.PI*2)*.05,0);
+ renderer.render(scene,camera);
+};
+window.frame('Idle1',0);window.ready=true;
+</script></body></html>

@@ -1,0 +1,2 @@
+sound	CleanProp.Chirp	rbxassetid://999
+{"clean":true,"counts":{"Model":1,"Motor6D":1,"Part":2,"Sound":1,"Weld":1,"WeldConstraint":1},"findingCount":0,"findings":[],"sounds":[{"path":"CleanProp.Chirp","soundId":"rbxassetid://999"}]}

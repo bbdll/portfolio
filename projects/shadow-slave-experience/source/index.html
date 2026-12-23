@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lost from Light — A Shadow Slave Fan Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="loader" class="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <p class="loader__mark">Lost from Light</p>
+      <div class="loader__box">
+        <p class="loader__label">Spell loading</p>
+        <p class="loader__pct" aria-hidden="true"><span id="loader-pct">000</span>%</p>
+        <span class="loader__bar" id="loader-bar" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div id="app">
+      <canvas id="gl"></canvas>
+
+      <header class="chrome head">
+        <p class="brand">
+          <span class="brand-long">Lost from Light</span>
+          <span class="brand-short">Lost</span>
+        </p>
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="acts-nav"
+          aria-label="Open acts menu"
+        >
+          Acts
+        </button>
+        <nav class="acts" id="acts-nav" aria-label="Acts">
+          <button type="button" data-act="0" class="is-active">Nightmare</button>
+          <button type="button" data-act="1">Core</button>
+          <button type="button" data-act="2">Awaken</button>
+          <button type="button" data-act="3">Shore</button>
+        </nav>
+        <button
+          type="button"
+          id="audio-toggle"
+          class="audio-btn"
+          aria-pressed="false"
+          aria-label="Sound"
+        >
+          <span class="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="audio-label">Sound off</span>
+        </button>
+      </header>
+
+      <button type="button" id="hold-control" class="hold-control" hidden aria-pressed="false">
+        <span class="hold-control__bar" aria-hidden="true">
+          <span class="hold-control__fill"></span>
+        </span>
+        <span class="hold-control__text">Hold</span>
+      </button>
+
+      <!-- Beat sections are generated from src/data/beats.ts -->
+      <main class="scroll-track" id="scroll-track"></main>
+
+      <!-- Spell HUD (src/ui/spellHud.ts): the typed copy is visual only; the live region speaks each line once -->
+      <div id="spell-hud" class="spell-hud" aria-hidden="true">
+        <p class="spell-hud__line">
+          <span class="spell-hud__ghost"></span>
+          <span class="spell-hud__out"><span class="spell-hud__typed"></span><span class="spell-hud__caret"></span></span>
+        </p>
+      </div>
+      <p id="spell-hud-live" class="sr-only" aria-live="polite"></p>
+
+      <div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+
+      <footer class="chrome foot">
+        <p>Unofficial fan experience — Shadow Slave © Guiltythree / Webnovel</p>
+        <p id="cue-label" class="cue">cue: —</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

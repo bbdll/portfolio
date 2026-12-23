@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kedi Kafe Taslağı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+	--page: #fdf6ef; --ink: #3d2a35; --muted: #8a7480; --card: #ffffff; --line: #f0e2d8;
+	--cream: #fff6ec; --pink: #f7b8c8; --pink-d: #e98aa4; --mint: #bde8d2; --mint-d: #6cc59b;
+	--lav: #cdbdf2; --lav-d: #9d86e0; --sky: #bfddf7; --sky-d: #6fa9e0; --butter: #ffe3a3; --butter-d: #f2b84b;
+	--plum: #4a3040; --cash: #ffcf4d;
+	--t-common: #b9b3bd; --t-uncommon: #7fd18b; --t-rare: #5fb4ff; --t-epic: #b57bff; --t-legendary: #ffb238;
+	--t-mythic: #ff5f8f; --t-secret: #3b3b58; --t-divine: #fff1a8; --t-celestial: #7ef0ff; --t-unique: #ff78c8;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) { --page: #211a1f; --ink: #f6ebe4; --muted: #b9a5ae; --card: #2c2329; --line: #3d3238; }
+}
+:root[data-theme="dark"] { --page: #211a1f; --ink: #f6ebe4; --muted: #b9a5ae; --card: #2c2329; --line: #3d3238; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.55 Nunito, system-ui, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 28px 16px 60px; }
+h1, h2, h3 { font-family: Fredoka, Nunito, sans-serif; line-height: 1.2; }
+h1 { font-size: clamp(26px, 5vw, 38px); margin: 0 0 6px; }
+h2 { font-size: 24px; margin: 44px 0 8px; }
+h3 { font-size: 18px; margin: 22px 0 8px; }
+p { margin: 6px 0 12px; }
+.lede { color: var(--muted); max-width: 70ch; }
+.tag { display: inline-block; font: 700 12px Nunito; padding: 3px 10px; border-radius: 99px; background: var(--butter); color: var(--plum); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.note { font-size: 14px; color: var(--muted); }
+ul.tight { margin: 6px 0 10px; padding-left: 20px; } ul.tight li { margin: 3px 0; }
+figure { margin: 0; } figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: Fredoka; font-weight: 600; }
+.swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+.sw { width: 92px; } .sw i { display: block; height: 52px; border-radius: 14px; border: 3px solid var(--plum); }
+.sw b { display: block; font: 700 13px Nunito; margin-top: 4px; } .sw span { font-size: 12px; color: var(--muted); }
+.tiers { display: flex; flex-wrap: wrap; gap: 8px; }
+.tier { font: 700 13px Fredoka; padding: 6px 12px; border-radius: 99px; border: 3px solid var(--plum); color: var(--plum); }
+
+/* ── Oyun içi bileşenler (telefon yatay çerçevesinde, cqw ölçekli) ── */
+.phone { width: 100%; max-width: 844px; aspect-ratio: 844 / 390; margin: 0 auto; border-radius: 26px; padding: 8px; background: #171217; box-shadow: 0 12px 30px rgba(40,20,30,.25); }
+.screen { position: relative; width: 100%; height: 100%; border-radius: 19px; overflow: hidden; container-type: inline-size; background: #cfe6f5 center/cover no-repeat; font-family: Fredoka, sans-serif; color: var(--plum); }
+.topbar { position: absolute; left: 0; right: 0; top: 0; height: 7.5cqw; background: linear-gradient(rgba(0,0,0,.18), transparent); }
+.rbx { position: absolute; top: 1.4cqw; left: 1.6cqw; width: 4.4cqw; height: 4.4cqw; border-radius: 1.2cqw; background: rgba(20,20,25,.55); }
+.pill { position: absolute; display: flex; align-items: center; gap: .9cqw; background: var(--cream); border: .45cqw solid var(--plum); border-radius: 99cqw; box-shadow: 0 .45cqw 0 var(--plum); padding: .6cqw 1.8cqw .6cqw .7cqw; font-weight: 700; font-size: 2.5cqw; }
+.coin { width: 3.4cqw; height: 3.4cqw; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff3c4, var(--cash) 55%, #e39a1d); border: .35cqw solid var(--plum); display: grid; place-items: center; font-size: 1.8cqw; }
+.rate { font-size: 1.7cqw; color: #2f9e62; margin-left: .4cqw; }
+.lvl { position: absolute; top: 1.3cqw; left: 7.2cqw; display: flex; align-items: center; gap: .8cqw; }
+.lvl .badge { width: 5cqw; height: 5cqw; border-radius: 50%; background: var(--lav); border: .45cqw solid var(--plum); box-shadow: 0 .4cqw 0 var(--plum); display: grid; place-items: center; font-weight: 700; font-size: 2.2cqw; }
+.lvl .bar { width: 13cqw; height: 1.8cqw; border-radius: 99cqw; background: var(--cream); border: .35cqw solid var(--plum); overflow: hidden; }
+.lvl .bar i { display: block; height: 100%; width: 64%; background: linear-gradient(90deg, var(--lav-d), var(--pink-d)); }
+.side { position: absolute; left: 1.6cqw; top: 13cqw; display: flex; flex-direction: column; gap: 1.2cqw; }
+.ibtn { position: relative; width: 6.6cqw; height: 6.6cqw; border-radius: 1.9cqw; border: .45cqw solid var(--plum); box-shadow: 0 .55cqw 0 var(--plum); display: grid; place-items: center; font-size: 3.2cqw; }
+.ibtn small { position: absolute; bottom: -2.4cqw; left: 50%; transform: translateX(-50%); font-size: 1.35cqw; font-weight: 600; color: #fff; text-shadow: 0 0 .5cqw var(--plum), 0 .2cqw 0 var(--plum); white-space: nowrap; }
+.dot { position: absolute; top: -.8cqw; right: -.8cqw; width: 2.3cqw; height: 2.3cqw; border-radius: 50%; background: #ff5f7e; border: .35cqw solid var(--plum); font-size: 1.3cqw; color: #fff; display: grid; place-items: center; }
+.quest { position: absolute; right: 1.6cqw; top: 9cqw; width: 23cqw; background: rgba(255,246,236,.94); border: .45cqw solid var(--plum); border-radius: 2cqw; box-shadow: 0 .5cqw 0 var(--plum); padding: 1.1cqw 1.4cqw; font-size: 1.55cqw; }
+.quest h4 { margin: 0 0 .6cqw; font-size: 1.8cqw; display: flex; justify-content: space-between; }
+.qrow { margin: .7cqw 0; } .qbar { height: 1.3cqw; border-radius: 99cqw; background: #f1e3d6; border: .3cqw solid var(--plum); overflow: hidden; margin-top: .3cqw; }
+.qbar i { display: block; height: 100%; background: var(--mint-d); }
+.event { position: absolute; right: 1.6cqw; top: 1.4cqw; background: var(--lav); border: .45cqw solid var(--plum); border-radius: 99cqw; box-shadow: 0 .4cqw 0 var(--plum); padding: .5cqw 1.6cqw; font-size: 1.7cqw; font-weight: 600; }
+.float { position: absolute; font-weight: 700; font-size: 1.8cqw; color: #fff; text-shadow: 0 0 .5cqw var(--plum), 0 .25cqw 0 var(--plum); }
+.boxbar { position: absolute; left: 50%; bottom: 2cqw; transform: translateX(-50%); display: flex; align-items: flex-end; gap: 1.4cqw; }
+.arrow { width: 5cqw; height: 5cqw; border-radius: 50%; background: var(--cream); border: .45cqw solid var(--plum); box-shadow: 0 .45cqw 0 var(--plum); display: grid; place-items: center; font-size: 2.4cqw; margin-bottom: 1.2cqw; }
+.open { width: 25cqw; background: linear-gradient(var(--pink), var(--pink-d)); border: .5cqw solid var(--plum); border-radius: 2.6cqw; box-shadow: 0 .8cqw 0 var(--plum); padding: 1cqw 1.6cqw 1.2cqw; text-align: center; color: #fff; text-shadow: 0 .25cqw 0 var(--plum); }
+.open b { display: block; font-size: 3cqw; } .open span { font-size: 1.55cqw; }
+.auto { width: 9cqw; background: var(--mint); border: .45cqw solid var(--plum); border-radius: 2cqw; box-shadow: 0 .55cqw 0 var(--plum); padding: .6cqw; text-align: center; font-size: 1.6cqw; font-weight: 700; margin-bottom: .6cqw; }
+.guar { position: absolute; left: 50%; bottom: 15.5cqw; transform: translateX(-50%); background: var(--butter); border: .4cqw solid var(--plum); border-radius: 99cqw; padding: .4cqw 1.6cqw; font-size: 1.55cqw; font-weight: 600; white-space: nowrap; }
+.decor { position: absolute; right: 1.6cqw; bottom: 2.4cqw; }
+/* açılış sahnesi */
+.dim { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(181,123,255,.55), rgba(40,20,45,.82) 60%); }
+.rays { position: absolute; left: 50%; top: 46%; width: 90cqw; height: 90cqw; transform: translate(-50%,-50%); background: repeating-conic-gradient(from 0deg, rgba(255,255,255,.16) 0 7deg, transparent 7deg 22deg); border-radius: 50%; mask: radial-gradient(circle, #000 20%, transparent 62%); -webkit-mask: radial-gradient(circle, #000 20%, transparent 62%); }
+.revealcard { position: absolute; left: 50%; top: 47%; transform: translate(-50%,-50%); width: 30cqw; background: var(--cream); border: .6cqw solid var(--plum); border-radius: 3cqw; box-shadow: 0 1cqw 0 var(--plum), 0 0 6cqw rgba(181,123,255,.9); padding: 1.4cqw; text-align: center; }
+.revealcard img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 2cqw; border: .45cqw solid var(--plum); display: block; }
+.tierband { display: inline-block; margin-top: -2.4cqw; position: relative; background: var(--t-epic); color: #fff; text-shadow: 0 .25cqw 0 var(--plum); border: .45cqw solid var(--plum); border-radius: 99cqw; padding: .3cqw 2.2cqw; font-weight: 700; font-size: 2.1cqw; }
+.newtag { position: absolute; top: .4cqw; right: .4cqw; transform: rotate(10deg); background: #ff5f7e; color: #fff; border: .4cqw solid var(--plum); border-radius: 1cqw; padding: .2cqw 1cqw; font-weight: 700; font-size: 1.7cqw; }
+.catname { font-size: 2.5cqw; font-weight: 700; margin: .6cqw 0 .2cqw; }
+.chips { display: flex; justify-content: center; gap: .7cqw; font-size: 1.45cqw; } .chips span { background: #fff; border: .3cqw solid var(--plum); border-radius: 99cqw; padding: .1cqw 1cqw; }
+.btnrow { position: absolute; left: 50%; bottom: 2.4cqw; transform: translateX(-50%); display: flex; gap: 1.6cqw; }
+.b { border: .5cqw solid var(--plum); border-radius: 2.2cqw; box-shadow: 0 .7cqw 0 var(--plum); padding: 1cqw 2.6cqw; font-weight: 700; font-size: 2.2cqw; color: #fff; text-shadow: 0 .25cqw 0 var(--plum); }
+.firstbanner { position: absolute; left: 50%; top: 3cqw; transform: translateX(-50%) rotate(-2deg); background: var(--butter); border: .5cqw solid var(--plum); border-radius: 1.6cqw; box-shadow: 0 .5cqw 0 var(--plum); padding: .5cqw 2.4cqw; font-weight: 700; font-size: 2.6cqw; }
+.skip { position: absolute; right: 2cqw; top: 2cqw; font-size: 1.6cqw; color: #fff; opacity: .85; }
+/* panel (Index / Mağaza) */
+.panelbg { position: absolute; inset: 0; background: rgba(60,35,50,.45); backdrop-filter: blur(3px); }
+.panel { position: absolute; left: 6cqw; right: 6cqw; top: 5.5cqw; bottom: 3cqw; background: var(--cream); border: .6cqw solid var(--plum); border-radius: 3cqw; box-shadow: 0 .9cqw 0 var(--plum); padding: 1.6cqw 2cqw; }
+.ptitle { display: flex; align-items: center; justify-content: space-between; font-weight: 700; font-size: 3cqw; }
+.close { width: 4.6cqw; height: 4.6cqw; border-radius: 50%; background: #ff8fa6; border: .45cqw solid var(--plum); box-shadow: 0 .4cqw 0 var(--plum); display: grid; place-items: center; color: #fff; font-size: 2.4cqw; }
+.tabs { display: flex; gap: .8cqw; margin: 1.2cqw 0; flex-wrap: wrap; }
+.tab { font-size: 1.55cqw; font-weight: 600; border: .35cqw solid var(--plum); border-radius: 99cqw; padding: .25cqw 1.3cqw; background: #fff; }
+.tab.on { color: #fff; text-shadow: 0 .2cqw 0 var(--plum); }
+.progress { font-size: 1.6cqw; display: flex; align-items: center; gap: 1cqw; }
+.progress .qbar { flex: 1; height: 1.8cqw; }
+.cards { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1.1cqw; margin-top: 1.2cqw; }
+.cc { position: relative; background: #fff; border: .4cqw solid var(--plum); border-radius: 1.6cqw; padding: .5cqw; text-align: center; font-size: 1.3cqw; font-weight: 600; }
+.cc img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 1cqw; display: block; }
+.cc .edge { position: absolute; left: 0; right: 0; bottom: 0; height: .9cqw; border-radius: 0 0 1.2cqw 1.2cqw; }
+.cc.unknown img { filter: brightness(0) opacity(.35); }
+.shopgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4cqw; margin-top: 1.2cqw; }
+.pass { background: #fff; border: .45cqw solid var(--plum); border-radius: 2cqw; box-shadow: 0 .5cqw 0 var(--plum); padding: 1.2cqw; text-align: center; font-size: 1.45cqw; }
+.pass .ico { font-size: 4.4cqw; line-height: 1.2; } .pass b { display: block; font-size: 1.9cqw; }
+.robux { display: inline-block; margin-top: .8cqw; background: var(--mint-d); color: #fff; text-shadow: 0 .2cqw 0 var(--plum); border: .35cqw solid var(--plum); border-radius: 99cqw; padding: .2cqw 1.4cqw; font-weight: 700; font-size: 1.7cqw; }
+.odds { position: absolute; right: 2cqw; bottom: 2cqw; font-size: 1.5cqw; background: #fff; border: .35cqw solid var(--plum); border-radius: 99cqw; padding: .2cqw 1.2cqw; }
+.checks li { margin: 5px 0; }
+.qs li { margin: 8px 0; }
+</style>
+</head>
+<body>
+<main>
+<span class="tag">Taslak v1: onayına sunuluyor</span>
+<h1>Kedi Kafe: harita ve arayüz taslağı</h1>
+<p class="lede">Bu sayfa yön belirlemek için. Hiçbir şey oyuna girmedi. Ekranlarda gördüğün kediler, Studio'daki gerçek modellerimizden alınmış portreler. Oyun içi yazılar İngilizce (oyunun varsayılan dili), açıklamalar Türkçe. Beğenmediğin her şeyi söyle, Studio'ya geçmeden değiştiririm.</p>
+
+<h2>1. Stil rehberi</h2>
+<p>Kedilerle aynı dil: pastel dolgu, kalın koyu kontur, yuvarlak köşe, "basılabilir" görünen butonlar (altta sert gölge). Roblox'un varsayılan gri arayüzü hiçbir yerde kullanılmaz.</p>
+<div class="grid2">
+	<div class="card">
+		<h3>Renkler</h3>
+		<div class="swatches">
+			<div class="sw"><i style="background:#fff6ec"></i><b>Krem</b><span>panel zemini</span></div>
+			<div class="sw"><i style="background:#f7b8c8"></i><b>Pudra</b><span>ana eylem</span></div>
+			<div class="sw"><i style="background:#bde8d2"></i><b>Nane</b><span>onay / Auto</span></div>
+			<div class="sw"><i style="background:#cdbdf2"></i><b>Lavanta</b><span>seviye, etkinlik</span></div>
+			<div class="sw"><i style="background:#bfddf7"></i><b>Bebek mavisi</b><span>bilgi</span></div>
+			<div class="sw"><i style="background:#ffe3a3"></i><b>Tereyağı</b><span>garanti, ipucu</span></div>
+			<div class="sw"><i style="background:#4a3040"></i><b>Mürdüm</b><span>kontur ve yazı</span></div>
+		</div>
+	</div>
+	<div class="card">
+		<h3>Nadirlik renkleri</h3>
+		<div class="tiers">
+			<span class="tier" style="background:var(--t-common)">Common</span>
+			<span class="tier" style="background:var(--t-uncommon)">Uncommon</span>
+			<span class="tier" style="background:var(--t-rare)">Rare</span>
+			<span class="tier" style="background:var(--t-epic)">Epic</span>
+			<span class="tier" style="background:var(--t-legendary)">Legendary</span>
+			<span class="tier" style="background:var(--t-mythic)">Mythic</span>
+			<span class="tier" style="background:var(--t-secret);color:#fff">Secret</span>
+			<span class="tier" style="background:var(--t-divine)">Divine</span>
+			<span class="tier" style="background:var(--t-celestial)">Celestial</span>
+			<span class="tier" style="background:var(--t-unique)">Unique</span>
+		</div>
+		<h3>Yazı ve ölçü</h3>
+		<ul class="tight">
+			<li><b>Başlık ve sayılar:</b> Fredoka One (Roblox'ta hazır). <b>Metin:</b> Builder Sans.</li>
+			<li>Dokunma hedefi en az 48 px. Ana "Open Box" butonu telefonda en az 64 px yüksekliğinde.</li>
+			<li>Konumlar ölçekli (Scale). Çentik ve Roblox üst çubuğu için güvenli alan korunur.</li>
+			<li>Aynı anda en fazla bir ana eylem öne çıkar; diğerleri daha sakin tonda.</li>
+		</ul>
+	</div>
+</div>
+
+<h2>2. Harita: Pati Kasabası</h2>
+<p>Her sunucuda 8 oyuncu var. Kafeler bir meydanın çevresinde halka şeklinde dizili ve vitrin camları meydana bakıyor. Böylece herkes birbirinin kedilerini görüyor. Meydandan her kafeye yürümek yaklaşık 8–10 sn sürüyor.</p>
+<div class="card">
+<figure>
+<svg viewBox="0 0 800 520" role="img" aria-label="Kasaba planı: ortada meydan, çevresinde 8 kafe" style="width:100%;height:auto;display:block">
+	<defs>
+		<radialGradient id="g" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#e9f6dc"/><stop offset="1" stop-color="#cfe8c1"/></radialGradient>
+	</defs>
+	<rect x="0" y="0" width="800" height="520" rx="24" fill="url(#g)"/>
+	<g stroke="#e9d3bf" stroke-width="26" stroke-linecap="round" fill="none">
+		<path d="M400 260 L400 60"/><path d="M400 260 L400 460"/><path d="M400 260 L140 260"/><path d="M400 260 L660 260"/>
+		<path d="M400 260 L215 105"/><path d="M400 260 L585 105"/><path d="M400 260 L215 415"/><path d="M400 260 L585 415"/>
+	</g>
+	<g stroke="#d8bda6" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" fill="none" opacity=".8">
+		<path d="M400 250 L400 70"/><path d="M400 270 L400 450"/>
+	</g>
+	<circle cx="400" cy="260" r="118" fill="#f6e6d4" stroke="#4a3040" stroke-width="4"/>
+	<circle cx="400" cy="260" r="86" fill="none" stroke="#e9d3bf" stroke-width="3" stroke-dasharray="6 8"/>
+	<circle cx="400" cy="260" r="26" fill="#bfddf7" stroke="#4a3040" stroke-width="3"/>
+	<text x="400" y="266" text-anchor="middle" font-family="Fredoka" font-size="13" fill="#4a3040">🐟</text>
+	<g font-family="Fredoka" font-size="11" fill="#4a3040" text-anchor="middle">
+		<rect x="332" y="196" width="72" height="30" rx="10" fill="#f7b8c8" stroke="#4a3040" stroke-width="2.5"/><text x="368" y="215">Box Counter</text>
+		<rect x="410" y="196" width="66" height="30" rx="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2.5"/><text x="443" y="215">Index</text>
+		<rect x="320" y="292" width="78" height="30" rx="10" fill="#ffe3a3" stroke="#4a3040" stroke-width="2.5"/><text x="359" y="311">Leaderboards</text>
+		<rect x="404" y="292" width="74" height="30" rx="10" fill="#bde8d2" stroke="#4a3040" stroke-width="2.5"/><text x="441" y="311">Event Stage</text>
+		<rect x="300" y="245" width="44" height="30" rx="10" fill="#fff" stroke="#4a3040" stroke-width="2.5"/><text x="322" y="264">Cart</text>
+	</g>
+	<g font-family="Fredoka" font-size="12" fill="#4a3040" text-anchor="middle">
+		<g transform="translate(400 52)"><rect x="-58" y="-30" width="116" height="60" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><rect x="-40" y="22" width="80" height="12" rx="4" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><text y="0">Café 1</text><text y="15" font-size="10" fill="#8a7480">★ 7 · $1.2M/s</text></g>
+		<g transform="translate(400 468)"><rect x="-58" y="-30" width="116" height="60" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><rect x="-40" y="-34" width="80" height="12" rx="4" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><text y="0">Café 5</text><text y="15" font-size="10" fill="#8a7480">★ 3 · $820/s</text></g>
+		<g transform="translate(118 260)"><rect x="-58" y="-30" width="116" height="60" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><rect x="60" y="-26" width="12" height="52" rx="4" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><text y="0">Café 7</text><text y="15" font-size="10" fill="#8a7480">★ 5 · $44K/s</text></g>
+		<g transform="translate(682 260)"><rect x="-58" y="-30" width="116" height="60" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><rect x="-72" y="-26" width="12" height="52" rx="4" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><text y="0">Café 3</text><text y="15" font-size="10" fill="#8a7480">★ 2 · $96/s</text></g>
+		<g transform="translate(196 90) rotate(-40)"><rect x="-54" y="-28" width="108" height="56" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><text y="0">Café 8</text><text y="15" font-size="10" fill="#8a7480">★ 4</text></g>
+		<g transform="translate(604 90) rotate(40)"><rect x="-54" y="-28" width="108" height="56" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><text y="0">Café 2</text><text y="15" font-size="10" fill="#8a7480">★ 6</text></g>
+		<g transform="translate(196 430) rotate(40)"><rect x="-54" y="-28" width="108" height="56" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><text y="0">Café 6</text><text y="15" font-size="10" fill="#8a7480">★ 1</text></g>
+		<g transform="translate(604 430) rotate(-40)"><rect x="-54" y="-28" width="108" height="56" rx="16" fill="#fff6ec" stroke="#4a3040" stroke-width="3.5"/><text y="0">Café 4</text><text y="15" font-size="10" fill="#8a7480">★ 8</text></g>
+	</g>
+	<g fill="#9fd48b" stroke="#4a3040" stroke-width="2.5">
+		<circle cx="70" cy="70" r="20"/><circle cx="730" cy="70" r="18"/><circle cx="60" cy="460" r="22"/><circle cx="740" cy="455" r="20"/>
+		<circle cx="300" cy="120" r="12"/><circle cx="500" cy="120" r="12"/><circle cx="300" cy="400" r="12"/><circle cx="500" cy="400" r="12"/>
+	</g>
+	<g fill="#f7b8c8" stroke="#4a3040" stroke-width="2"><circle cx="270" cy="185" r="7"/><circle cx="530" cy="335" r="7"/><circle cx="265" cy="330" r="6"/><circle cx="535" cy="182" r="6"/></g>
+</svg>
+<figcaption>Kuş bakışı plan. Mavi şerit = kafenin meydana bakan vitrin camı. Kafe kartlarında sahibin yıldızı ve saniyelik geliri tabelada görünür (vitrin ve rekabet). Yeşil daireler ağaç, pembe noktalar yün yumağı süsleri.</figcaption>
+</figure>
+</div>
+<div class="grid2" style="margin-top:16px">
+	<div class="card">
+		<h3>Meydanda neler var</h3>
+		<ul class="tight">
+			<li><b>Box Counter:</b> kutu satın alma ve olasılık tabloları.</li>
+			<li><b>Index Kitaplığı:</b> koleksiyon ve satır ödülleri.</li>
+			<li><b>Leaderboards:</b> 3 pano (gelir, haftalık Kafe Puanı, haftanın en nadir çekilişi).</li>
+			<li><b>Event Stage:</b> Cat Party ve güzellik yarışması.</li>
+			<li><b>Box Cart:</b> 5 dakikada bir özel stok.</li>
+			<li>Ortada balık çeşmesi (buluşma noktası).</li>
+		</ul>
+	</div>
+	<div class="card">
+		<h3>Görünüm</h3>
+		<ul class="tight">
+			<li>Sabit "altın saat" ışığı, yumuşak gölge, hafif parlama ve pastel renk düzeltme.</li>
+			<li>Kutu gibi değil yuvarlak formlar: ağaçlar ve çitler kedilerdeki gibi koddan üretilmiş yumuşak mesh'ler.</li>
+			<li>Hava durumu etkinliklere bağlı: Catnip Rain sırasında gökyüzü leylak rengine döner.</li>
+			<li>Performans: uzaktaki kafelerde kediler düşük ayrıntıda, yakındaki 10–12 kedi tam animasyonlu.</li>
+		</ul>
+	</div>
+</div>
+
+<h3>Kafenin içi</h3>
+<div class="card">
+<figure>
+<svg viewBox="0 0 800 430" role="img" aria-label="Kafe iç planı" style="width:100%;height:auto;display:block">
+	<rect x="40" y="20" width="720" height="360" rx="22" fill="#f6e2cf" stroke="#4a3040" stroke-width="4"/>
+	<g stroke="#e8ceb7" stroke-width="1">
+		<path d="M76 20V380M112 20V380M148 20V380M184 20V380M220 20V380M256 20V380M292 20V380M328 20V380M364 20V380M400 20V380M436 20V380M472 20V380M508 20V380M544 20V380M580 20V380M616 20V380M652 20V380M688 20V380M724 20V380"/>
+		<path d="M40 56H760M40 92H760M40 128H760M40 164H760M40 200H760M40 236H760M40 272H760M40 308H760M40 344H760"/>
+	</g>
+	<g font-family="Fredoka" font-size="12" fill="#4a3040" text-anchor="middle">
+		<rect x="60" y="30" width="150" height="16" rx="6" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><rect x="330" y="30" width="150" height="16" rx="6" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><text x="400" y="66" fill="#8a7480">arka pencereler (pervaz = kedi yeri)</text>
+		<rect x="590" y="30" width="150" height="16" rx="6" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/>
+		<rect x="360" y="370" width="80" height="20" rx="6" fill="#f7b8c8" stroke="#4a3040" stroke-width="2.5"/><text x="400" y="408">Kapı (meydana bakar)</text>
+		<rect x="60" y="360" width="280" height="14" rx="5" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/><rect x="460" y="360" width="280" height="14" rx="5" fill="#bfddf7" stroke="#4a3040" stroke-width="2"/>
+		<rect x="70" y="250" width="150" height="60" rx="14" fill="#fff6ec" stroke="#4a3040" stroke-width="3"/><text x="145" y="276">Tezgâh</text><text x="145" y="292" font-size="10" fill="#8a7480">sipariş, servis</text>
+		<rect x="250" y="290" width="70" height="50" rx="12" fill="#ffe3a3" stroke="#4a3040" stroke-width="3"/><text x="285" y="318">Box Spot</text>
+		<g><circle cx="560" cy="240" r="26" fill="#fff" stroke="#4a3040" stroke-width="3"/><circle cx="560" cy="200" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/><circle cx="560" cy="280" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/></g>
+		<g><circle cx="680" cy="240" r="26" fill="#fff" stroke="#4a3040" stroke-width="3"/><circle cx="680" cy="200" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/><circle cx="680" cy="280" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/></g>
+		<g><rect x="585" y="110" width="80" height="48" rx="14" fill="#fff" stroke="#4a3040" stroke-width="3"/><circle cx="570" cy="134" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/><circle cx="680" cy="134" r="10" fill="#cdbdf2" stroke="#4a3040" stroke-width="2"/></g>
+		<text x="620" y="330" fill="#8a7480">Müşteri masaları (koltuk = mor)</text>
+		<rect x="80" y="80" width="64" height="64" rx="14" fill="#bde8d2" stroke="#4a3040" stroke-width="3"/><text x="112" y="116">Kedi ağacı</text>
+		<circle cx="210" cy="120" r="22" fill="#f7b8c8" stroke="#4a3040" stroke-width="3"/><text x="210" y="160">Minder</text>
+		<rect x="270" y="96" width="44" height="34" rx="6" fill="#e9d3bf" stroke="#4a3040" stroke-width="3"/><text x="292" y="150">Kutu</text>
+		<circle cx="360" cy="200" r="14" fill="#ffe3a3" stroke="#4a3040" stroke-width="3"/><text x="360" y="232">Mama kabı</text>
+		<circle cx="450" cy="150" r="12" fill="#f7b8c8" stroke="#4a3040" stroke-width="2.5"/><text x="450" y="180">Yumak</text>
+		<text x="230" y="215" fill="#8a7480">Kedi alanı (24 kediye kadar)</text>
+	</g>
+	<g font-size="18" text-anchor="middle"><text x="160" y="200">🐈</text><text x="330" y="160">🐈</text><text x="200" y="250">🐈</text><text x="430" y="220">🐈</text><text x="520" y="180">🐈</text></g>
+</svg>
+<figcaption>Izgara hücresi = 2 × 2 stud (kafe 40 × 32 stud). Dekorlar hücrelere oturur, kapıdan her koltuğa ve oyun yerine her zaman bir yol kalır (Decor modülü). Ön cephe camdan: dışarıdan geçen oyuncular kedileri görür.</figcaption>
+</figure>
+</div>
+
+<h2>3. Oyun içi ekranlar (telefon, yatay)</h2>
+<p>Önce mobil düşünüldü, çünkü en dar ekran o. Aynı düzen bilgisayar ve tablette ölçeklenir.</p>
+
+<h3>3a. Ana ekran (HUD)</h3>
+<div class="phone"><div class="screen" style="background-image:url(IMG_HUD)">
+	<div class="topbar"></div><div class="rbx"></div>
+	<div class="lvl"><div class="badge">12</div><div class="bar"><i></i></div></div>
+	<div class="pill" style="left:50%;top:1.2cqw;transform:translateX(-50%)"><span class="coin">$</span>1.24M<span class="rate">+2.3K/s</span></div>
+	<div class="event">🌧 Catnip Rain 02:41</div>
+	<div class="side">
+		<div class="ibtn" style="background:var(--lav)">📖<small>Index</small></div>
+		<div class="ibtn" style="background:var(--mint)">🌿<small>Skills</small><span class="dot">2</span></div>
+		<div class="ibtn" style="background:var(--sky)">⬆<small>Upgrades</small></div>
+		<div class="ibtn" style="background:var(--butter)">🛍<small>Shop</small></div>
+	</div>
+	<div class="quest"><h4><span>Daily Quests</span><span>2/3</span></h4>
+		<div class="qrow">Open 30 boxes · 22/30<div class="qbar"><i style="width:73%"></i></div></div>
+		<div class="qrow">Serve 10 customers · 10/10 ✓<div class="qbar"><i style="width:100%"></i></div></div>
+		<div class="qrow">Pet 10 cats · 4/10<div class="qbar"><i style="width:40%"></i></div></div>
+	</div>
+	<span class="float" style="left:12cqw;top:31cqw">+$42/s</span>
+	<span class="float" style="left:40cqw;top:27cqw">+$180/s</span>
+	<span class="float" style="left:77cqw;top:32cqw">+$9/s</span>
+	<div class="guar">🎁 Next box: guaranteed Rare!</div>
+	<div class="boxbar">
+		<div class="arrow">◀</div>
+		<div class="open"><b>Open Cozy Box</b><span>$1,100 · Luck ×1.5 · 10th box Lucky!</span></div>
+		<div class="arrow">▶</div>
+		<div class="auto">AUTO<br>off</div>
+	</div>
+	<div class="decor"><div class="ibtn" style="background:var(--pink)">🪑<small>Decorate</small></div></div>
+</div></div>
+<p class="note">Üstte para ve saniyelik gelir, solda seviye, sağda etkinlik sayacı ve günlük görevler (katlanabilir). Solda dört menü var. Altta tek büyük ana eylem: kutu türü oklarla seçilir. Kedilerin üstünde "+$X/s" sadece yakındaki ~6 kedide ve Legendary+ kedilerde görünür (sade etiket kararı).</p>
+
+<h3>3b. Kutu açılışı (Epic)</h3>
+<div class="phone"><div class="screen" style="background-image:url(IMG_HUD)">
+	<div class="dim"></div><div class="rays"></div>
+	<div class="firstbanner">✨ Your first Epic! ✨</div>
+	<div class="skip">Tap to skip ›</div>
+	<div class="revealcard">
+		<span class="newtag">NEW</span>
+		<img src="IMG_bengal" alt="Bengal kedi portresi">
+		<span class="tierband">EPIC</span>
+		<div class="catname">Golden Bengal</div>
+		<div class="chips"><span>Size 1.24 · Big</span><span>+$40/s</span></div>
+	</div>
+	<div class="btnrow">
+		<div class="b" style="background:var(--mint-d)">Put in Café</div>
+		<div class="b" style="background:var(--sky-d)">To Storage</div>
+	</div>
+</div></div>
+<p class="note">Nadirlik arttıkça kutlama büyür: Common 0.8 sn … Legendary+ 4 sn ve sunucu duyurusu. Oyuncunun ilk Rare ve Epic'inde ayrıca bant çıkar. Her zaman atlanabilir.</p>
+
+<h3>3c. Index (koleksiyon)</h3>
+<div class="phone"><div class="screen" style="background-image:url(IMG_HUD)">
+	<div class="panelbg"></div>
+	<div class="panel">
+		<div class="ptitle"><span>📖 Cat Index</span><span class="close">✕</span></div>
+		<div class="tabs"><span class="tab on" style="background:var(--lav-d)">All</span><span class="tab">Common</span><span class="tab">Uncommon</span><span class="tab">Rare</span><span class="tab">Epic</span><span class="tab">Legendary</span><span class="tab">Mythic+</span></div>
+		<div class="progress">42 / 310<div class="qbar"><i style="width:13.5%;background:var(--lav-d)"></i></div>Row reward: 🎁 at 50</div>
+		<div class="cards">
+			<div class="cc"><img src="IMG_tabby" alt=""><span class="edge" style="background:var(--t-common)"></span>Tabby</div>
+			<div class="cc"><img src="IMG_tuxedo" alt=""><span class="edge" style="background:var(--t-common)"></span>Tuxedo</div>
+			<div class="cc"><img src="IMG_calico" alt=""><span class="edge" style="background:var(--t-common)"></span>Calico</div>
+			<div class="cc"><img src="IMG_siamese" alt=""><span class="edge" style="background:var(--t-uncommon)"></span>Siamese</div>
+			<div class="cc"><img src="IMG_persian" alt=""><span class="edge" style="background:var(--t-rare)"></span>Persian</div>
+			<div class="cc"><img src="IMG_mainecoon" alt=""><span class="edge" style="background:var(--t-rare)"></span>Maine Coon</div>
+			<div class="cc"><img src="IMG_bengal" alt=""><span class="edge" style="background:var(--t-rare)"></span>Bengal</div>
+			<div class="cc unknown"><img src="IMG_persian" alt=""><span class="edge" style="background:var(--t-epic)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_tabby" alt=""><span class="edge" style="background:var(--t-epic)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_mainecoon" alt=""><span class="edge" style="background:var(--t-legendary)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_calico" alt=""><span class="edge" style="background:var(--t-legendary)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_siamese" alt=""><span class="edge" style="background:var(--t-mythic)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_tuxedo" alt=""><span class="edge" style="background:var(--t-secret)"></span>???</div>
+			<div class="cc unknown"><img src="IMG_bengal" alt=""><span class="edge" style="background:var(--t-unique)"></span>???</div>
+		</div>
+	</div>
+</div></div>
+<p class="note">Görülmemiş kediler siluet olarak durur ("???"), kartın alt şeridi nadirliği gösterir. Her 50 kedide satır ödülü. Index yüzdesi gelire en fazla +%50 bonus verir.</p>
+
+<h3>3d. Mağaza (gamepass ve kutular)</h3>
+<div class="phone"><div class="screen" style="background-image:url(IMG_HUD)">
+	<div class="panelbg"></div>
+	<div class="panel">
+		<div class="ptitle"><span>🛍 Shop</span><span class="close">✕</span></div>
+		<div class="tabs"><span class="tab">Boxes</span><span class="tab on" style="background:var(--mint-d)">Passes</span><span class="tab">Treats</span><span class="tab">Café Themes</span></div>
+		<div class="shopgrid">
+			<div class="pass"><div class="ico">🍀</div><b>Lucky Paws</b>+0.5 luck, forever<br><span class="robux">R$ 299</span></div>
+			<div class="pass"><div class="ico">🤖</div><b>Auto Box</b>Open boxes automatically<br><span class="robux">R$ 149</span></div>
+			<div class="pass"><div class="ico">📦</div><b>Big Storage</b>+50 storage slots<br><span class="robux">R$ 199</span></div>
+			<div class="pass" style="background:var(--butter)"><div class="ico">👑</div><b>VIP</b>Gold sign, VIP lounge, +10% tips<br><span class="robux">R$ 499</span></div>
+		</div>
+		<div class="odds">ⓘ Box odds are always shown</div>
+	</div>
+</div></div>
+<p class="note">Cash hiçbir zaman Robux'la satılmaz (senin kararın). Kutu sekmesinde her kutunun olasılık tablosu "i" ile açılır.</p>
+
+<h2>4. Gamepass önerisi (karar senin)</h2>
+<p>Kaynaklara göre en çok satanlar: 2× para, otomatik toplama/açma, VIP paketi ve envanter genişletme. Fiyatlar tipik aralıklarda (çarpan passları 99–249, VIP paketleri 199–499 R$). Rekabet önemli olduğu için "kazanmak için öde" etkisini sınırlayan bir liste öneriyorum:</p>
+<div class="card" style="overflow-x:auto">
+<table>
+	<thead><tr><th>Pass</th><th>Fiyat</th><th>Etki</th><th>Rekabete etkisi</th></tr></thead>
+	<tbody>
+		<tr><td><b>Lucky Paws</b></td><td>299 R$</td><td>Kalıcı +0.5 luck (kendi kategorisi, ×25 tavanı içinde)</td><td>Düşük: tavan aynı, nadirler yine nadir</td></tr>
+		<tr><td><b>Auto Box</b></td><td>149 R$</td><td>Otomatik kutu açma baştan açık (normalde 2. rebirth'te ücretsiz)</td><td>Düşük: kolaylık, hız tavanı aynı</td></tr>
+		<tr><td><b>Big Storage</b></td><td>199 R$</td><td>+50 depo (mutlak tavan 200). Kafe yuvası 24'te kalır</td><td>Yok</td></tr>
+		<tr><td><b>VIP</b></td><td>499 R$</td><td>Altın tabela, isim etiketi, meydanda VIP köşesi, +%10 bahşiş, özel kedi yatağı dekoru</td><td>Çok düşük: bahşiş gelirin küçük bir kısmı</td></tr>
+		<tr><td><b>Café Themes</b></td><td>99 R$ / tema</td><td>Duvar, zemin ve tabela paketleri (sadece görünüm)</td><td>Yok</td></tr>
+		<tr><td><b>Treats</b> (tekrar alınabilir)</td><td>29–79 R$</td><td>Mama iksiri (+1 luck, 15 dk), müşteri çağırma</td><td>Düşük: tavanlı ve süreli</td></tr>
+		<tr><td><b>2× Cash</b> (karar gerekiyor)</td><td>399 R$</td><td>Pasif gelir ×2</td><td><b>Yüksek:</b> gelir panosunu parayla satın almak demek. Ya hiç olmasın, ya da +%50 olsun ve panolarda ayrı "passsız" sıralama olsun</td></tr>
+	</tbody>
+</table>
+</div>
+<p class="note">Kurallar: Robux'la satılan hiçbir şey rastgele sonuç vermez (Wish Box satılmaz), kutu olasılıkları her zaman görünür. Böylece Roblox'un ücretli rastgele öğe kurallarına takılmayız.</p>
+
+<h2>5. "Kötü görünmüyor" kontrol listesi</h2>
+<div class="card">
+<ul class="checks">
+	<li>✅ Tek palet, tek kontur rengi (mürdüm), tek köşe dili. Roblox'un varsayılan gri butonu yok.</li>
+	<li>✅ Ekranda aynı anda tek ana eylem ("Open Box"); diğerleri daha sakin.</li>
+	<li>✅ 640 × 360 küçük telefonda yazılar okunur, butonlar parmakla rahat basılır (Studio cihaz emülatöründe test).</li>
+	<li>✅ Çentik ve Roblox üst çubuğu güvenli alanı korunur; hiçbir şey sanal joystick'in altına düşmez.</li>
+	<li>✅ Her dokunuşa tepki var: basma animasyonu ve ses; hiçbir şey anlık kopmaz (0.15–0.3 sn yumuşak geçiş).</li>
+	<li>✅ Harita: kare parça yok, yumuşak formlar, sıcak ışık; her kafe meydandan tanınır (tabela, vitrin).</li>
+	<li>✅ Her aşamada Studio'dan ekran görüntüsü; senin onayın olmadan oyuna girmez.</li>
+</ul>
+</div>
+
+<h2>6. Senden istediğim kararlar</h2>
+<div class="card">
+<ol class="qs">
+	<li><b>Harita:</b> meydanın çevresinde halka şeklinde 8 kafe uygun mu? (Alternatif: iki sıra hâlinde bir "kafe sokağı".)</li>
+	<li><b>Ana ekran düzeni</b> (sol menü, üstte para, altta büyük kutu butonu, sağda görevler) uygun mu?</li>
+	<li><b>2× Cash</b> olsun mu? Önerim: olmasın. Olacaksa +%50 ve panolarda ayrı "passsız" sıralama.</li>
+	<li><b>Diğer passlar ve fiyatlar</b> uygun mu? Eklemek ya da çıkarmak istediğin var mı?</li>
+</ol>
+</div>
+<p class="note">Kaynaklar: Roblox Creator Hub UI/UX tasarımı ve DevForum "Designing UI – Tips and Best Practices" (ölçekli konum, güvenli alan, mobil önce), simülatör harita düzenleri, gamepass fiyatlandırma rehberleri (RoLearn, UGCCraft, Generalist Programmer).</p>
+</main>
+</body>
+</html>

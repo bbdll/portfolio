@@ -1,0 +1,52 @@
+econ sim: seeds 1..200
+§5.9 day model
+checkpoint     target        band              p10           p50           p90           status
+Minute 1              32.00  24.00..40.00         15.00         31.50         81.95  PASS
+  median seed 143  lake Pebble Pond, Flat Slate, Hand, slots 7, filter 0, Night Light 0, index 5/0/0, income 31.50
+Minute 5                370  278..463           204           373           753  PASS
+  median seed 6  lake Pebble Pond, River Disc, Willow Sling, slots 12, filter 7, Night Light 0, index 8/0/0, income 371
+Minute 30             7,200  5,400..9,000         1,654         7,186        19,887  PASS
+  median seed 81  lake Mistwood Lake, Moonskipper, Willow Sling, slots 17, filter 13, Night Light 1, index 8/8/0, income 7,160
+Day 1 end            45,600  34,200..57,000        29,794        43,251        71,416  PASS
+  median seed 36  lake Mistwood Lake, Mist Agate, Reed Rod, slots 20, filter 18, Night Light 2, index 8/9/0, income 43,176
+Day 3               445,000  333,750..556,250        93,454       444,539     1,001,860  PASS
+  median seed 80  lake Glacier Mirror, Fogglass, Copper Catapult, slots 24, filter 23, Night Light 3, index 9/9/8, income 442,768
+Day 7             2,600,000  1,950,000..3,250,000     1,930,061     2,607,502     4,071,839  PASS
+  median seed 88  lake Glacier Mirror, Frost Prism, Tide Cannon, slots 24, filter 31, Night Light 4, index 9/9/9, income 2,596,579
+
+Mistwood unlock   p10 15.70 min (Day 1)   p50 24.67 min (Day 1)   p90 30.00 min (Day 1)   by 35 min 100.0%
+Glacier unlock    p10 98.92 min (Day 3 play)   p50 116.25 min (Day 3 mid-claim)   p90 135.00 min (Day 4 morning-claim)   by Day 3 64.5%
+Earnings by minute 30   p10 2,009,359   p50 3,765,362   p90 11,754,146   target >= 988,884
+Day 3 lifetime coins   p10 1,327,633,221   p50 2,061,428,456   p90 5,759,851,831
+
+Day 3 lower-median seed 80  income 442,768  active 34.2%  sales 0.19%  gross 1,311,480,986
+  balance 365,145,308  earnings 2,043,717,066  spend 1,678,571,908  lifetime 2,043,717,216
+  online 449,020,796  offline 673,353,000  quest 186,575,400  login 0.00  sales 2,531,790
+Day 3 upper-median seed 156  active 33.5%  sales 0.16%
+[PASS] Minute 1 income/s p50  expected 24.00 .. 40.00 (±25% of 32.00)  actual 31.50
+[PASS] Minute 5 income/s p50  expected 278 .. 463 (±25% of 370)  actual 373
+[PASS] Minute 30 income/s p50  expected 5,400 .. 9,000 (±25% of 7,200)  actual 7,186
+[PASS] Day 1 end income/s p50  expected 34,200 .. 57,000 (±25% of 45,600)  actual 43,251
+[PASS] Day 3 income/s p50  expected 333,750 .. 556,250 (±25% of 445,000)  actual 444,539
+[PASS] Day 7 income/s p50  expected 1,950,000 .. 3,250,000 (±25% of 2,600,000)  actual 2,607,502
+[PASS] Mistwood median unlock  expected 22 .. 45 min  actual 24.67 min (Day 1)
+[PASS] Glacier median unlock  expected Day 2.5 .. Day 4  actual 116.25 min (Day 3 mid-claim)
+[PASS] Mistwood share by 35 min  expected >= 50%  actual 100.0%
+[PASS] Glacier share by end of Day 3  expected >= 50%  actual 64.5%
+[PASS] Earnings by minute 30  expected >= 988,884  actual 3,765,362
+[PASS] Minute 30 balance identity  expected balance = 150 + earnings - spend  actual holds
+[PASS] Day 3 median seed active aquarium share  expected >= 20% of that day's gross  actual 34.24%
+[PASS] Day 3 median seed sale share  expected <= 3% of that day's gross  actual 0.19%
+seeds 200, failed checks 0
+
+cadence fixture  flight 2.76s  at 1.5× 1.84s  throws/h 1956.52  ratio 4.348  manual 450/h  shards 990/h
+§5.9 farming (8-seed mean, shards include expected Blood +5 at 5%)
+row                      coins/hour        coins/day  catches/h     shards/h
+Free manual               165431272       3970350540      450.0       1743.8
+Free perfect              169175059       4060201410     1589.6       6924.9
+Paid Auto/Turbo           340830416       8179929990     3260.0      11899.0
+Full-bucket sale          165983715       3983609160      450.0       1743.8
+Matched-gear tank         164160000       3939840000        0.0          0.0
+paid active / free manual active = 2.060 (limit 6)
+Day 3 median-seed sale share 0.19%
+Day 3 median-seed active aquarium share 34.24%

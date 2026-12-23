@@ -1,0 +1,560 @@
+{
+  "1101_dibbit": {
+    "id": 1101,
+    "modelAssetId": 134807300610570,
+    "slug": "dibbit",
+    "name": "Dibbit",
+    "tier": "Basic",
+    "theme": "A duckling balances skipping stones on its head.",
+    "silhouette": "Two stacked stones, a broad orange bill and splayed feet.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 5
+    },
+    "bonus2": null,
+    "follow": "paddle",
+    "palette": {
+      "base": "#FFE078",
+      "shade": "#FFA047",
+      "belly": "#FFF3D3",
+      "light": "#77CFC2",
+      "cheek": "#FF8291",
+      "iris": "#2899A8",
+      "ice": "#A1FFF3",
+      "gold": "#FFD14E",
+      "glow": "#B0F578",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#CFC6DD"
+    },
+    "flavor": "It dives for flat stones and keeps the two that stack."
+  },
+  "1102_bobbun": {
+    "id": 1102,
+    "modelAssetId": 74158086384373,
+    "slug": "bobbun",
+    "name": "Bobbun",
+    "tier": "Basic",
+    "theme": "A bank rabbit retrieves lost fishing floats.",
+    "silhouette": "One bent ear over a round striped bobber held in both paws.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 4
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 1
+    },
+    "follow": "hop",
+    "palette": {
+      "base": "#FFB597",
+      "shade": "#F87575",
+      "belly": "#FFF0D4",
+      "light": "#A78AED",
+      "cheek": "#FF729B",
+      "iris": "#8956C9",
+      "ice": "#D9C1FF",
+      "gold": "#FFE481",
+      "glow": "#89FFDA",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#CFC6DD"
+    },
+    "flavor": "It drags a wet float home by the little brass loop."
+  },
+  "1201_jarnel": {
+    "id": 1201,
+    "modelAssetId": 93021947498333,
+    "slug": "jarnel",
+    "name": "Jarnel",
+    "tier": "Uncommon",
+    "theme": "A snail grows a garden in a corked aquarium jar.",
+    "silhouette": "Tall stopper, twin feelers and a spiral across a round jar.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 8
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 1
+    },
+    "follow": "hop",
+    "palette": {
+      "base": "#A2EE8C",
+      "shade": "#3FAFA3",
+      "belly": "#FFF1BB",
+      "light": "#8FE6F5",
+      "cheek": "#FF869F",
+      "iris": "#2C9BA5",
+      "ice": "#B2FFF6",
+      "gold": "#FFB757",
+      "glow": "#D9FF77",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#7FE3A8"
+    },
+    "flavor": "A new leaf presses against the glass after every rain."
+  },
+  "1202_scullby": {
+    "id": 1202,
+    "modelAssetId": 116358255086682,
+    "slug": "scullby",
+    "name": "Scullby",
+    "tier": "Uncommon",
+    "theme": "A river otter ferries a pearl on its belly.",
+    "silhouette": "Two round ears, raised hind paws and an open fan clam.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 9
+    },
+    "bonus2": {
+      "kind": "power",
+      "pct": 3
+    },
+    "follow": "paddle",
+    "palette": {
+      "base": "#CB9CF6",
+      "shade": "#885CC7",
+      "belly": "#FFE9CE",
+      "light": "#61DDD5",
+      "cheek": "#FF82B2",
+      "iris": "#4B95BD",
+      "ice": "#97FFF9",
+      "gold": "#FFCE67",
+      "glow": "#FFB1E6",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#7FE3A8"
+    },
+    "flavor": "It steers with one foot so the pearl stays dry."
+  },
+  "1301_wicksy": {
+    "id": 1301,
+    "modelAssetId": 111168991180032,
+    "slug": "wicksy",
+    "name": "Wicksy",
+    "tier": "Rare",
+    "theme": "A dusk moth carries a honey lamp along the jetty.",
+    "silhouette": "Four scalloped wings, feathered feelers and a hanging lamp.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 13
+    },
+    "bonus2": {
+      "kind": "night",
+      "pct": 1
+    },
+    "follow": "hover",
+    "palette": {
+      "base": "#FFAB93",
+      "shade": "#DC598C",
+      "belly": "#FFEEC0",
+      "light": "#895CC5",
+      "cheek": "#FF7397",
+      "iris": "#AF57A9",
+      "ice": "#FFF8B5",
+      "gold": "#FFC34F",
+      "glow": "#8FFFF0",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#5DB8FF"
+    },
+    "flavor": "Luck bursts +1. Streaks +1 per 5 Index species (max +1)."
+  },
+  "1302_tinglet": {
+    "id": 1302,
+    "modelAssetId": 74615764253269,
+    "slug": "tinglet",
+    "name": "Tinglet",
+    "tier": "Rare",
+    "theme": "A stray cat made of blue fire haunts the boathouse.",
+    "silhouette": "Pointed ears, a bell collar and a single curling flame tail.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 14
+    },
+    "bonus2": null,
+    "follow": "hover",
+    "palette": {
+      "base": "#AB91FD",
+      "shade": "#674CB2",
+      "belly": "#E9DFFF",
+      "light": "#53D4D0",
+      "cheek": "#FF89CA",
+      "iris": "#5376CB",
+      "ice": "#99FFF2",
+      "gold": "#FFD564",
+      "glow": "#46FCE1",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#5DB8FF"
+    },
+    "flavor": "Luck bursts +1. Streaks +1 per 5 Index species (max +1)."
+  },
+  "1401_scoopbill": {
+    "id": 1401,
+    "modelAssetId": 106265503454908,
+    "slug": "scoopbill",
+    "name": "Scoopbill",
+    "tier": "Epic",
+    "theme": "A pelican scoops spare change from the shallows.",
+    "silhouette": "A deep gold pouch hangs below a long beak and swept crest.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 18
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 1
+    },
+    "follow": "paddle",
+    "palette": {
+      "base": "#FFDB9B",
+      "shade": "#ED8871",
+      "belly": "#FFF7DE",
+      "light": "#67DED1",
+      "cheek": "#FF8698",
+      "iris": "#288DAD",
+      "ice": "#C0FFFA",
+      "gold": "#FFD35A",
+      "glow": "#FFA78B",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#B27BFF"
+    },
+    "flavor": "Luck bursts +1. Streaks +1 per 5 Index species (max +1)."
+  },
+  "1402_spinstride": {
+    "id": 1402,
+    "modelAssetId": 72836230315388,
+    "slug": "spinstride",
+    "name": "Spinstride",
+    "tier": "Epic",
+    "theme": "A pond skater spins a tiny mill with each bounce.",
+    "silhouette": "Four wide ski feet frame a red pinwheel on a thin mast.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 19
+    },
+    "bonus2": {
+      "kind": "power",
+      "pct": 6
+    },
+    "follow": "hop",
+    "palette": {
+      "base": "#88E3FF",
+      "shade": "#6B69CE",
+      "belly": "#FFF1BD",
+      "light": "#FF8393",
+      "cheek": "#FF7898",
+      "iris": "#337DC4",
+      "ice": "#BFFFF7",
+      "gold": "#FFD570",
+      "glow": "#FF8FB8",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#B27BFF"
+    },
+    "flavor": "Luck bursts +1. Streaks +1 per 5 Index species (max +1)."
+  },
+  "1501_sundial_ram": {
+    "id": 1501,
+    "modelAssetId": 131488876580537,
+    "slug": "sundial_ram",
+    "name": "Sundial Ram",
+    "tier": "Legendary",
+    "theme": "A cliff ram tracks the sun over the casting dock.",
+    "silhouette": "Huge curled dial horns flank a short golden pointer.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 26
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 2
+    },
+    "follow": "hop",
+    "palette": {
+      "base": "#FFE09A",
+      "shade": "#D08554",
+      "belly": "#FFF7DA",
+      "light": "#9B89F6",
+      "cheek": "#FF92A2",
+      "iris": "#8559BF",
+      "ice": "#FFF9AA",
+      "gold": "#FFC247",
+      "glow": "#B2FFF0",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FFC64F"
+    },
+    "flavor": "Luck bursts +2. Streaks +1 per 5 Index species (max +2)."
+  },
+  "1502_velvet_diver": {
+    "id": 1502,
+    "modelAssetId": 136457241913178,
+    "slug": "velvet_diver",
+    "name": "Velvet Diver",
+    "tier": "Legendary",
+    "theme": "A diving beetle collects sparks from the lake bed.",
+    "silhouette": "Split velvet wing covers frame a glowing air tank and twin flippers.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 24
+    },
+    "bonus2": {
+      "kind": "night",
+      "pct": 2
+    },
+    "follow": "paddle",
+    "palette": {
+      "base": "#8A88E8",
+      "shade": "#453D92",
+      "belly": "#E2C3FF",
+      "light": "#53DCD4",
+      "cheek": "#FF8DBE",
+      "iris": "#459ECF",
+      "ice": "#A5FFEF",
+      "gold": "#FFD774",
+      "glow": "#FA84ED",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FFC64F"
+    },
+    "flavor": "Luck bursts +2. Streaks +1 per 5 Index species (max +2)."
+  },
+  "1601_ribbon_crane": {
+    "id": 1601,
+    "modelAssetId": 127514220988974,
+    "slug": "ribbon_crane",
+    "name": "Ribbon Crane",
+    "tier": "Mythic",
+    "theme": "A folded paper crane carries wishes across the ice.",
+    "silhouette": "A long zigzag neck leads a fan of trailing paper streamers.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 34
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 2
+    },
+    "follow": "hover",
+    "palette": {
+      "base": "#FCA4D2",
+      "shade": "#B851A8",
+      "belly": "#FFF8E1",
+      "light": "#74EAE6",
+      "cheek": "#FF6AA7",
+      "iris": "#A256B5",
+      "ice": "#C0FFF7",
+      "gold": "#FFD76B",
+      "glow": "#FFA4E3",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FF7FD8"
+    },
+    "flavor": "Luck bursts +2. Streaks +1 per 5 Index species (max +2)."
+  },
+  "1602_doze_bat": {
+    "id": 1602,
+    "modelAssetId": 111898237468002,
+    "slug": "doze_bat",
+    "name": "Doze Bat",
+    "tier": "Mythic",
+    "theme": "A roosting bat sleeps inside a swinging dream catcher.",
+    "silhouette": "Inverted ears and hooked feet hang inside a luminous hoop.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 32
+    },
+    "bonus2": {
+      "kind": "night",
+      "pct": 3
+    },
+    "follow": "hover",
+    "palette": {
+      "base": "#BB96FA",
+      "shade": "#574395",
+      "belly": "#F7DFFF",
+      "light": "#58CCC5",
+      "cheek": "#FF7FC4",
+      "iris": "#5E72D3",
+      "ice": "#95FFF0",
+      "gold": "#FFD970",
+      "glow": "#FF93EB",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FF7FD8"
+    },
+    "flavor": "Luck bursts +2. Streaks +1 per 5 Index species (max +2)."
+  },
+  "1701_orrery_stag": {
+    "id": 1701,
+    "modelAssetId": 116857811760178,
+    "slug": "orrery_stag",
+    "name": "Orrery Stag",
+    "tier": "Divine",
+    "theme": "A celestial stag guides two tiny planets over the lake.",
+    "silhouette": "A tilted orbital halo circles forked antlers tipped with stars.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 64
+    },
+    "bonus2": {
+      "kind": "night",
+      "pct": 9
+    },
+    "follow": "hop",
+    "palette": {
+      "base": "#FFF1BA",
+      "shade": "#B595EF",
+      "belly": "#FFFCEE",
+      "light": "#61DACF",
+      "cheek": "#FFA6BC",
+      "iris": "#587ED4",
+      "ice": "#99FFF4",
+      "gold": "#FFD35E",
+      "glow": "#FFF8C4",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FFF4CC",
+      "edge": "#4FE3D0"
+    },
+    "flavor": "Luck bursts +3. Streaks +1 per 5 Index species (max +3)."
+  },
+  "1702_atlas_whale": {
+    "id": 1702,
+    "modelAssetId": 80801189449728,
+    "slug": "atlas_whale",
+    "name": "Atlas Whale",
+    "tier": "Divine",
+    "theme": "A sky whale charts the lake from above the clouds.",
+    "silhouette": "A tiered compass halo floats above broad fins and a forked star tail.",
+    "bonus": {
+      "kind": "luck",
+      "pct": 60
+    },
+    "bonus2": {
+      "kind": "coins",
+      "pct": 2
+    },
+    "follow": "hover",
+    "palette": {
+      "base": "#A2EDFA",
+      "shade": "#8275DC",
+      "belly": "#FFF8D9",
+      "light": "#4FE3D0",
+      "cheek": "#FF99CD",
+      "iris": "#327AD3",
+      "ice": "#B6FFFA",
+      "gold": "#FFD365",
+      "glow": "#FFF4CC",
+      "white": "#FFFEF5",
+      "ink": "#241935",
+      "tier": "#FFF4CC",
+      "edge": "#4FE3D0"
+    },
+    "flavor": "Luck bursts +3. Streaks +1 per 5 Index species (max +3)."
+  },
+  "eggs": [
+    {
+      "key": "A",
+      "name": "Sandbar Egg",
+      "price": 4000,
+      "lake": 1,
+      "nightOnly": false,
+      "weights": {
+        "1101_dibbit": 4700,
+        "1102_bobbun": 4300,
+        "1201_jarnel": 550,
+        "1202_scullby": 400,
+        "1302_tinglet": 50
+      }
+    },
+    {
+      "key": "B",
+      "name": "Boathouse Egg",
+      "price": 25000000,
+      "lake": 2,
+      "nightOnly": false,
+      "weights": {
+        "1201_jarnel": 3900,
+        "1202_scullby": 3600,
+        "1301_wicksy": 1100,
+        "1302_tinglet": 1000,
+        "1402_spinstride": 350,
+        "1501_sundial_ram": 50
+      }
+    },
+    {
+      "key": "C",
+      "name": "Skyglass Egg",
+      "price": 12000000000,
+      "lake": 3,
+      "nightOnly": false,
+      "weights": {
+        "1302_tinglet": 2300,
+        "1401_scoopbill": 2900,
+        "1402_spinstride": 2700,
+        "1501_sundial_ram": 1100,
+        "1502_velvet_diver": 750,
+        "1601_ribbon_crane": 240,
+        "1701_orrery_stag": 10
+      }
+    },
+    {
+      "key": "Night",
+      "name": "Midnight Egg",
+      "price": 1250000000,
+      "lake": 2,
+      "nightOnly": true,
+      "weights": {
+        "1301_wicksy": 4600,
+        "1302_tinglet": 2300,
+        "1401_scoopbill": 1550,
+        "1402_spinstride": 900,
+        "1502_velvet_diver": 600,
+        "1602_doze_bat": 50
+      }
+    }
+  ],
+  "unlocks": [
+    {
+      "key": "collection",
+      "requires": [
+        "1101_dibbit",
+        "1102_bobbun",
+        "1201_jarnel",
+        "1202_scullby",
+        "1301_wicksy",
+        "1302_tinglet",
+        "1401_scoopbill",
+        "1402_spinstride",
+        "1501_sundial_ram",
+        "1502_velvet_diver",
+        "1601_ribbon_crane",
+        "1602_doze_bat"
+      ],
+      "grant": "1702_atlas_whale",
+      "once": true
+    }
+  ],
+  "caps": {
+    "luck": 0.35,
+    "coins": 0.02,
+    "power": 0.12,
+    "night": 0.27
+  },
+  "luckKnee": 0.54,
+  "indexSpeciesPerThrow": 5,
+  "extraThrows": {
+    "Basic": 0,
+    "Uncommon": 0,
+    "Rare": 1,
+    "Epic": 1,
+    "Legendary": 2,
+    "Mythic": 2,
+    "Divine": 3
+  }
+}

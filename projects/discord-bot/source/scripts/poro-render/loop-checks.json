@@ -1,0 +1,272 @@
+{
+  "yok-idle": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "yok-eat": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 12,
+    "seconds": 0.5333333611488342
+  },
+  "yok-happy": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 36,
+    "seconds": 2.3333334922790527
+  },
+  "yok-play": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 14,
+    "seconds": 0.9000000357627869
+  },
+  "yok-sleep": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "yok-adventure": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 29,
+    "seconds": 1.8666667938232422
+  },
+  "atki-idle": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "atki-eat": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 12,
+    "seconds": 0.5333333611488342
+  },
+  "atki-happy": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 36,
+    "seconds": 2.3333334922790527
+  },
+  "atki-play": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 14,
+    "seconds": 0.9000000357627869
+  },
+  "atki-sleep": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "atki-adventure": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 29,
+    "seconds": 1.8666667938232422
+  },
+  "tac-idle": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "tac-eat": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 12,
+    "seconds": 0.5333333611488342
+  },
+  "tac-happy": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 36,
+    "seconds": 2.3333334922790527
+  },
+  "tac-play": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 14,
+    "seconds": 0.9000000357627869
+  },
+  "tac-sleep": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "tac-adventure": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 29,
+    "seconds": 1.8666667938232422
+  },
+  "gozluk-idle": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "gozluk-eat": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 12,
+    "seconds": 0.5333333611488342
+  },
+  "gozluk-happy": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 36,
+    "seconds": 2.3333334922790527
+  },
+  "gozluk-play": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 14,
+    "seconds": 0.9000000357627869
+  },
+  "gozluk-sleep": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "gozluk-adventure": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 29,
+    "seconds": 1.8666667938232422
+  },
+  "biyik-idle": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "biyik-eat": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 12,
+    "seconds": 0.5333333611488342
+  },
+  "biyik-happy": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 36,
+    "seconds": 2.3333334922790527
+  },
+  "biyik-play": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 14,
+    "seconds": 0.9000000357627869
+  },
+  "biyik-sleep": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 135,
+    "seconds": 9
+  },
+  "biyik-adventure": {
+    "seamMean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frames": 29,
+    "seconds": 1.8666667938232422
+  }
+}

@@ -1,0 +1,1226 @@
+{
+ "101_mossback_minnow": {
+  "id": 101,
+  "slug": "mossback_minnow",
+  "archetype": "fish",
+  "variant": "minnow",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#A8F679",
+   "Belly": "#FFF4BB",
+   "Fin": "#35C993",
+   "Accent": "#75E940",
+   "Eye": "#42517E",
+   "Glow": "#FFD456"
+  },
+  "shiny_palette": {
+   "Body": "#A8F679",
+   "Belly": "#FFF4BB",
+   "Fin": "#35C993",
+   "Accent": "#75E940"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "moss_tuft",
+  "width": 1,
+  "height": 1,
+  "span": 0.61,
+  "eye": "dots",
+  "mouth": "button",
+  "true_form": "moss_zip"
+ },
+ "102_puddle_newt": {
+  "id": 102,
+  "slug": "puddle_newt",
+  "archetype": "amphibian",
+  "variant": "newt",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#FFB75D",
+   "Belly": "#FFE7AA",
+   "Fin": "#FF7564",
+   "Accent": "#FFD467",
+   "Eye": "#844668",
+   "Glow": "#68FFE3"
+  },
+  "shiny_palette": {
+   "Body": "#FFB75D",
+   "Belly": "#FFE7AA",
+   "Fin": "#FF7564",
+   "Accent": "#FFD467"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "newt_crest",
+  "width": 1,
+  "height": 1,
+  "span": 0.42,
+  "eye": "half_lid",
+  "mouth": "line",
+  "true_form": "drop_jaw"
+ },
+ "103_bubble_toad": {
+  "id": 103,
+  "slug": "bubble_toad",
+  "archetype": "toad",
+  "variant": "toad",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#77EDB7",
+   "Belly": "#FFF4B0",
+   "Fin": "#35C5AC",
+   "Accent": "#8FDFFF",
+   "Eye": "#3971A1",
+   "Glow": "#FFDF58"
+  },
+  "shiny_palette": {
+   "Body": "#53D7FF",
+   "Belly": "#FEF09B",
+   "Fin": "#5284F2",
+   "Accent": "#FF98AE"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "bubble",
+  "width": 1,
+  "height": 1,
+  "eye": "bubble",
+  "mouth": "pout",
+  "true_form": "double_split"
+ },
+ "104_reedsnap_pike": {
+  "id": 104,
+  "slug": "reedsnap_pike",
+  "archetype": "fish",
+  "variant": "pike",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#C7F875",
+   "Belly": "#FFF2AB",
+   "Fin": "#31CDA9",
+   "Accent": "#6AF1CE",
+   "Eye": "#302249",
+   "Glow": "#FDDA62"
+  },
+  "shiny_palette": {
+   "Body": "#C7F875",
+   "Belly": "#FFF2AB",
+   "Fin": "#31CDA9",
+   "Accent": "#6AF1CE"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "reed_stripe",
+  "width": 1,
+  "height": 1,
+  "span": 0.51,
+  "eye": "slit",
+  "mouth": "beak_line",
+  "true_form": "scissors"
+ },
+ "105_dewfin_axolotl": {
+  "id": 105,
+  "slug": "dewfin_axolotl",
+  "archetype": "amphibian",
+  "variant": "axolotl",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#97E5FF",
+   "Belly": "#FFF1BC",
+   "Fin": "#FA87BD",
+   "Accent": "#A184FF",
+   "Eye": "#4961AD",
+   "Glow": "#FFEF65"
+  },
+  "shiny_palette": {
+   "Body": "#57EBBA",
+   "Belly": "#FFE7AA",
+   "Fin": "#6B78ED",
+   "Accent": "#F78DD1"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "dew_gills",
+  "width": 1,
+  "height": 1,
+  "span": 0.5,
+  "eye": "star",
+  "mouth": "gentle",
+  "true_form": "bloom"
+ },
+ "106_lilyshell_turtle": {
+  "id": 106,
+  "slug": "lilyshell_turtle",
+  "archetype": "turtle",
+  "variant": "turtle",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#8FE991",
+   "Belly": "#FFE398",
+   "Fin": "#38C8A2",
+   "Accent": "#FF86B5",
+   "Eye": "#387C8B",
+   "Glow": "#FFBC42"
+  },
+  "shiny_palette": {
+   "Body": "#8FE991",
+   "Belly": "#FFE398",
+   "Fin": "#38C8A2",
+   "Accent": "#FF86B5"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "lily_pad",
+  "width": 1,
+  "height": 1,
+  "eye": "peeking",
+  "mouth": "beak",
+  "true_form": "shell_lid"
+ },
+ "107_pondlight_koi": {
+  "id": 107,
+  "slug": "pondlight_koi",
+  "archetype": "fish",
+  "variant": "koi",
+  "rarity": "Epic",
+  "palette": {
+   "Body": "#FFD786",
+   "Belly": "#FFF6D2",
+   "Fin": "#FF7586",
+   "Accent": "#FFAB75",
+   "Eye": "#9D4760",
+   "Glow": "#FFE452"
+  },
+  "shiny_palette": {
+   "Body": "#FFD786",
+   "Belly": "#FFF6D2",
+   "Fin": "#FF7586",
+   "Accent": "#FFAB75"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "lantern_scales",
+  "width": 1,
+  "height": 1,
+  "span": 0.79,
+  "eye": "lash",
+  "mouth": "o",
+  "true_form": "lure"
+ },
+ "108_thunderbelly_toad": {
+  "id": 108,
+  "slug": "thunderbelly_toad",
+  "archetype": "toad",
+  "variant": "toad",
+  "rarity": "Legendary",
+  "palette": {
+   "Body": "#60E5AB",
+   "Belly": "#FFC475",
+   "Fin": "#24A9B2",
+   "Accent": "#FFE575",
+   "Eye": "#5376A0",
+   "Glow": "#FFF085"
+  },
+  "shiny_palette": {
+   "Body": "#2EC2C6",
+   "Belly": "#FFAC68",
+   "Fin": "#4141AC",
+   "Accent": "#FFF37B"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "spark_crown",
+  "width": 1,
+  "height": 1,
+  "eye": "half_moon",
+  "mouth": "grin",
+  "true_form": "drum"
+ },
+ "109_willowisp_serpent": {
+  "id": 109,
+  "slug": "willowisp_serpent",
+  "archetype": "serpent",
+  "variant": "serpent",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#74F0CC",
+   "Belly": "#E4FFAC",
+   "Fin": "#2DC6DA",
+   "Accent": "#FF87C3",
+   "Eye": "#3969A7",
+   "Glow": "#89FFEC"
+  },
+  "shiny_palette": {
+   "Body": "#74F0CC",
+   "Belly": "#E4FFAC",
+   "Fin": "#2DC6DA",
+   "Accent": "#FF87C3"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "mist_bands",
+  "width": 1,
+  "height": 1,
+  "span": 0.53,
+  "bend": 0.19,
+  "segments": 12,
+  "eye": "wisp",
+  "mouth": "hidden",
+  "true_form": "spiral"
+ },
+ "110_mudcrown": {
+  "id": 110,
+  "slug": "mudcrown",
+  "archetype": "fish",
+  "variant": "carp",
+  "rarity": "Secret",
+  "palette": {
+   "Body": "#E59C68",
+   "Belly": "#FFD56B",
+   "Fin": "#2EC0AE",
+   "Accent": "#FFB551",
+   "Eye": "#89475A",
+   "Glow": "#FFF370"
+  },
+  "shiny_palette": {
+   "Body": "#E59C68",
+   "Belly": "#FFD56B",
+   "Fin": "#2EC0AE",
+   "Accent": "#FFB551"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "reeds_stones",
+  "width": 1,
+  "height": 1,
+  "span": 0.85,
+  "eye": "pebble",
+  "mouth": "pursed",
+  "true_form": "crown"
+ },
+ "201_fogfin_perch": {
+  "id": 201,
+  "slug": "fogfin_perch",
+  "archetype": "fish",
+  "variant": "perch",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#AAA6FF",
+   "Belly": "#9CF4FF",
+   "Fin": "#668BEA",
+   "Accent": "#A2FFDF",
+   "Eye": "#655BA8",
+   "Glow": "#FFE76A"
+  },
+  "shiny_palette": {
+   "Body": "#AAA6FF",
+   "Belly": "#9CF4FF",
+   "Fin": "#668BEA",
+   "Accent": "#A2FFDF"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "fog_fin",
+  "width": 1,
+  "height": 1,
+  "span": 0.54,
+  "eye": "fog",
+  "mouth": "kiss",
+  "true_form": "telescope"
+ },
+ "202_lantern_tadpole": {
+  "id": 202,
+  "slug": "lantern_tadpole",
+  "archetype": "amphibian",
+  "variant": "tadpole",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#FFB5CF",
+   "Belly": "#FFE0A0",
+   "Fin": "#F26695",
+   "Accent": "#FFB470",
+   "Eye": "#954A80",
+   "Glow": "#FFE45A"
+  },
+  "shiny_palette": {
+   "Body": "#8161DC",
+   "Belly": "#FFE0A0",
+   "Fin": "#463AAF",
+   "Accent": "#FFB470"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "lantern_tail",
+  "width": 1,
+  "height": 1,
+  "eye": "glass",
+  "mouth": "hidden",
+  "true_form": "lantern"
+ },
+ "203_mistray": {
+  "id": 203,
+  "slug": "mistray",
+  "archetype": "ray",
+  "variant": "ray",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#73E8E1",
+   "Belly": "#D5FFCB",
+   "Fin": "#638AFA",
+   "Accent": "#7CFFBA",
+   "Eye": "#306AA7",
+   "Glow": "#FFC454"
+  },
+  "shiny_palette": {
+   "Body": "#73E8E1",
+   "Belly": "#D5FFCB",
+   "Fin": "#638AFA",
+   "Accent": "#7CFFBA"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "fog_slab",
+  "width": 1,
+  "height": 1,
+  "eye": "dorsal",
+  "mouth": "underside",
+  "true_form": "wings"
+ },
+ "204_hollow_eel": {
+  "id": 204,
+  "slug": "hollow_eel",
+  "archetype": "serpent",
+  "variant": "eel",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#FFB776",
+   "Belly": "#FFF1AB",
+   "Fin": "#F17B71",
+   "Accent": "#F89958",
+   "Eye": "#915077",
+   "Glow": "#67FFDA"
+  },
+  "shiny_palette": {
+   "Body": "#FFB776",
+   "Belly": "#FFF1AB",
+   "Fin": "#F17B71",
+   "Accent": "#F89958"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "bark_steps",
+  "width": 1,
+  "height": 1,
+  "span": 0.28,
+  "bend": 0.19,
+  "segments": 12,
+  "eye": "hollow",
+  "mouth": "hidden",
+  "true_form": "vortex"
+ },
+ "205_barkclaw_crab": {
+  "id": 205,
+  "slug": "barkclaw_crab",
+  "archetype": "crab",
+  "variant": "crab",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#FF9D66",
+   "Belly": "#FFE099",
+   "Fin": "#52CF91",
+   "Accent": "#A7E968",
+   "Eye": "#865568",
+   "Glow": "#FFE570"
+  },
+  "shiny_palette": {
+   "Body": "#FF9D66",
+   "Belly": "#FFE099",
+   "Fin": "#52CF91",
+   "Accent": "#A7E968"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "bark_claws",
+  "width": 1,
+  "height": 1,
+  "eye": "leaf",
+  "mouth": "mandibles",
+  "true_form": "pincers"
+ },
+ "206_glimmer_gar": {
+  "id": 206,
+  "slug": "glimmer_gar",
+  "archetype": "fish",
+  "variant": "gar",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#4FDEB0",
+   "Belly": "#DFFFAE",
+   "Fin": "#3098CE",
+   "Accent": "#FFD179",
+   "Eye": "#387694",
+   "Glow": "#FFF578"
+  },
+  "shiny_palette": {
+   "Body": "#4FDEB0",
+   "Belly": "#DFFFAE",
+   "Fin": "#3098CE",
+   "Accent": "#FFD179"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "firefly_spots",
+  "width": 1,
+  "height": 1,
+  "span": 0.49,
+  "eye": "glitter",
+  "mouth": "long",
+  "true_form": "mandible"
+ },
+ "207_hush_jelly": {
+  "id": 207,
+  "slug": "hush_jelly",
+  "archetype": "jellyfish",
+  "variant": "jellyfish",
+  "rarity": "Epic",
+  "palette": {
+   "Body": "#FFB4DB",
+   "Belly": "#FFE4A8",
+   "Fin": "#C082FA",
+   "Accent": "#91EFFF",
+   "Eye": "#8D4F91",
+   "Glow": "#8FFFF1"
+  },
+  "shiny_palette": {
+   "Body": "#FFB4DB",
+   "Belly": "#FFE4A8",
+   "Fin": "#C082FA",
+   "Accent": "#91EFFF"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "bell_frill",
+  "width": 1,
+  "height": 1,
+  "tentacles": 6,
+  "eye": "painted",
+  "mouth": "paint",
+  "true_form": "invert"
+ },
+ "208_stagfin_sturgeon": {
+  "id": 208,
+  "slug": "stagfin_sturgeon",
+  "archetype": "fish",
+  "variant": "sturgeon",
+  "rarity": "Legendary",
+  "palette": {
+   "Body": "#56DAC3",
+   "Belly": "#CEFFDE",
+   "Fin": "#4F81CF",
+   "Accent": "#FFD367",
+   "Eye": "#287A88",
+   "Glow": "#FFEA6C"
+  },
+  "shiny_palette": {
+   "Body": "#56DAC3",
+   "Belly": "#CEFFDE",
+   "Fin": "#4F81CF",
+   "Accent": "#FFD367"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "antler_fins",
+  "width": 1,
+  "height": 1,
+  "span": 0.73,
+  "eye": "noble",
+  "mouth": "whiskered",
+  "true_form": "antlers"
+ },
+ "209_moonveil_manta": {
+  "id": 209,
+  "slug": "moonveil_manta",
+  "archetype": "ray",
+  "variant": "manta",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#8597FF",
+   "Belly": "#B4F4FF",
+   "Fin": "#535CDB",
+   "Accent": "#FFC568",
+   "Eye": "#5061AC",
+   "Glow": "#FFF686"
+  },
+  "shiny_palette": {
+   "Body": "#9359DC",
+   "Belly": "#E3AEFF",
+   "Fin": "#5429A8",
+   "Accent": "#6FFFF8"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "moon_phases",
+  "width": 1,
+  "height": 1,
+  "eye": "veil",
+  "mouth": "hidden",
+  "true_form": "constellation"
+ },
+ "210_fogwarden": {
+  "id": 210,
+  "slug": "fogwarden",
+  "archetype": "cetacean",
+  "variant": "whale",
+  "rarity": "Secret",
+  "palette": {
+   "Body": "#92DDFF",
+   "Belly": "#AFFBE8",
+   "Fin": "#6D8CEC",
+   "Accent": "#FFC960",
+   "Eye": "#406699",
+   "Glow": "#85FFF5"
+  },
+  "shiny_palette": {
+   "Body": "#92DDFF",
+   "Belly": "#AFFBE8",
+   "Fin": "#6D8CEC",
+   "Accent": "#FFC960"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "mist_wrap",
+  "width": 1,
+  "height": 1,
+  "span": 0.94,
+  "eye": "lantern",
+  "mouth": "hidden",
+  "true_form": "halo"
+ },
+ "301_icicle_smelt": {
+  "id": 301,
+  "slug": "icicle_smelt",
+  "archetype": "fish",
+  "variant": "smelt",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#88E7FF",
+   "Belly": "#DBFFFF",
+   "Fin": "#7094F3",
+   "Accent": "#F6ACD2",
+   "Eye": "#30234D",
+   "Glow": "#FFE681"
+  },
+  "shiny_palette": {
+   "Body": "#88E7FF",
+   "Belly": "#DBFFFF",
+   "Fin": "#7094F3",
+   "Accent": "#F6ACD2"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "icicle",
+  "width": 1,
+  "height": 1,
+  "span": 0.56,
+  "eye": "needle",
+  "mouth": "tiny_o",
+  "true_form": "icicles"
+ },
+ "302_snowball_puffer": {
+  "id": 302,
+  "slug": "snowball_puffer",
+  "archetype": "puffer",
+  "variant": "puffer",
+  "rarity": "Common",
+  "palette": {
+   "Body": "#FFE687",
+   "Belly": "#FFFFF1",
+   "Fin": "#FFBE5B",
+   "Accent": "#FFABCC",
+   "Eye": "#875287",
+   "Glow": "#99F8FF"
+  },
+  "shiny_palette": {
+   "Body": "#ACCAFF",
+   "Belly": "#E2FDFF",
+   "Fin": "#7688EB",
+   "Accent": "#FFABCC"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "snow_spikes",
+  "width": 1,
+  "height": 1,
+  "span": 0.42,
+  "eye": "coal",
+  "mouth": "button",
+  "true_form": "puff"
+ },
+ "303_rime_seal": {
+  "id": 303,
+  "slug": "rime_seal",
+  "archetype": "seal",
+  "variant": "seal",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#A2E7FF",
+   "Belly": "#FFF6D9",
+   "Fin": "#568DDC",
+   "Accent": "#FFBE72",
+   "Eye": "#38699D",
+   "Glow": "#66FFEB"
+  },
+  "shiny_palette": {
+   "Body": "#A2E7FF",
+   "Belly": "#FFF6D9",
+   "Fin": "#568DDC",
+   "Accent": "#FFBE72"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "whiskers",
+  "width": 1,
+  "height": 1,
+  "span": 0.66,
+  "eye": "pup",
+  "mouth": "whisker",
+  "true_form": "tusks"
+ },
+ "304_glint_char": {
+  "id": 304,
+  "slug": "glint_char",
+  "archetype": "fish",
+  "variant": "char",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#FFB387",
+   "Belly": "#FFF3CD",
+   "Fin": "#FF7667",
+   "Accent": "#FFAEE1",
+   "Eye": "#884E79",
+   "Glow": "#FEFA75"
+  },
+  "shiny_palette": {
+   "Body": "#6A85F1",
+   "Belly": "#80F9ED",
+   "Fin": "#7041BF",
+   "Accent": "#FFAEE1"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "mirror_plates",
+  "width": 1,
+  "height": 1,
+  "span": 0.58,
+  "eye": "mirror",
+  "mouth": "small",
+  "true_form": "scales"
+ },
+ "305_aurora_squid": {
+  "id": 305,
+  "slug": "aurora_squid",
+  "archetype": "squid",
+  "variant": "squid",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#FFB8DC",
+   "Belly": "#D9FFF7",
+   "Fin": "#F474AF",
+   "Accent": "#93FFEA",
+   "Eye": "#825397",
+   "Glow": "#FFF6B0"
+  },
+  "shiny_palette": {
+   "Body": "#9580FF",
+   "Belly": "#D9FFF7",
+   "Fin": "#4656CD",
+   "Accent": "#93FFEA"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "aurora_bands",
+  "width": 1,
+  "height": 1,
+  "tentacles": 6,
+  "eye": "double_u",
+  "mouth": "hidden",
+  "true_form": "hooks"
+ },
+ "306_shardshell_turtle": {
+  "id": 306,
+  "slug": "shardshell_turtle",
+  "archetype": "turtle",
+  "variant": "turtle",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#81EAD3",
+   "Belly": "#D3F7FF",
+   "Fin": "#679FFA",
+   "Accent": "#BFAEFF",
+   "Eye": "#376E9F",
+   "Glow": "#FFD054"
+  },
+  "shiny_palette": {
+   "Body": "#81EAD3",
+   "Belly": "#D3F7FF",
+   "Fin": "#679FFA",
+   "Accent": "#BFAEFF"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "crystal",
+  "width": 1,
+  "height": 1,
+  "eye": "frost",
+  "mouth": "beak",
+  "true_form": "lunge"
+ },
+ "307_prism_narwhal": {
+  "id": 307,
+  "slug": "prism_narwhal",
+  "archetype": "narwhal",
+  "variant": "narwhal",
+  "rarity": "Epic",
+  "palette": {
+   "Body": "#96D6FF",
+   "Belly": "#FFF1CE",
+   "Fin": "#9084F8",
+   "Accent": "#FFAEE3",
+   "Eye": "#5754A6",
+   "Glow": "#FFE24D"
+  },
+  "shiny_palette": {
+   "Body": "#96D6FF",
+   "Belly": "#FFF1CE",
+   "Fin": "#9084F8",
+   "Accent": "#FFAEE3"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "prism",
+  "width": 1,
+  "height": 1,
+  "span": 0.69,
+  "eye": "rainbow",
+  "mouth": "gentle",
+  "true_form": "trident"
+ },
+ "308_bergback_orca": {
+  "id": 308,
+  "slug": "bergback_orca",
+  "archetype": "cetacean",
+  "variant": "orca",
+  "rarity": "Legendary",
+  "palette": {
+   "Body": "#5372C5",
+   "Belly": "#D0FFF8",
+   "Fin": "#73D4FC",
+   "Accent": "#A2F6FA",
+   "Eye": "#221C48",
+   "Glow": "#FFE07B"
+  },
+  "shiny_palette": {
+   "Body": "#58339A",
+   "Belly": "#90FFEA",
+   "Fin": "#9687FF",
+   "Accent": "#FF9BE4"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "iceberg",
+  "width": 1,
+  "height": 1,
+  "span": 0.82,
+  "eye": "patch",
+  "mouth": "gentle",
+  "true_form": "berg"
+ },
+ "309_borealis_wyrm": {
+  "id": 309,
+  "slug": "borealis_wyrm",
+  "archetype": "serpent",
+  "variant": "wyrm",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#8497FC",
+   "Belly": "#C1F4FF",
+   "Fin": "#4760C8",
+   "Accent": "#65FFCF",
+   "Eye": "#5355A3",
+   "Glow": "#6CFAD8"
+  },
+  "shiny_palette": {
+   "Body": "#8497FC",
+   "Belly": "#C1F4FF",
+   "Fin": "#4760C8",
+   "Accent": "#65FFCF"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "aurora_spines",
+  "width": 1,
+  "height": 1,
+  "span": 0.6,
+  "bend": 0.19,
+  "segments": 12,
+  "eye": "triple",
+  "mouth": "closed",
+  "true_form": "frill"
+ },
+ "310_hoarfrost_titan": {
+  "id": 310,
+  "slug": "hoarfrost_titan",
+  "archetype": "cetacean",
+  "variant": "whale",
+  "rarity": "Secret",
+  "palette": {
+   "Body": "#84E7FF",
+   "Belly": "#D0FAFF",
+   "Fin": "#51B1EE",
+   "Accent": "#FF86B5",
+   "Eye": "#3975A7",
+   "Glow": "#9AFFDD"
+  },
+  "shiny_palette": {
+   "Body": "#B58FFF",
+   "Belly": "#A0F7FF",
+   "Fin": "#6652C7",
+   "Accent": "#4FD1C5"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "frost_heart",
+  "width": 1,
+  "height": 1,
+  "span": 1.04,
+  "eye": "mask_star",
+  "mouth": "hidden",
+  "true_form": "visor"
+ },
+ "901_crimson_koi": {
+  "id": 901,
+  "slug": "crimson_koi",
+  "archetype": "fish",
+  "variant": "koi",
+  "rarity": "Epic",
+  "palette": {
+   "Body": "#FFB788",
+   "Belly": "#FFECC6",
+   "Fin": "#F65382",
+   "Accent": "#FF72A4",
+   "Eye": "#421F48",
+   "Glow": "#FFD574"
+  },
+  "shiny_palette": {
+   "Body": "#FFB788",
+   "Belly": "#FFECC6",
+   "Fin": "#F65382",
+   "Accent": "#FF72A4"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "kite_plates",
+  "width": 1,
+  "height": 1,
+  "span": 0.81,
+  "eye": "crescent",
+  "mouth": "small",
+  "true_form": "lotus"
+ },
+ "902_bloodfin_shark": {
+  "id": 902,
+  "slug": "bloodfin_shark",
+  "archetype": "fish",
+  "variant": "shark",
+  "rarity": "Legendary",
+  "palette": {
+   "Body": "#FFAB92",
+   "Belly": "#C9F8FF",
+   "Fin": "#FF7567",
+   "Accent": "#FFACDF",
+   "Eye": "#935375",
+   "Glow": "#FFD976"
+  },
+  "shiny_palette": {
+   "Body": "#9781FF",
+   "Belly": "#C9F8FF",
+   "Fin": "#5933AE",
+   "Accent": "#FFACDF"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "split_fin",
+  "width": 1,
+  "height": 1,
+  "span": 0.8,
+  "eye": "round",
+  "mouth": "closed",
+  "true_form": "candy"
+ },
+ "903_eclipse_serpent": {
+  "id": 903,
+  "slug": "eclipse_serpent",
+  "archetype": "serpent",
+  "variant": "serpent",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#9478DC",
+   "Belly": "#FFD3E4",
+   "Fin": "#5B52B8",
+   "Accent": "#FFC273",
+   "Eye": "#715BA8",
+   "Glow": "#FFE674"
+  },
+  "shiny_palette": {
+   "Body": "#9478DC",
+   "Belly": "#FFD3E4",
+   "Fin": "#5B52B8",
+   "Accent": "#FFC273"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "eclipse_hook",
+  "width": 1,
+  "height": 1,
+  "span": 0.54,
+  "bend": -0.21,
+  "segments": 12,
+  "eye": "eclipse",
+  "mouth": "hidden",
+  "true_form": "corona"
+ },
+ "151_chimsy": {
+  "id": 151,
+  "slug": "chimsy",
+  "archetype": "snail",
+  "variant": "stone_chime",
+  "rarity": "Uncommon",
+  "palette": {
+   "Body": "#28234C",
+   "Belly": "#C1D99B",
+   "Fin": "#75916C",
+   "Accent": "#FFF2CC",
+   "Eye": "#211835",
+   "Glow": "#2FD6C3"
+  },
+  "shiny_palette": {
+   "Body": "#28234C",
+   "Belly": "#C1D99B",
+   "Fin": "#75916C",
+   "Accent": "#FFF2CC"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "mossy_bell",
+  "width": 1,
+  "height": 0.9,
+  "eye": "twin_stalks",
+  "mouth": "clapper_chin",
+  "true_form": "chime_echo"
+ },
+ "152_mittmoth": {
+  "id": 152,
+  "slug": "mittmoth",
+  "archetype": "moth",
+  "variant": "skipping_stone",
+  "rarity": "Epic",
+  "palette": {
+   "Body": "#371957",
+   "Belly": "#E6C5EE",
+   "Fin": "#A7CF86",
+   "Accent": "#FFF1D2",
+   "Eye": "#29143F",
+   "Glow": "#B44CFF"
+  },
+  "shiny_palette": {
+   "Body": "#371957",
+   "Belly": "#E6C5EE",
+   "Fin": "#A7CF86",
+   "Accent": "#FFF1D2"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "mint_wing_spots",
+  "width": 0.8,
+  "height": 0.85,
+  "span": 1.65,
+  "eye": "wide_cheeks",
+  "mouth": "coil_straw",
+  "true_form": "false_face"
+ },
+ "153_gulp_gap": {
+  "id": 153,
+  "slug": "gulp_gap",
+  "archetype": "ring_beast",
+  "variant": "wishing_well",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#151329",
+   "Belly": "#B8B2DD",
+   "Fin": "#84B981",
+   "Accent": "#FFF0C0",
+   "Eye": "#291F47",
+   "Glow": "#2FD6C3"
+  },
+  "shiny_palette": {
+   "Body": "#151329",
+   "Belly": "#B8B2DD",
+   "Fin": "#84B981",
+   "Accent": "#FFF0C0"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "moss_rim",
+  "width": 1.35,
+  "height": 0.62,
+  "eye": "inner_pair",
+  "mouth": "iris_jaw",
+  "true_form": "bottomless_skip"
+ },
+ "251_tippy_tuft": {
+  "id": 251,
+  "slug": "tippy_tuft",
+  "archetype": "owl",
+  "variant": "stilt_wader",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#29204C",
+   "Belly": "#D0DAE5",
+   "Fin": "#739FA0",
+   "Accent": "#FFF2CB",
+   "Eye": "#23163A",
+   "Glow": "#2FD6C3"
+  },
+  "shiny_palette": {
+   "Body": "#29204C",
+   "Belly": "#D0DAE5",
+   "Fin": "#739FA0",
+   "Accent": "#FFF2CB"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "willow_ear_tufts",
+  "width": 0.76,
+  "height": 1.38,
+  "eye": "stacked_discs",
+  "mouth": "hook_bill",
+  "true_form": "reflection_swap"
+ },
+ "252_swaykin": {
+  "id": 252,
+  "slug": "swaykin",
+  "archetype": "walking_lantern",
+  "variant": "willow_tripod",
+  "rarity": "Legendary",
+  "palette": {
+   "Body": "#231837",
+   "Belly": "#E2CEB0",
+   "Fin": "#86649F",
+   "Accent": "#FFF3D3",
+   "Eye": "#231632",
+   "Glow": "#B44CFF"
+  },
+  "shiny_palette": {
+   "Body": "#231837",
+   "Belly": "#E2CEB0",
+   "Fin": "#86649F",
+   "Accent": "#FFF3D3"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "hanging_seed_lamp",
+  "width": 1.2,
+  "height": 1.25,
+  "eye": "three_corner_lights",
+  "mouth": "trapdoor_base",
+  "true_form": "giant_cast"
+ },
+ "253_yawn_ferry": {
+  "id": 253,
+  "slug": "yawn_ferry",
+  "archetype": "skiff",
+  "variant": "dream_carrier",
+  "rarity": "Secret",
+  "palette": {
+   "Body": "#110F20",
+   "Belly": "#BCB4D4",
+   "Fin": "#537F86",
+   "Accent": "#FFF1C2",
+   "Eye": "#1A152F",
+   "Glow": "#2FD6C3"
+  },
+  "shiny_palette": {
+   "Body": "#110F20",
+   "Belly": "#BCB4D4",
+   "Fin": "#537F86",
+   "Accent": "#FFF1C2"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "willow_oars",
+  "width": 1.6,
+  "height": 0.56,
+  "span": 1.32,
+  "eye": "bow_stern",
+  "mouth": "hinged_keel",
+  "true_form": "sleeper_parade"
+ },
+ "351_skidbit": {
+  "id": 351,
+  "slug": "skidbit",
+  "archetype": "bivalve",
+  "variant": "ice_skater",
+  "rarity": "Rare",
+  "palette": {
+   "Body": "#242045",
+   "Belly": "#C5E9FA",
+   "Fin": "#83ACED",
+   "Accent": "#FFF6DC",
+   "Eye": "#191731",
+   "Glow": "#B44CFF"
+  },
+  "shiny_palette": {
+   "Body": "#242045",
+   "Belly": "#C5E9FA",
+   "Fin": "#83ACED",
+   "Accent": "#FFF6DC"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "single_ice_blade",
+  "width": 0.95,
+  "height": 1.02,
+  "eye": "seam_row",
+  "mouth": "shell_clamp",
+  "true_form": "chasing_chomp"
+ },
+ "352_nodloo": {
+  "id": 352,
+  "slug": "nodloo",
+  "archetype": "snow_hare",
+  "variant": "dream_arch",
+  "rarity": "Mythic",
+  "palette": {
+   "Body": "#191739",
+   "Belly": "#D3E7FF",
+   "Fin": "#779CCA",
+   "Accent": "#FFF5D8",
+   "Eye": "#201B41",
+   "Glow": "#2FD6C3"
+  },
+  "shiny_palette": {
+   "Body": "#191739",
+   "Belly": "#D3E7FF",
+   "Fin": "#779CCA",
+   "Accent": "#FFF5D8"
+  },
+  "huge": false,
+  "shiny": false,
+  "feature": "ice_arch_ears",
+  "width": 1.1,
+  "height": 1.42,
+  "eye": "single_low_oval",
+  "mouth": "bucktooth_slide",
+  "true_form": "distant_hop"
+ }
+}
