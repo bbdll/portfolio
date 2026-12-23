@@ -108,7 +108,6 @@ I built this unofficial WebGL fan project as a tribute to Shadow Slave by Guilty
 
 I drew a figure out of zeros and ones on an HTML canvas, with torn edges and color fringing. That scene opens Forma, a small static site: a key screen, a one-time password screen, then the Clients / Build view. All data is demo data and stays in the browser; [browse the static files](projects/forma-console/dist/).
 
-![Forma console demo](media/projects/forma-console.jpg)
 
 ## Vault Galaxy
 
