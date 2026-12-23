@@ -4,6 +4,8 @@ I'm a solo developer. My main project is [Skip and Summon](#skip-and-summon), a 
 
 ## Projects
 
+[Browse all project repositories by category](docs/REPOSITORIES.md)
+
 | Project | Type | Source |
 |---|---|---|
 | [Skip and Summon](#skip-and-summon) | Game | [Source](projects/skip-and-summon/source/) |
