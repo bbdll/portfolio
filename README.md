@@ -1,6 +1,6 @@
-# Yiğit: Roblox games, web projects and tools
+# Yiğit | Roblox games, web projects and tools
 
-I'm Yiğit, a solo developer working on a Mac. I build Roblox games, web projects and tools.
+I'm a solo developer. My main project is [Skip and Summon](#skip-and-summon), a Roblox game where you collect creatures by skipping stones. [How I work](#how-i-work) covers what I do myself and where I use Grok Build.
 
 ## Projects
 
@@ -17,21 +17,31 @@ I'm Yiğit, a solo developer working on a Mac. I build Roblox games, web project
 
 ## Skip and Summon
 
-My main project is Skip and Summon, an unreleased Roblox game. You skip a stone across a lake. Every bounce adds luck. Whatever rises from the last splash goes into your aquarium.
+Each bounce adds luck. A creature rises from the last splash and goes into your aquarium.
 
 ![Skip and Summon lake in day and night](media/01-map-lakes-day-night.jpg)
+
+### Follow one throw through the code
+
+1. [SkipSim](projects/skip-and-summon/source/common/shared/Util/SkipSim.luau) simulates the bounces using the throw angle, power, equipment and lake conditions.
+2. [BounceChain](projects/skip-and-summon/source/common/server/Pipeline/BounceChain.luau) applies the minimum bounce count for assisted throws. [LuckRoll](projects/skip-and-summon/source/common/server/Pipeline/LuckRoll.luau) uses the result to select a creature.
+3. [The pipeline tests](projects/skip-and-summon/source/tests/sim/Pipeline.luau#L98-L118) check a specific outcome. With six bounces in the near zone and seed 32, the roll must return creature 101 with mutations 3 and 1.
+
+### Build and tests
 
 The game runs on a Rojo, Luau and Lune stack with ProfileStore saves and Zap networking. Scripts generate the world, creatures, pets, icons and stud textures, then render them headless.
 
 | Part | What's there |
 |---|---|
 | Code | 341 Luau files, about 103,000 lines across shared, server, client, tools and tests |
-| Tests | 77 Lune test files. The suite passes with 26,207 assertions (checked 23 Dec 2026) |
+| Tests | 77 test files. All 26,207 assertions passed on 24 Dec 2026 with Lune 0.11.2 |
 | Creatures and pets | 33 creatures, each with a cute form and a true form, plus 8 night-only species and 14 pets from Basic to Divine |
+
+To reproduce the result, open [the source directory](projects/skip-and-summon/source/) and run `lune --version`, then `lune run tests/run`. Use version 0.11.2 from [rokit.toml](projects/skip-and-summon/source/rokit.toml). Version 0.10.5 stopped while reading the shop icon in the HUD test.
 
 The game is not published yet, so there are no player numbers to report. The [source snapshot](projects/skip-and-summon/source/) is commit 4a377b2, with superseded model versions, reference sheets and agent job folders left out.
 
-Each creature is a parametric Blender model. The cute forms read as toys at first glance. Each creature also has a true form.
+I use a [Blender script](pipelines/creature_gen_roblox_v7.py) to model the creatures. The first sheet shows their toy-like forms.
 
 ![Cute creature forms](media/05-creatures-cute-forms.jpg)
 
@@ -47,15 +57,15 @@ Before Skip and Summon, I built a Roblox game that pairs a cat café with a chan
 
 ## Shadow Slave Experience
 
-I built this unofficial WebGL fan project as a tribute to Shadow Slave by Guiltythree / Webnovel. The site uses paintings by NotEpic (X @Logicsterrr). Scrolling moves the camera through First Nightmare, Shadow Core, Awakening and Forgotten Shore; [my code](projects/shadow-slave-experience/source/) is included, and the paintings, soundtrack and a reference write-up are not.
+I built this unofficial WebGL fan project as a tribute to Shadow Slave by Guiltythree / Webnovel. The site uses paintings by NotEpic (X @Logicsterrr). Scrolling moves the camera through First Nightmare, Shadow Core, Awakening and Forgotten Shore. The [source](projects/shadow-slave-experience/source/) excludes the paintings, soundtrack and reference write-up.
 
 ![Shadow Slave Experience, the Awakening act with its procedural black sun](media/projects/shadow-slave-own-layers.jpg)
 
-This capture shows my own layers. The paintings by NotEpic are not included.
+I captured the procedural layers with the paintings turned off.
 
 ## Forma console
 
-Forma is a small static site that opens on a figure drawn from zeros and ones on an HTML canvas, then moves through a key screen, a one-time password screen and a Clients / Build view. All data is demo data and stays in the browser; [source](projects/forma-console/dist/).
+Forma is a small static site that opens on a figure drawn from zeros and ones on an HTML canvas, then moves through a key screen, a one-time password screen and a Clients / Build view. All data is demo data and stays in the browser. Open [index.html](projects/forma-console/dist/index.html) locally with the other files in [dist](projects/forma-console/dist/).
 
 ## Vault Galaxy
 
@@ -80,13 +90,6 @@ I made matte black-and-white themes for macOS Terminal, Cursor, VS Code, Claude 
 ## Music
 
 My five Logic Pro projects include instrumental drafts and variations, “Gece İzleri” and a shoegaze piece. On “Audio 13” I cleaned up vocals, corrected pitch, balanced levels and kept loudness measurements; I used Seed-VC for voice conversion on later takes. No audio is included.
-
-| Title | Genre | What I did |
-|---|---|---|
-| Instrumental drafts and variations | Instrumental | Drafts and variations |
-| Gece İzleri | Not stated | Not stated |
-| Shoegaze piece | Shoegaze | Not stated |
-| Audio 13 | Not stated | Cleaned up vocals, corrected pitch, balanced levels and kept loudness measurements; Seed-VC voice conversion on later takes |
 
 ![Tracks area of an instrumental project in Logic Pro](media/projects/music-logic-tracks.jpg)
 
