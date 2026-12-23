@@ -1,6 +1,6 @@
 # Skip and Summon HUD
 
-Source channel 1582447030012485782 in Roblox dev Academy shared a simulator GUI, two screenshots and a recording.
+A channel in Roblox dev Academy shared a simulator GUI, two screenshots and a recording.
 
 Four square buttons sit above Dock Jobs. Index opens the collection. Pets, Invite and Visit float on the right. The icons tilt on press while the tap areas stay fixed. SKIP stays within reach of the right thumb.
 

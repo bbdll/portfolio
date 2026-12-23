@@ -1,6 +1,6 @@
 # CashGrabGUI intake
 
-Source `refs/in/CashGrabGUI.rbxm` from Boost/boost-resources, channel 1582447030012485782. Owner approved the direct visual import.
+Source `refs/in/CashGrabGUI.rbxm` from Boost/boost-resources. Owner approved the direct visual import.
 
 SHA-256 `016736fd097ff51ea1364eb00ccd9494b322fa32c74dff04eae379f2495aaa1e`
 

@@ -25,7 +25,7 @@ The game runs on a Rojo, Luau and Lune stack with ProfileStore saves and Zap net
 
 | Part | What's there |
 |---|---|
-| Code | 339 Luau files, about 103,000 lines across shared, server, client, tools and tests |
+| Code | 341 Luau files, about 103,000 lines across shared, server, client, tools and tests |
 | Tests | 77 Lune test files. The suite passes with 26,207 assertions (checked 23 Dec 2026) |
 | Creatures and pets | 33 creatures, each with a cute form and a true form, plus 8 night-only species and 14 pets from Basic to Divine |
 
@@ -48,7 +48,7 @@ Each creature is a parametric Blender model. The cute forms read as toys at firs
 
 ## Cat Café RNG
 
-Before Skip and Summon, I built a Roblox game that pairs a cat café with a chance-based collection system. I used Blender scripts for the key art, thumbnails, icon and pass art. The Kedi Kafe repository has 207 commits, about 37,000 lines of Luau in `src` and 48 test files; [the source is included here](projects/cat-cafe-rng/source/).
+Before Skip and Summon, I built a Roblox game that pairs a cat café with a chance-based collection system. I used Blender scripts for the key art, thumbnails, icon and pass art. The Kedi Kafe repository has 207 commits, about 37,000 lines of Luau in `src` and 47 test files; [the source is included here](projects/cat-cafe-rng/source/).
 
 ![Party thumbnail for Cat Café RNG](media/projects/cat-cafe-thumb-party.jpg)
 

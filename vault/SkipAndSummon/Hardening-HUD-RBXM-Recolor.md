@@ -1,6 +1,6 @@
 # Skip and Summon HUD
 
-The owner approved a direct visual import of `CashGrabGUI.rbxm` from Boost/boost-resources, channel `1582447030012485782`.
+The owner approved a direct visual import of `CashGrabGUI.rbxm` from Boost/boost-resources.
 
 I scanned all six scripts without running them. I found no external asset requires, dynamic code loads, HTTP calls, environment access, teleports or kicks. The server script wrote player data and handled receipts. I removed all six scripts, both remotes and all three bindable events.
 

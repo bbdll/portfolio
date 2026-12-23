@@ -115,7 +115,7 @@ Sabit panel Poro’nun ihtiyaçlarını, XP’sini ve kurabiye kavanozunu göste
 - **Savaş:** **Savaş → Orman → Alacakurt** ile başla. Bir savaş için en az 20 tokluk ve 25 enerji gerekir; başlarken 5 tokluk ve 15 enerji harcanır. Ortak panel her tur düşmanın sıradaki hamlesini gösterir. 20 dakika hamle yapılmazsa savaş biter.
 - **Eşyalar ve beceriler:** **Çanta**’dan ekipman kuşan, **Demirci**’den eşya üret veya geliştir. Aynı setin iki ve üç parçası bonus açar. **Beceriler** ekranında seviye başına bir puan harcanabilir. Yetkililer 10 kurabiye karşılığında puanları iade edebilir.
 
-Poro’nun ilerlemesi bot yeniden başladığında korunur. Model ve animasyon kaynakları [assets/poro/SOURCES.md](assets/poro/SOURCES.md) içinde.
+Poro’nun ilerlemesi bot yeniden başladığında korunur. Model ve animasyon kaynakları assets/poro/SOURCES.md içinde.
 
 ### Gizli görev gecesi (`/görevses`, `/görev`)
 - `/görevses sure:60` veya `/görev baslat`: bulunduğun ses kanalındaki 2–20 kişiye (sen dahil, botlar hariç) farklı bir gizli görev ve hedef dağıtır. 30 özgün sohbet görevi vardır. Süre 5–180 dakika, varsayılan 60.
