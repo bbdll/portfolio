@@ -1,16 +1,7 @@
-# OLED Black themes (2026-12-16)
+# OLED Black themes
 
-Backups of every edited config: ~/ai-themes/backups/20261216-100146/
+These are matte black-and-white themes for macOS Terminal, Cursor, VS Code, Claude Code CLI, Codex CLI and Blender. Stylus styles cover claude.ai and chatgpt.com.
 
-Applied:
-- macOS: Dark mode (already on), accent + highlight = Graphite
-- Claude Code CLI: ~/.claude/themes/oled-black.json, settings "theme": "custom:oled-black"
-- Codex CLI: ~/.codex/themes/oled-black.tmTheme, config.toml [tui] theme = "oled-black"
-- Terminal: new profile "OLED Black" (pure black, no blur, white text). Not set as default yet.
-- Cursor + VS Code: settings.json workbench/token color overrides
-- Blender: userpref theme set by blender_oled_theme.py (headless)
+This folder holds `oled-black.tmTheme` for Codex CLI, `claude-code-oled-black.json` for Claude Code CLI, `cursor-oled-settings.json` for Cursor and VS Code, and `blender_oled_theme.py`, a headless script that applies the Blender theme. `claude-oled.user.css` and `chatgpt-oled.user.css` are the Stylus user styles.
 
-Prepared, needs a click:
-- chatgpt/chatgpt-oled-dark-theme.txt : ChatGPT desktop Settings > Appearance > Dark theme > Import theme
-- browser/*.user.css : Stylus user styles for claude.ai / chatgpt.com (extension not installed)
-- "OLED Black.terminal" : double-click to import the Terminal profile if it disappears
+`apple-watch/` holds five backgrounds: Spiral, Wave, Orbit, Peaks and Bird. `apple-watch-pairing.md` recommends a Modular Ultra face pairing.

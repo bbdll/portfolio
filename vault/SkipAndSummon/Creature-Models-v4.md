@@ -10,14 +10,9 @@ tags: [roblox, blender, creatures, models]
 
 # Creature models v4: cute-horror polish
 
-Back to [[SkipAndSummon]].
+Back to [SkipAndSummon](SkipAndSummon.md).
 
 All 33 creatures were rebuilt from the parametric Blender generator. Each one is a brighter, softer toy at first glance, with 2-3 creepy details you notice on the second look. Their true forms (the reveal) got sharper, denser teeth and goo strands. Commit `5cfbae1` is on branch `model-polish`, and main was fast-forwarded to it. Safety branch: `model-polish-pre-20261216` (3292bef). Nothing is uploaded to Roblox yet, so the live game still uses the v3 meshes.
-
-## Before and after
-![[img/creatures_v4_before_after.jpg]]
-![[img/creatures_v4_cute_true_pairs.jpg]]
-![[img/creatures_v4_silhouettes_64.png]]
 
 ## What changed
 - Shading is smooth now: vertices are welded, edges sharper than 55 degrees stay hard, and the FBX exports normals (`mesh_smooth_type="OFF"`). v3 used flat facets and read as generator low-poly. Side-by-side renders showed the smooth version looks like glossy plastic toys.
@@ -44,7 +39,7 @@ Soft target 2850 for Common to Epic and 5700 for Legendary to Secret. Hard limit
 | 901 | 2174/2850 | 902 | 3198/5700 | 903 | 2958/5700 |
 
 ## How it was made
-1. Codex `gpt-6.3-astra` at high effort rewrote the generator in one run from a short brief (`~/ai-jobs/model-polish-20261216/astra-polish/BRIEF.md`), using a Morphy Codex account. About 2.4M input tokens (2.32M of them cached) and 20.5k output tokens. No paid revision.
+1. Codex `gpt-6.3-astra` at high effort rewrote the generator in one run from a short brief. No paid revision.
 2. Grok ran it headless (`blender -b --factory-startup -P creature_gen.py -- --all creatures.json --out final --preview`, with `TRUE_PREVIEW=1` for reveal renders). It also patched in the smooth shading and fixed the palettes, then checked one contact sheet per iteration. There was no step-by-step Blender driving.
 3. Grok Build (cursor-agent) checked all 33 FBX files in Blender (names, slots of 6 or fewer, scale 1, no red gore), synced the slot colours in `CreatureModels.luau`, and ran the gates: stylua, selene, rojo build, and Lune with 11089 assertions and 0 failures.
 

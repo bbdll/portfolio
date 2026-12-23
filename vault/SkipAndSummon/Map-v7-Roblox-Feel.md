@@ -10,14 +10,9 @@ tags: [roblox, map, lighting, outer-zones, decision, lesson]
 
 # Map v7: Roblox-feel stud-brick map and outer zones
 
-Back to [[SkipAndSummon]].
+Back to [SkipAndSummon](SkipAndSummon.md).
 
 The map now matches the v7 creatures: chunky stud-brick masses with stepped edges, candy pastels with ink and gold trim, and faces on the big props. Three new zones sit north of the wall where the later lakes' throws would land. Commit `d233744` on main. Not pushed, not uploaded.
-
-## Before and after
-![[img/map_v7_before_after.jpg]]
-![[img/map_v7_core.jpg]]
-![[img/map_v7_outer_zones.jpg]]
 
 ## What was made
 - `tools/world/v7/brick.luau` and `palette.luau`: shared kit (block, trim, sign, pillar, cluster, lantern, crystal, arch, dock, pennant) with base/body/cap/shine/glow swatches. `v7/outer_kit.luau` adds the outer-zone pieces.
@@ -33,7 +28,7 @@ The map now matches the v7 creatures: chunky stud-brick masses with stepped edge
 - Map total 14,499 parts (test cap 15,000).
 
 ## Decisions
-- Four Codex runs (gpt-6.3-astra, high): A1 kit + hub, then A2 lake and B outer zones in parallel, then one B revision because the zones floated as plates. About 16.6M input tokens (16.1M cached), 86k output.
+- Four Codex runs (gpt-6.3-astra, high): A1 kit + hub, then A2 lake and B outer zones in parallel, then one B revision because the zones floated as plates.
 - Outer zones are scenery and config only. Lakes 4-6 have no creatures, economy hooks or walkable ground yet, so they stay locked.
 - Grok fixed `Letters.word` for `toward = -1`: those signs ("DONT SWIM", "SMILE") were mirrored from the dock side since v4.
 - Spacing follows the owner's note: open and easy to read, not empty.
@@ -48,16 +43,11 @@ The map now matches the v7 creatures: chunky stud-brick masses with stepped edge
 - Lakes 4-6 gameplay (creatures, unlock flow, walkable ground) is not built.
 - Roblox text filter not tested for the new sign words.
 
-
 ---
 
 # Map v7.1: 4 pavilions, themed lakes, scarier night
 
 Commit `4091829` on main, on top of the 4-plot wiring (`ce8b40f`) and Night Events v1 (`8256ce1`). Not pushed, not uploaded.
-
-![[img/map_v7_1_hub_4plots.jpg]]
-![[img/map_v7_1_lakes_themed.jpg]]
-![[img/map_v7_1_night_compare.jpg]]
 
 ## What changed
 - Server size is 4 players with 4 plots, docks at x -96, -32, 32, 96. Day lasts 25 minutes, night 5.
@@ -71,12 +61,12 @@ Commit `4091829` on main, on top of the 4-plot wiring (`ce8b40f`) and Night Even
 ## Numbers
 - Map 14,505 / 15,000 parts: Hub 955 / 1,100, Pebble 226, Perimeter 1,331 / 1,400, Night 290, NightHorror 750.
 - Gates: Lune 14,148 assertions passed, stylua clean, selene 0 warnings, rojo build OK.
-- Codex: three parallel jobs (gpt-6.3-astra, high), about 9.7M input tokens (most of it cached) and 51k output.
+- Codex: three parallel jobs (gpt-6.3-astra, high).
 
 ## Decisions and lessons
 - Each Codex job owned its own files, so the three diffs from the shared base patched onto HEAD with no conflicts. They also applied cleanly on top of the Night Events commit.
 - The old spawn_night camera now sits inside a horror piece because of the 4-plot dock positions. The sheet uses a dock 2 view instead. It's not a gameplay camera.
-- The first rev1 attempt failed at 21:56 on a used-up account. Morphy does not auto-switch accounts for CLI `codex exec` runs, so switch in the Morphy UI first.
+- The first rev1 attempt failed at 21:56 on a used-up account. Switch to a working account before CLI `codex exec` runs.
 
 ## Open
 - Not checked in Studio: night readability on phones, frame rate with 236 pulsing eyes, streaming at about 14.5k parts.
@@ -92,8 +82,6 @@ Foam marks the lake changes at z 150 and 350. Blinkfrost fades to the horizon se
 | Pebble Pond | Aqua water, lotus pads, mossy steps, painted buoys and cattails | Lotus eyes and curling kelp |
 | Plinkwillow | Jade water, lantern rafts and willow roots | Spirit lanterns in mist and void kelp |
 | Blinkfrost | Cerulean water and six crystal floes | Four obsidian bells with teal and violet rings |
-
-![[img/map_v7_2_water_day_night.jpg]]
 
 Skip and Summon · local commit `6fc5e8b` on `main`
 
@@ -117,8 +105,6 @@ All props sit on the outer flanks, 114.98–147.65 studs from center. The throw 
 **Checks.** `stylua --check`, `selene` (0 errors, 0 warnings), and `rojo build` passed. Lune passed 20,160 assertions, including `tests/sim/WaterProps.luau`. The Roblox Moderate check found zero red colors.
 
 ## Map v7.3: water and night polish
-
-![[img/map_v7_3_water_polish.jpg]]
 
 Lighter fog and softer contrast make the far shore easier to see. `Night.look` now uses Ambient (58,54,72), Outdoor (98,115,148), gradeBrightness -0.045, gradeContrast 0.09, gradeSaturation -0.14, fog density 0.40 and haze 2.50.
 

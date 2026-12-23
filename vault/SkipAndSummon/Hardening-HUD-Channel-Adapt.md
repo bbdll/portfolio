@@ -8,7 +8,4 @@ The coin and income counters roll up beside their icons. One panel shows tide, w
 
 The reference showed no world signs, so the dock signs stayed unchanged.
 
-![[img/hud_channel_adapt_sheet.jpg]]
-
-- Sheet: ![[img/hud_channel_adapt_sheet.jpg]] (box copy: /workspace/roblox-feel/map-v7/hud_channel_adapt_sheet.jpg)
 - Local commit: c499174

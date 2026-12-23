@@ -2,8 +2,6 @@
 
 #asset #decision
 
-![[img/hub_blender_sheet.jpg]]
-
 The pond surface sits 0.88 studs below the bank. The foam follows the shore, with a darker channel between two bright shelves. The highest painted glints stay 0.28 studs below the rim. The throw lane stays clear.
 
 Raised lettering carries the shop names, prices, lake titles and board headings. Owners, income, scores and counters still update on the client. The tank glass and window panes use an ice tint at 59% transparency. Purple roofs and gold edges separate the stalls from the plaza.

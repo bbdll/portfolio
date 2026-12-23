@@ -3,7 +3,6 @@
 ## Workflow and token budget
 
 - agent-workspace-hygiene
-- ai-model-routing-token-budget
 - ai-token-efficiency-tactics
 - ai-usage-ledger
 - multi-ai-task-routing-token-budget
@@ -70,7 +69,6 @@
 - community-discord-and-update-cadence
 - game-competitor-research
 - game-concept-validation-gates
-- game-name-trademark-check
 - game-research-playbook
 - name-collision-check
 - platform-market-research

@@ -53,7 +53,7 @@ Review in this order; report findings as **P0 (blocks), P1 (fix before release),
 - [ ] Modules small; shared logic in `common/`; no cyclic requires.
 - [ ] Tests for economy/gacha/data logic; deterministic seeds.
 - [ ] Config/numbers in data modules, not magic numbers.
-- [ ] Names consistent with project naming check (see `game-name-trademark-check`).
+- [ ] Names consistent with project naming check (see `name-collision-check`).
 
 ## UX (P1)
 - [ ] Mobile layouts verified; safe insets; 44 px targets; one popup max on join.

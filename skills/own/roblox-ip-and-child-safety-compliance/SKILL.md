@@ -7,7 +7,7 @@ description: Use when checking copyright, trademark, community standards, privac
 
 ## IP
 - **Original characters only.** Licensed anime/game IP can lead to DMCA takedown (Anime Adventures removed Dec 2023). "Inspired by" archetypes (spiky-haired shounen hero, pirate captain) are OK; names, exact outfits, logos, catchphrases are not.
-- Names: run `game-name-trademark-check`. Avoid brainrot/meme names with active IP disputes.
+- Names: run `name-collision-check`. Avoid brainrot/meme names with active IP disputes.
 - Music/SFX/fonts/images need licences compatible with commercial use; keep `docs/credits.md` with source, licence, URL.
 - AI-generated art: check the generator's commercial terms; avoid prompts naming artists or IP; keep records. Roblox requires you have the rights to uploaded assets.
 - Free models/plugins: audit scripts (backdoors, `require(assetId)`, `loadstring`).

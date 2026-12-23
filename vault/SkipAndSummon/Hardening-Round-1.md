@@ -12,8 +12,6 @@ See `docs/reviews/mesh-asset-audit.md` for the ID inventory.
 
 The Map dropped from 14,399 parts to 11,965, a reduction of 2,434. Streaming is on (`StreamingEnabled=true`) with a 128-stud minimum radius and a 512-stud target radius. Device performance still needs testing.
 
-![[img/map_r1_part_budget_before_after.jpg]]
-
 ## Daytime catches · `cb07fc6`
 
 Players can catch night species during the day. The schedule follows Fisch’s 25-minute cycle with 20 minutes of daylight and 5 minutes of night. Setting `daySpeciesWeight = 0.25` cuts each night species’ daytime selection weight by 75%. Full weight returns at dusk.
@@ -28,7 +26,7 @@ Keep the ×2 streak. Reduce Gilt Ripple from 60 to 3 seconds of income before th
 
 With all boosts, median unlock times rose to 20 active minutes for Lake 2 and 97.5 for Lake 3. Day 3 income fell to 1,111,732.02 coins/s and Day 7 to 3,761,500.68. All four results clear the 2× limits. Day 3 sits just 767.98 coins/s below its limit.
 
-Coin rewards buy upgrades sooner. Those upgrades raise the next reward. Check the combined bonuses after each tuning change. [[ECON-FINDINGS]] records both runs.
+Coin rewards buy upgrades sooner. Those upgrades raise the next reward. Check the combined bonuses after each tuning change. ECON-FINDINGS records both runs.
 
 ## Open items for Yigit
 

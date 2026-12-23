@@ -32,4 +32,4 @@ Question / options (3) with scores on: retention potential, clip potential, buil
 Short: what was found (3-5 bullets), what you chose, what you need from them (if anything), and what happens next. Avoid pasting docs; link paths.
 
 ## Checks before announcing a decision
-Name collision check done; policy risks checked (`roblox-monetization-ethics-policy`); plan within token budget (`ai-model-routing-token-budget`).
+Name collision check done; policy risks checked (`roblox-monetization-ethics-policy`); plan within token budget (`multi-ai-task-routing-token-budget`).

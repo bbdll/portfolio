@@ -5,7 +5,7 @@ description: Use when working on the Skip and Summon Roblox concept: stone-skipp
 
 # Skip & Summon: design reference
 
-Status: chosen concept (Dec 14 2026). Working title only - run `game-name-trademark-check` before finalising. Project docs (`docs/DIRECTION.md`) override this file.
+Status: chosen concept (Dec 14 2026). Working title only - run `name-collision-check` before finalising. Project docs (`docs/DIRECTION.md`) override this file.
 
 ## Pitch
 Skip a stone across a lake; every bounce multiplies your luck; the landing rolls a sea creature with rarity and mutations; creatures live in your aquarium and earn passive and offline income that buys better stones and farther lakes. Friends visit aquariums and vote; rare catches announce server-wide.

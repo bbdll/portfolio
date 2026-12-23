@@ -10,7 +10,7 @@ description: Use when preparing to launch, publish or update a Roblox game: pre-
 - [ ] Saves tested: rejoin x50, shutdown, multi-server; migrations ready; backup plan for bad deploy.
 - [ ] Server authority and rate limits verified with an exploit test script.
 - [ ] Paid random items show odds; region restriction handled; ProcessReceipt idempotent.
-- [ ] Maturity questionnaire honestly completed; no copyrighted IP; name check done (`game-name-trademark-check`).
+- [ ] Maturity questionnaire honestly completed; no copyrighted IP; name check done (`name-collision-check`).
 - [ ] Mobile playable on a low-end phone at >= 30 FPS; no crash in 30 min.
 - [ ] Analytics funnel/economy events live; Creator Hub dashboards open.
 - [ ] Private servers, settings (audio, shake, flash), report/block UI present.

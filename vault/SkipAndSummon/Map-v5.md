@@ -10,13 +10,9 @@ tags: [roblox, map, lighting, decision, lesson]
 
 # Map v5: Plinkmere fair polish
 
-Back to [[SkipAndSummon]].
+Back to [SkipAndSummon](SkipAndSummon.md).
 
 The walled lake (map v4) got a full dressing and lighting pass. A giant stitched rabbit carousel now stands on the north bank at x -82, z 757 and faces the docks, so every plot sees it across the water. Its button eyes have teal holes that light up after dusk. Commit `0d0cba0` on branch `map-pass`, main fast-forwarded. Safety branch: `map-pass-pre-20261216` (5cfbae1).
-
-## Before and after
-![[img/map_v5_before_after.jpg]]
-![[img/map_v5_after_sheet.jpg]]
 
 ## What was made
 - `tools/world/polish.luau` builds `Map.Polish` (2,389 parts): carousel landmark, west bank (stitched buttons, gold spools), east bank (mint caps, ice chimes), north bank, ramparts that break up the Lullwall, a cream promenade from plaza to shore, water glints. Hills sit outside the walls; lantern cords hang between the towers.
@@ -30,7 +26,7 @@ The walled lake (map v4) got a full dressing and lighting pass. A giant stitched
 - roblox-building-skill references: `level-design-worldbuilding.md` (landmarks, composition, map polish checklist), `lighting-and-atmosphere.md` (mood by time of day, emissive light, common mistakes), `art-direction-and-quality-bar.md` (generic-look tells for environments and lighting). Study only; nothing was copied.
 
 ## Decisions
-- One paid run: Codex gpt-6.3-astra, effort high, a Morphy Codex account, about 8 minutes, about 3.0M input tokens (2.94M cached) and 22k output. Brief and outputs: `~/ai-jobs/map-pass-20261216/`.
+- One paid run: Codex gpt-6.3-astra, effort high, about 8 minutes.
 - Codex picked direction A (toy carnival shore, carousel landmark) and borrowed stitched plush details from B.
 - Grok kept `ClockTime` at 14 because `Night.dayClock` drives the live clock and a test pins it. Codex had set 15.8.
 - Grok darkened the Codex night look (it had made night brighter and bluer). The owner asked for a creepier night after the creature true forms got scarier.

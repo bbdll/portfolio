@@ -10,7 +10,7 @@ tags: [roblox, blender, creatures, cute-form]
 
 # Cute forms v6
 
-[[SkipAndSummon]] · [[Creature-Models-v4]] · [[True-Forms-v5]]
+[SkipAndSummon](SkipAndSummon.md) · [Creature-Models-v4](Creature-Models-v4.md) · [True-Forms-v5](True-Forms-v5.md)
 
 ## What changed
 
@@ -19,12 +19,6 @@ Yiğit asked for a stronger contrast between the cute forms and their scary reve
 The bodies are rounder and chubbier. The heads are bigger, with large glossy dark eyes, white catchlights, rosy cheeks and small, sweet mouths. The bright candy colours stayed.
 
 Commit `142284e` (“Ship the v6 cute-form meshes.”) landed on `extra-cute`, which branched from `e720f24`. The safety branch is `extracute-pre-20261217`. Local `main` fast-forwarded to `142284e`. Nothing was pushed or uploaded. The `modelAssetId` values still point to Roblox v5 models with v4 cute forms and v5 true forms.
-
-## Previews
-
-![[img/extra_cute_compare.jpg]]
-
-![[img/extra_cute_silhouettes_64.png]]
 
 ## Triangle counts
 
@@ -46,9 +40,9 @@ Counts include every object, including the true form. Common–Epic limits are 2
 
 ## How it was made
 
-Codex ran `gpt-6.3-astra` at high effort on a Morphy Codex account once at 02:09. The run used about 3.35M input tokens (3.23M cached) and 22k output tokens. There was no paid revision.
+Codex ran `gpt-6.3-astra` at high effort once at 02:09. There was no paid revision.
 
-The brief is at `~/ai-jobs/extra-cute-20261217/astra-extracute/BRIEF.md`. Blender ran headless in one batch per iteration. The review included one contact sheet check.
+Blender ran headless in one batch per iteration. The review included one contact sheet check.
 
 - `art/models/creatures/` contains the FBX files and previews. The generator is `art/models/creatures/src/creature_gen.py`. Related files include the raw Codex output `creature_gen.astra_cute_v6.py`, `POLISH_cute_v6.md` and `MANIFEST.md`.
 - `art/models/_old/creatures_v5/` holds the previous files.

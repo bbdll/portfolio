@@ -9,7 +9,7 @@ description: Use when inventing creatures, characters, units or mascots for a ga
 - Start from **archetypes and animals**, not from existing characters: koi, ray, crab, pufferfish, eel, otter, lantern fish, jelly, kappa, selkie.
 - Combine 2 real things + 1 twist (rarity "feature"): "pufferfish + paper lantern + tiny crown".
 - Avoid recognisable signature features of famous IP (specific hair silhouettes + colours + outfit combos, catchphrases, logos). If a friend names the source in 2 seconds, change it.
-- Names: coined words or simple compounds; check with `game-name-trademark-check`.
+- Names: coined words or simple compounds; check with `name-collision-check`.
 
 ## Silhouette and shape language
 - Circle = friendly, square = sturdy, triangle = dangerous/fast. Rarity increases silhouette complexity (crowns, fins, halos, tails) while Common stays simple.

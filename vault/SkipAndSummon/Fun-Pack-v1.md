@@ -10,7 +10,7 @@ tags: [roblox, targets, secrets, challenges, titles]
 
 # Fun & Replayable Activities Pack v1
 
-[[SkipAndSummon]] · [[Night-Events]] · [[Night-Only-Species]] · [[Pets-Basic-To-Divine]]
+[SkipAndSummon](SkipAndSummon.md) · [Night-Events](Night-Events.md) · [Night-Only-Species](Night-Only-Species.md) · [Pets-Basic-To-Divine](Pets-Basic-To-Divine.md)
 
 ## Owner ask
 

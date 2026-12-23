@@ -10,7 +10,7 @@ tags: [roblox, blender, creatures, true-form]
 
 # True forms v5
 
-[[SkipAndSummon]] · Previous version: [[Creature-Models-v4]]
+[SkipAndSummon](SkipAndSummon.md) · Previous version: [Creature-Models-v4](Creature-Models-v4.md)
 
 ## What changed
 
@@ -19,12 +19,6 @@ Yiğit asked for scarier reveals across all 33 creatures. The new true forms hav
 The cute forms stayed identical to v4. Blender confirmed matching vertex counts, triangle counts and material slots for `<key>` and `<key>_Glow`. The cute previews matched pixel for pixel.
 
 Commit `9392ebe` (“Ship the v5 true-form meshes”) landed on `true-fear`, branched from `0d0cba0`. The safety branch is `truefear-pre-20261217`. Local `main` fast-forwarded to `9392ebe`. Nothing has been pushed. The v5 models were uploaded later, see Upload below.
-
-## Previews
-
-![[img/true_fear_compare.jpg]]
-
-![[img/true_fear_silhouettes_64.png]]
 
 ## Triangle counts
 
@@ -47,14 +41,7 @@ Welding removes duplicate faces on import. Imported loop counts fell to 2,342 fo
 
 ## How it was made
 
-Codex ran `gpt-6.3-astra` at high effort on a Morphy Codex account. Approximate token use follows.
-
-| Run | Input | Cached | Output |
-|---|---:|---:|---:|
-| 00:20 first pass | 3.49M | 3.39M | 25k |
-| 00:32 revision | 1.93M | 1.85M | 14k |
-
-The briefs were `~/ai-jobs/true-fear-20261217/astra-truefear/BRIEF.md` and `~/ai-jobs/true-fear-20261217/astra-truefear-rev1/REVISION.md`. Blender ran headless with one generator run per iteration and one contact sheet check. All meshes came from our generator. References were for study only.
+Codex ran `gpt-6.3-astra` at high effort for a first pass and one revision. Blender ran headless with one generator run per iteration and one contact sheet check. All meshes came from our generator. References were for study only.
 
 Grok Build integrated the files and ran the checks. StyLua passed, Selene reported zero errors and Rojo built successfully. Lune passed all 11,094 assertions, including 11,091 baseline assertions and three new block fallback checks.
 
@@ -64,7 +51,7 @@ Grok Build integrated the files and ran the checks. StyLua passed, Selene report
 
 ## Vault notes and skills used
 
-Section 2 of [[art-direction-and-quality-bar]] helped flag generic designs. [[art-pipeline-blender]] covered import problems from v4. Shared skills used on the project were `3d-asset-pipeline`, `paid-model-one-shot-brief`, `ai-usage-ledger` and `no-ai-slop`.
+Section 2 of art-direction-and-quality-bar helped flag generic designs. art-pipeline-blender covered import problems from v4. Shared skills used on the project were `3d-asset-pipeline`, `paid-model-one-shot-brief`, `ai-usage-ledger` and `no-ai-slop`.
 
 ## Decisions and reasons
 

@@ -6,11 +6,11 @@ Pets and Dock Jobs now listen to the right events. Stones land at the waterline.
 
 The pet coin cap is now 2%. Across 200 seeds, median Day 3 income reached **924,286 coins/s** against a **1,056,875** cap. The old 1,127,699 result gave everyone 12 minutes of income at dusk. The server only pays for claimed chests and lanterns. Replaying that old grant with the new cap still produces 1,094,443 coins/s.
 
-The 55 approved model IDs and imported HUD remain intact. The 51 world models use built-in geometry. The whoosh and both lake beds stay silent until verified audio is available. See [[PENDING-UPLOADS]] for the files and the other silent cues.
+The 55 approved model IDs and imported HUD remain intact. The 51 world models use built-in geometry. The whoosh and both lake beds stay silent until verified audio is available. See [Final-Pending-Uploads](Final-Pending-Uploads.md) for the files and the other silent cues.
 
-Before publishing, run a new save and a return visit on phone, desktop and console. Test night, reduced motion, full tanks, two-player gifts, referrals, receipts and asset permissions. Check the full purple effects against the maturity questionnaire. Roblox assigns the rating. See [[RELEASE-CHECKLIST]] for the checks and evidence.
+Before publishing, run a new save and a return visit on phone, desktop and console. Test night, reduced motion, full tanks, two-player gifts, referrals, receipts and asset permissions. Check the full purple effects against the maturity questionnaire. Roblox assigns the rating. See [Final-Release-Checklist](Final-Release-Checklist.md) for the checks and evidence.
 
-- Checklist: [[Final-Release-Checklist]] · Pending uploads: [[Final-Pending-Uploads]]
+- Checklist: [Final-Release-Checklist](Final-Release-Checklist.md) · Pending uploads: [Final-Pending-Uploads](Final-Pending-Uploads.md)
 - Local commit: f9d4d5c
 
 # Skip and Summon

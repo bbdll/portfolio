@@ -10,7 +10,7 @@ tags: [roblox, blender, creatures, roblox-feel]
 
 # Roblox-feel v7 creature models
 
-[[SkipAndSummon]] · [[Cute-Forms-v6]] · [[True-Forms-v5]]
+[SkipAndSummon](SkipAndSummon.md) · [Cute-Forms-v6](Cute-Forms-v6.md) · [True-Forms-v5](True-Forms-v5.md)
 
 ## What changed
 
@@ -28,11 +28,7 @@ The work ran as seven Codex batches (b1: 6 creatures, b2 to b4: 5 each, b5 to b7
 
 ## Previews
 
-![[img/creatures_roblox_v7_cute.jpg]]
-
-![[img/creatures_roblox_v7_true.jpg]]
-
-Repo copies: `art/models/sheets/creatures_roblox_v7_cute.jpg` and `art/models/sheets/creatures_roblox_v7_true.jpg`. Source sheets on the Mac: `~/ssx/roblox-feel-all33/all33_roblox_cute.jpg` and `all33_roblox_true.jpg`.
+Repo copies: `art/models/sheets/creatures_roblox_v7_cute.jpg` and `art/models/sheets/creatures_roblox_v7_true.jpg`.
 
 ## Files
 

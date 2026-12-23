@@ -26,7 +26,7 @@ produce.py reads plan/cues.json and for each cue:
 - Listening checks: does the cute cue read as cute on a phone; does the true-form turn read as the same creature turned wrong; are night loops calm enough to sit under 7 minutes; any harshness, clicks or AI artefacts; Moderate rating respected (no screams, no realistic gore).
 
 ### Routing in phase 2
-Scripts and processing are code (Cursor/Grok). If a model writes the batch scripts or revises prompts, that goes to Codex on a Morphy account as one short brief with cues.json and the bible attached. Generation itself runs locally.
+Scripts and processing are code (Cursor/Grok). If a model writes the batch scripts or revises prompts, that goes to Codex as one short brief with cues.json and the bible attached. Generation itself runs locally.
 
 ### Registry
 Every final file gets a row: source (generated, procedural, Sonniss, Kenney, Creator Store), tool and model, prompt or script hash, licence, ai_content, status.

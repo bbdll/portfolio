@@ -10,7 +10,7 @@ tags: [roblox, night, species, models, economy]
 
 # Night-only species v1
 
-[[SkipAndSummon]] · [[Night-Events]] · [[Models-v7-Roblox-Feel]]
+[SkipAndSummon](SkipAndSummon.md) · [Night-Events](Night-Events.md) · [Models-v7-Roblox-Feel](Models-v7-Roblox-Feel.md)
 
 ## Owner ask
 
@@ -71,8 +71,6 @@ The reveal card starts with “Night-only”. The new-find toast shows the night
 
 ## Models
 
-![[img/creatures_night_v1.jpg]]
-
 The Roblox-feel v7 pipeline used Blender 5.2.2 headless. Meshes range from 4,404 to 5,687 triangles.
 The limits are 5,000 triangles for Uncommon and 6,000 for other tiers. Models use at most 6 slots at scale 1.
 Grok added a dark `FOOT_CAP` to Tippy Tuft's leg (+12 tris) to close an 8 px crack.
@@ -106,9 +104,9 @@ True forms
 
 ## Design source
 
-- Roster: `~/ai-jobs/night-species-v1`, gpt-6.3-astra medium.
-- Models: `~/ai-jobs/night-species-v1-b1` and `~/ai-jobs/night-species-v1-b2`, 2 gpt-6.3-astra high batches of 4 creatures each.
-- Codex switched to another Morphy account after a revoked token.
+- Roster: gpt-6.3-astra medium.
+- Models: 2 gpt-6.3-astra high batches of 4 creatures each.
+- Codex switched to another account after a revoked token.
 
 ## Still open
 

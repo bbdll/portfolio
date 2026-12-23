@@ -8,10 +8,7 @@ The HUD keeps the original icons, studs, highlights and layout. Gold #FFCE45 mar
 
 The game’s controllers handle input and live values. The previews use sample data. Studio still needs a check for asset loading and phone controls.
 
-![[img/hud_rbxm_recolor_sheet.jpg]]
-
-- Sheet: ![[img/hud_rbxm_recolor_sheet.jpg]] (box copy: /workspace/roblox-feel/map-v7/hud_rbxm_recolor_sheet.jpg)
-- Intake scan: [[HUD-RBXM-Intake-Scan]]
+- Intake scan: [HUD-RBXM-Intake-Scan](HUD-RBXM-Intake-Scan.md)
 - Local commit: 7847ce6
 
 ## Typography fix
@@ -20,7 +17,4 @@ The imported HUD already used `rbxasset://fonts/families/Montserrat.json` with `
 
 The client now leaves the model’s lettering intact. Round black outlines scale with the text. Buttons and counters have more space and a 2 px shadow. SKIP uses a 3 px shadow. Tank opens the aquarium, Jobs opens Dock Jobs, and the counters show the balance and income per second.
 
-![[img/hud_fonts_fix_sheet.jpg]]
-
-- Sheet: ![[img/hud_fonts_fix_sheet.jpg]] (box copy: /workspace/roblox-feel/map-v7/hud_fonts_fix_sheet.jpg)
 - Local commit: 8c3e700

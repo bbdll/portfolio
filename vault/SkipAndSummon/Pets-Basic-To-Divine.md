@@ -10,9 +10,7 @@ tags: [roblox, blender, pets, roblox-feel, economy]
 
 # Pets: Basic to Divine
 
-[[SkipAndSummon]] · [[Models-v7-Roblox-Feel]] · [[Night-Events]]
-
-![[pets_basic_to_divine_sheet.jpg]]
+[SkipAndSummon](SkipAndSummon.md) · [Models-v7-Roblox-Feel](Models-v7-Roblox-Feel.md) · [Night-Events](Night-Events.md)
 
 ## What shipped
 
@@ -64,15 +62,13 @@ Codex gpt-6.3-astra (high) wrote the roster and the Blender generator in three r
 
 - Name check: Nibbun (an existing pet app), Corkle (a creature in another game) and Chimekit (an existing character species) were renamed to Bobbun, Jarnel and Tinglet. Codex had already renamed Pinwheel to Spinstride and Orrery Hare to Orrery Stag.
 - Running two Codex jobs in parallel on copies of one generator worked because the brief said to append only and to prefix new helpers. The merge was a mechanical splice.
-- Review: Ribbon Crane looks too thin for a Mythic pet, and Atlas Whale does not yet look clearly above the Mythic pets. A revision brief with a critique is ready in `~/ai-jobs/pets-r4`. It stopped on the Codex usage limit and needs relaunching after the reset.
+- Review: Ribbon Crane looks too thin for a Mythic pet, and Atlas Whale does not yet look clearly above the Mythic pets. A revision brief with a critique is ready. It stopped on the Codex usage limit and needs relaunching after the reset.
 
 ## Next
 
 - Yiğit's approval to upload the 14 meshes, then place them in `ReplicatedStorage.PetModels` (followers switch from the stand-in automatically).
-- Relaunch the pets-r4 revision (now Ribbon Crane, Atlas Whale and Orrery Stag) on a working Morphy Codex account.
+- Relaunch the pets-r4 revision (now Ribbon Crane, Atlas Whale and Orrery Stag) on a working Codex account.
 - Studio playtest of hatch, follow and panel on phone.
-
-
 
 ## Divine prestige effects (2026-12-17, commit 102cd5e)
 
@@ -92,5 +88,5 @@ Yiğit asked for Divine pets to feel rarer and to have their own effects (t236u)
 
 ### pets-r4 model polish
 
-The brief now also covers Orrery Stag: 115% of its current mass, a bolder astrolabe between the antlers, starlight antler studs, and no floor discs because code already draws rings. Launched 22:54 UTC+3, it failed straight away: the Morphy account in `~/.codex/auth.json` has a revoked refresh token. It can run again once Morphy switches to a working account.
+The brief now also covers Orrery Stag: 115% of its current mass, a bolder astrolabe between the antlers, starlight antler studs, and no floor discs because code already draws rings. Launched 22:54 UTC+3, it failed straight away because the Codex refresh token was revoked. It can run again once a working account is in place.
 

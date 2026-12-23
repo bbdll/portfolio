@@ -26,4 +26,4 @@ Toybox music box by day; at night the same toys move on their own. True-form tur
 ## Lessons
 - Blender 5.2's bundled Python has numpy, so procedural synthesis runs without installing anything. System python3 has no numpy; sox is not installed; ffmpeg 9.1 is at ~/.local/bin.
 
-Related: [[SkipAndSummon]], [[Creature-Models-v4]]
+Related: [SkipAndSummon](SkipAndSummon.md), [Creature-Models-v4](Creature-Models-v4.md)

@@ -10,7 +10,7 @@ tags: [roblox, night, events, mutation, economy, decision]
 
 # Night Events v1 and the Tidebell mutation
 
-Owner asks: "gece olduğunda belli eventler oluşsun" (night should bring its own events) and "ekstra bir gece mutasyonu ekle" (add one night-only mutation). Built on top of the 25 min cycle from [[Map-v7-Roblox-Feel]] v7.1 (commit ce8b40f: 20 min day, 5 min night).
+Owner asks: "gece olduğunda belli eventler oluşsun" (night should bring its own events) and "ekstra bir gece mutasyonu ekle" (add one night-only mutation). Built on top of the 25 min cycle from [Map-v7-Roblox-Feel](Map-v7-Roblox-Feel.md) v7.1 (commit ce8b40f: 20 min day, 5 min night).
 
 ## How a night runs
 - Every 1,500 s from the unix epoch: 1,200 s day, then 300 s night. Every server and client computes the same plan from the clock (Util/NightSchedule), so there's no new remote.
@@ -53,7 +53,7 @@ Existing happenings stay, retuned for 5 min: Ash Storm 100 to 90 s, Drowned Bell
 - Lune: 13,918 assertions, 0 failures (13,658 before, +260 in tests/sim/NightEvents.luau). The tests cover the roster and caps, alignment with the 25/5 cycle, a happening opening every night, mods turning off when an event ends, Tidebell rate (about 2.5% over 40,000 rolls), weekend precedence, no Tidebell by day, an unchanged RNG stream for old callers, odds summing to 1 by day and at night, x6 income, lantern coins and the 5-claim limit, and the fingerprint change.
 
 ## Design source
-- Codex gpt-6.3-astra, two one-shot runs: ~/ai-jobs/night-events-v1 (roster and timing, high) and ~/ai-jobs/night-mutation-v1 (Tidebell, medium). Grok fixed the key casing and tightened the copy.
+- Codex gpt-6.3-astra, two one-shot runs: roster and timing (high) and Tidebell (medium). Grok fixed the key casing and tightened the copy.
 
 ## Still open
 - Studio playtest: the lantern prompt reach on the real wall, the Watcher turn feel, and silhouette readability in the new night fog.

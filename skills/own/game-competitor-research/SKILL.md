@@ -35,7 +35,7 @@ Gaps (what could not be verified)
 - Cloning the current #1 ("Steal a ___" clones split a small share, typically 10-40K CCU [EST]).
 - Treating bot-inflated peaks as demand (check CCU vs visits vs likes curve).
 - Using a hit's peak rather than its month-3 retention.
-- Copying names or IP: always run `game-name-trademark-check` before naming anything.
+- Copying names or IP: always run `name-collision-check` before naming anything.
 
 ## Roblox sources
 create.roblox.com/docs/discovery, DevForum "Recommended for You" posts, Creator Hub Analytics, Rolimon's game pages, GameDiscoverCo newsletter.
