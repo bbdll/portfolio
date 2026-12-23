@@ -7,6 +7,8 @@
 - [Skip and Summon](https://github.com/bbdll/skip-and-summon) — Roblox stone skipping and creature collection game.
 - [Cat Café RNG](https://github.com/bbdll/cat-cafe-rng) — Roblox café game where collected cats earn cash.
 - [Nyxolt](https://github.com/bbdll/nyxolt) — Top-down survival arcade game for the browser.
+- [Ossilane](https://github.com/bbdll/ossilane) — Grid puzzles about pushing crates onto marked rings.
+- [Pellucan](https://github.com/bbdll/pellucan) — Browser space shooter with vector graphics and inertial flight.
 - [Tallowlens](https://github.com/bbdll/tallowlens) — Roblox file inspector with hierarchy search and a 3D preview.
 - [Keelplot](https://github.com/bbdll/keelplot) — Map sketches with rooms, paths, layers and labels.
 - [Thokrel](https://github.com/bbdll/thokrel) — Soundboard for layering combat cues and exporting WAV files.
@@ -20,7 +22,9 @@
 - [Lornwick](https://github.com/bbdll/lornwick) — Audio visualizer with seven canvas modes.
 - [Lumenkiln](https://github.com/bbdll/lumenkiln) — Image processing with dithering, halftones and ASCII.
 - [Quoinwake](https://github.com/bbdll/quoinwake) — Animation preview with onion skinning and clip comparison.
+- [Selmory](https://github.com/bbdll/selmory) — Browser subtitle editor for SRT and WebVTT files.
 - [Sootvane](https://github.com/bbdll/sootvane) — Side-by-side theme previews across several app screens.
+- [Tamsorin](https://github.com/bbdll/tamsorin) — Offline flowchart and diagram editor.
 - [OLED themes](https://github.com/bbdll/oled-themes) — Dark themes for desktop tools and five Apple Watch backgrounds.
 - [Music](https://github.com/bbdll/music) — Logic Pro project notes and a screenshot.
 
@@ -30,6 +34,7 @@
 - [Folnira](https://github.com/bbdll/folnira) — macOS bookmark library with browser imports and search.
 - [Margilo](https://github.com/bbdll/margilo) — macOS review tool that carries unresolved notes between versions.
 - [Solvrik](https://github.com/bbdll/solvrik) — Native macOS Codex chat workspace with isolated account folders.
+- [Soottwin](https://github.com/bbdll/soottwin) — Local duplicate file finder for macOS with a review step before moving copies to Trash.
 - [Vault Galaxy](https://github.com/bbdll/vault-galaxy) — Obsidian plugin that maps links between notes in 3D.
 - [Discord Bot](https://github.com/bbdll/discord-bot) — Turkish Discord bot for organizing 5v5 matches.
 
@@ -38,12 +43,17 @@
 - [Dovrake](https://github.com/bbdll/dovrake) — ECMAScript regex editor with pattern explanations and railroad diagrams.
 - [Forma Console](https://github.com/bbdll/forma-console) — Canvas animation and a client dashboard with sample data.
 - [Heskwin](https://github.com/bbdll/heskwin) — Browser text comparison with word-level differences.
+- [Quenvale](https://github.com/bbdll/quenvale) — Local CSV viewer and editor for the browser.
+- [Rindleck](https://github.com/bbdll/rindleck) — Local website checklist auditor for URLs and HTML files.
 - [Shadow Slave Experience](https://github.com/bbdll/shadow-slave-experience) — Scroll-driven WebGL fan project. Artwork and soundtrack excluded.
 - [Skills](https://github.com/bbdll/skills) — 65 agent skills for planning, development and review.
 
 ## Planning, study and documents
 
 - [Averholt](https://github.com/bbdll/averholt) — Expense tracker with envelope budgets and manual entries.
+- [Olmwick](https://github.com/bbdll/olmwick) — Day planner with a task inbox and a draggable timeline.
+- [Ordwick](https://github.com/bbdll/ordwick) — Invoice editor with a live A4 preview.
+- [Qorvessa](https://github.com/bbdll/qorvessa) — Flashcards with spaced repetition and local storage.
 - [Quenlow](https://github.com/bbdll/quenlow) — Personal kanban board with local storage.
 - [Quorindel](https://github.com/bbdll/quorindel) — Reading list with tags, highlights and notes.
 - [Sorrelin](https://github.com/bbdll/sorrelin) — Habit tracker with streaks and a 20-week activity grid.
