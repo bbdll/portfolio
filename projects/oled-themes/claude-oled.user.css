@@ -1,0 +1,79 @@
+/* ==UserStyle==
+@name         Claude OLED Black
+@namespace    yigit-oled
+@version      1.0
+@description  Pure black Claude (claude.ai and Claude desktop web UI), white accents, no purple, no shadows
+@author       prepared for Yiğit
+@match        https://claude.ai/*
+@match        https://*.claude.ai/*
+==/UserStyle== */
+
+/* Works only in a browser with a user-style extension (e.g. Stylus).
+   The Claude desktop app cannot load user CSS without modifying the signed app, which is off-limits. */
+
+:root, [data-mode], .cds-root {
+  /* surfaces -> pure black */
+  --cds-surface-0: #000000 !important;
+  --cds-surface-1: #000000 !important;
+  --cds-surface-2: #050505 !important;
+  --cds-surface-3: #0a0a0a !important;
+  --cds-surface-popover: #000000 !important;
+  --cds-page-bg: #000000 !important;
+  --cds-fill-card: #000000 !important;
+  --cds-tooltip-bg: #000000 !important;
+  --cds-editor-toolbar-fill: #000000 !important;
+  --cds-bg-user-message: #0d0d0d !important;
+  --bg-user-message: #0d0d0d !important;
+
+  /* neutral ramp flattened toward black */
+  --cds-neutral-0: #000000 !important;
+  --cds-neutral-10: #050505 !important;
+  --cds-neutral-20: #0a0a0a !important;
+  --cds-neutral-30: #0f0f0f !important;
+  --cds-neutral-40: #141414 !important;
+  --cds-neutral-50: #1a1a1a !important;
+
+  /* text -> white */
+  --cds-text-primary: #ffffff !important;
+  --cds-text-secondary: #d9d9d9 !important;
+
+  /* accents -> white */
+  --cds-fill-accent: #ffffff !important;
+  --cds-fill-accent-hover: #d9d9d9 !important;
+  --cds-text-accent: #ffffff !important;
+  --cds-on-accent: #000000 !important;
+  --cds-solid-primary: #ffffff !important;
+  --clay: #ffffff !important;
+  --clay-emphasized: #d9d9d9 !important;
+  --cds-clay: #ffffff !important;
+  --cds-clay-emphasized: #d9d9d9 !important;
+
+  /* purple / violet tints -> gray */
+  --cds-bg-tint-violet: #ffffff14 !important;
+  --cds-bg-tint-violet-opaque: #141414 !important;
+  --cds-text-tint-violet: #d9d9d9 !important;
+  --cds-bg-tint-magenta: #ffffff14 !important;
+  --cds-text-tint-magenta: #d9d9d9 !important;
+
+  /* lines */
+  --cds-border-line: #262626 !important;
+  --cds-border-line-muted: #1a1a1a !important;
+
+  /* no shadows */
+  --cds-shadow-popover: none !important;
+  --cds-sheet-shadow: none !important;
+  --cds-shadow-color: transparent !important;
+  --cds-focus-shadow: 0 0 0 1px #ffffff !important;
+}
+
+html, body {
+  background-color: #000000 !important;
+  color-scheme: dark !important;
+}
+
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+::selection { background: #3a3a3a !important; color: #ffffff !important; }

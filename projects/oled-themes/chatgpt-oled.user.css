@@ -1,0 +1,44 @@
+/* ==UserStyle==
+@name         ChatGPT OLED Black
+@namespace    yigit-oled
+@version      1.0
+@description  Pure black ChatGPT web (chatgpt.com), white accents, no shadows
+@author       prepared for Yiğit
+@match        https://chatgpt.com/*
+@match        https://*.chatgpt.com/*
+@match        https://chat.openai.com/*
+==/UserStyle== */
+
+/* Works only in a browser with a user-style extension (e.g. Stylus). Not installed. */
+
+:root, .dark, html.dark, [data-theme="dark"] {
+  --main-surface-primary: #000000 !important;
+  --main-surface-secondary: #000000 !important;
+  --main-surface-tertiary: #0a0a0a !important;
+  --sidebar-surface-primary: #000000 !important;
+  --sidebar-surface-secondary: #0a0a0a !important;
+  --bg-primary: #000000 !important;
+  --bg-secondary: #000000 !important;
+  --bg-tertiary: #0a0a0a !important;
+  --surface-primary: #000000 !important;
+  --surface-secondary: #000000 !important;
+  --message-surface: #0d0d0d !important;
+  --composer-surface-primary: #000000 !important;
+  --text-primary: #ffffff !important;
+  --text-secondary: #d9d9d9 !important;
+  --border-light: #1a1a1a !important;
+  --border-medium: #262626 !important;
+  --link: #ffffff !important;
+}
+
+html, body, main, #__next {
+  background-color: #000000 !important;
+  color-scheme: dark !important;
+}
+
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+::selection { background: #3a3a3a !important; color: #ffffff !important; }
