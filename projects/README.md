@@ -16,10 +16,10 @@ I keep project files in `projects/` and previews in `media/projects/`. Paths sta
 
 | Project | Files in `media/projects/` |
 |---|---|
-| Cat Café RNG | `cat-cafe-thumb-party.jpg`, `cat-cafe-thumb-cafe.jpg`, `cat-cafe-icon.jpg` |
-| Shadow Slave Experience | None. The site uses paintings by NotEpic, which are not in this repository. |
+| Cat Café RNG | `cat-cafe-thumb-cafe.jpg` |
+| Shadow Slave Experience | `shadow-slave-own-layers.jpg` |
 | Forma console | None. |
 | Vault Galaxy (synthetic notes) | `vault-galaxy-demo.jpg` |
-| Discord bot | `discord-bot-banner.jpg`, `discord-bot-avatar.jpg` |
+| Discord bot | `discord-bot-cards.jpg` |
 | OLED Black and Apple Watch | `apple-watch-oled-faces.jpg` |
-| Music (Logic Pro screenshots only) | `music-logic-enstrumantal.jpg`, `music-logic-shoegaze.jpg` |
+| Music (Logic Pro screenshots only) | `music-logic-tracks.jpg` |
