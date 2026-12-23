@@ -14,7 +14,7 @@ Left out of this portfolio on purpose:
 - **Charakuru.** A third-party VRM avatar kit by Nano (ナノ), sponsored by Tripo, under a source-available license. Not my work, so not included.
 - **Third-party vault references**: Millionaires-Club, LihFolk vault material and paid packs. Study material only, not mine to publish.
 - **Vault folders other than Projects/SkipAndSummon**: AI-Maxing, Boost, Chats, Free-resources, Important, Support and attachments are Discord server archives, community posts or third-party resources.
-- **Shadow Slave art source files and the Minecraft server inside that project folder.** The paintings are fan art by NotEpic and are not mine to redistribute as files. Two screenshots are shown with credit.
+- **Shadow Slave art source files and the Minecraft server inside that project folder.** The paintings are fan art by NotEpic and are not mine to redistribute as files. The two screenshots were removed, and the project is credited in the README.
 - **Discord bot Poro assets.** The Poro model and animations belong to Riot Games.
 - **Audio files from the music projects.** Only Logic Pro window screenshots are included.
 - **HUD intake sheet** (`hud_rbxm_recolor_sheet.jpg`). It shows the source images of a third-party GUI (CashGrabGUI) that was imported and recoloured.

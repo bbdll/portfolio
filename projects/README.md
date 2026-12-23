@@ -17,7 +17,7 @@ I keep project files in `projects/` and previews in `media/projects/`. Paths sta
 | Project | Files in `media/projects/` |
 |---|---|
 | Cat Café RNG | `cat-cafe-thumb-party.jpg`, `cat-cafe-thumb-cafe.jpg`, `cat-cafe-icon.jpg` |
-| Shadow Slave Experience (paintings by NotEpic) | `shadow-slave-lost-from-light.jpg`, `shadow-slave-forgotten-shore.jpg` |
+| Shadow Slave Experience | None. The site uses paintings by NotEpic, which are not in this repository. |
 | Forma console | `forma-console.jpg` |
 | Vault Galaxy (synthetic notes) | `vault-galaxy-demo.jpg` |
 | Discord bot | `discord-bot-banner.jpg`, `discord-bot-avatar.jpg` |
