@@ -10,6 +10,7 @@
 - [Ossilane](https://github.com/bbdll/ossilane) — Grid puzzles about pushing crates onto marked rings.
 - [Pellucan](https://github.com/bbdll/pellucan) — Browser space shooter with vector graphics and inertial flight.
 - [Tallowlens](https://github.com/bbdll/tallowlens) — Roblox file inspector with hierarchy search and a 3D preview.
+- [Veskrel](https://github.com/bbdll/veskrel) — Local Luau snippet library for Roblox developers.
 - [Keelplot](https://github.com/bbdll/keelplot) — Map sketches with rooms, paths, layers and labels.
 - [Thokrel](https://github.com/bbdll/thokrel) — Soundboard for layering combat cues and exporting WAV files.
 
@@ -47,6 +48,7 @@
 - [Rindleck](https://github.com/bbdll/rindleck) — Local website checklist auditor for URLs and HTML files.
 - [Shadow Slave Experience](https://github.com/bbdll/shadow-slave-experience) — Scroll-driven WebGL fan project. Artwork and soundtrack excluded.
 - [Skills](https://github.com/bbdll/skills) — 65 agent skills for planning, development and review.
+- [Vardellis](https://github.com/bbdll/vardellis) — Local log viewer with search, filters and a timeline.
 
 ## Planning, study and documents
 
@@ -57,3 +59,8 @@
 - [Quenlow](https://github.com/bbdll/quenlow) — Personal kanban board with local storage.
 - [Quorindel](https://github.com/bbdll/quorindel) — Reading list with tags, highlights and notes.
 - [Sorrelin](https://github.com/bbdll/sorrelin) — Habit tracker with streaks and a 20-week activity grid.
+- [Tarnelle](https://github.com/bbdll/tarnelle) — PDF page organizer that exports a new file.
+- [Tarrowick](https://github.com/bbdll/tarrowick) — Focus timer with a visual session log.
+- [Umbravel](https://github.com/bbdll/umbravel) — Browser typing test with local results.
+- [Vantille](https://github.com/bbdll/vantille) — Markdown notes stored in the browser.
+- [Velliquot](https://github.com/bbdll/velliquot) — Unit converter that updates multiple units as you type.
